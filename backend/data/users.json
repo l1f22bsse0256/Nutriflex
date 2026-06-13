@@ -1,0 +1,3183 @@
+[
+  {
+    "id": "e21a8da0-3641-4f8c-92b4-194fee759220",
+    "name": "Demo User",
+    "email": "demo@nutriflex.com",
+    "passwordHash": "$2b$10$uZO5huTN2Xw/jRrwfQQL6e2zbgU224H4LGBS4rYG3GkpPBcBD1y8a",
+    "profile": null,
+    "plan": null,
+    "createdAt": "2026-06-04T23:33:47.026Z"
+  },
+  {
+    "id": "b2c6c79b-c148-4947-864c-8b4e5a1cc515",
+    "name": "Flow Test",
+    "email": "flow@test.com",
+    "passwordHash": "$2b$10$90nfhVuX8UMrK601NccXyuLbBWWDDgbknenbi0h5rCa6J9NR6iU/a",
+    "profile": null,
+    "plan": null,
+    "createdAt": "2026-06-04T23:40:24.164Z"
+  },
+  {
+    "id": "41166345-ff27-4cc1-8870-120b760dac40",
+    "name": "Talha",
+    "email": "talhanaveedsh@gmail.com",
+    "passwordHash": "$2b$10$n4rJMcoXzEllkHGUhEpe2.dZBDd5siqyqF2NepkufJ9OHi3o0PUQ.",
+    "profile": {
+      "name": "Amna",
+      "age": "25",
+      "gender": "Female",
+      "height": "150",
+      "weight": "70",
+      "targetWeight": "70",
+      "bmi": 31.1,
+      "bmiLevel": "Obese",
+      "goal": "lose",
+      "hypertension": "No",
+      "diabetes": "Yes",
+      "activityLevel": "active",
+      "fitnessTypePreference": "auto"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Female",
+        "age": 25,
+        "heightCm": 150,
+        "weightKg": 70,
+        "bmi": 31.1,
+        "bmiLevel": "Obese",
+        "hypertension": "No",
+        "diabetes": "Yes",
+        "activityLevel": "active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 1352,
+        "tdee": 2332,
+        "calorieTarget": 1832,
+        "daysToGoal": 14,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Yoga",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+        "rawExercises": "Walking, Yoga, Swimming."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight loss exercises and diet plans. Individuals with diabetes need to consult with a health care professional, such as a registered dietitian or health care provider, to create an individualized plan that meets their unique needs. Also, avoid anything that can cause diabetes whether you are doing fitness or not. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 70,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 69.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 69.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 69.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 68.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 68.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 68.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 67.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 67.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 67.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 67,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 66.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 66.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-04T23:48:54.911Z"
+  },
+  {
+    "id": "f9cbdb33-8a24-4ab4-b41d-5fe7483ef71e",
+    "name": "Rajpoot",
+    "email": "rajpoot456@gmail.com",
+    "passwordHash": "$2b$10$y8jRG1vy7noYqq8bhGFYrOBcn7tlTM5X/sUeQbvbX4sMpc4o7enC6",
+    "profile": {
+      "name": "Rajpoot",
+      "age": "22",
+      "gender": "Male",
+      "height": "250",
+      "weight": "100",
+      "targetWeight": "60",
+      "bmi": 16,
+      "bmiLevel": "Underweight",
+      "goal": "lose",
+      "hypertension": "No",
+      "diabetes": "Yes",
+      "activityLevel": "active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 22,
+        "heightCm": 250,
+        "weightKg": 100,
+        "bmi": 16,
+        "bmiLevel": "Underweight",
+        "hypertension": "No",
+        "diabetes": "Yes",
+        "activityLevel": "active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 2458,
+        "tdee": 4240,
+        "calorieTarget": 3740,
+        "daysToGoal": 365,
+        "targetWeight": 60
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Yoga",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+        "rawExercises": "Walking, Yoga, Swimming."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight loss exercises and diet plans. Individuals with diabetes need to consult with a health care professional, such as a registered dietitian or health care provider, to create an individualized plan that meets their unique needs. Also, avoid anything that can cause diabetes whether you are doing fitness or not. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 100,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 99.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 99.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 99.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 98.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 98.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 98.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 97.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 97.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 97.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 97,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 96.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 96.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:06:04.980Z"
+  },
+  {
+    "id": "bb96325e-986d-477e-8308-490a087070f0",
+    "name": "Sheihk1",
+    "email": "shiehk123@gmail.com",
+    "passwordHash": "$2b$10$.OmswlHKnmL7H5nI/1N..eyqfX9trJWYR/kOx2QviJHLDHcsCQ79K",
+    "profile": {
+      "name": "Talha",
+      "age": "22",
+      "gender": "Male",
+      "height": "250",
+      "weight": "100",
+      "targetWeight": "80",
+      "bmi": 16,
+      "bmiLevel": "Underweight",
+      "goal": "lose",
+      "hypertension": "Yes",
+      "diabetes": "Yes",
+      "activityLevel": "very_active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 22,
+        "heightCm": 250,
+        "weightKg": 100,
+        "bmi": 16,
+        "bmiLevel": "Underweight",
+        "hypertension": "Yes",
+        "diabetes": "Yes",
+        "activityLevel": "very_active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 2458,
+        "tdee": 4670,
+        "calorieTarget": 4170,
+        "daysToGoal": 280,
+        "targetWeight": 80
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Brisk walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Cycling",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Dancing.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat, Treadmill",
+        "rawExercises": "brisk walking, cycling, swimming, or dancing."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight gain exercises and diet plans. It is important for individuals with diabetes and high blood pressure to consult with a health care professional, such as a registered dietitian or health care provider, to find an individualized plan that meets their unique needs. also, stop everything that can increase diabetes and blood pressure whether you are doing fitness or not. measure your sugar (diabetes) and blood before starting fitness. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 100,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 99.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 99.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 99.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 98.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 98.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 98.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 97.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 97.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 97.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 97,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 96.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 96.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:14:50.148Z"
+  },
+  {
+    "id": "ece63df3-4944-4750-bf69-780af11b0a41",
+    "name": "nofail",
+    "email": "nofail@gmail.com",
+    "passwordHash": "$2b$10$b5g0h8zIJPrsb5jS2K/vaO0KlFU5tdbZUJQ0U7V/TBXrCRCWqOJGu",
+    "profile": {
+      "name": "nofail",
+      "age": "22",
+      "gender": "Male",
+      "height": "250",
+      "weight": "90",
+      "targetWeight": "70",
+      "bmi": 14.4,
+      "bmiLevel": "Underweight",
+      "goal": "lose",
+      "hypertension": "Yes",
+      "diabetes": "Yes",
+      "activityLevel": "active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 22,
+        "heightCm": 250,
+        "weightKg": 90,
+        "bmi": 14.4,
+        "bmiLevel": "Underweight",
+        "hypertension": "Yes",
+        "diabetes": "Yes",
+        "activityLevel": "active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 2358,
+        "tdee": 4068,
+        "calorieTarget": 3568,
+        "daysToGoal": 280,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Brisk walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Cycling",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Dancing.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat, Treadmill",
+        "rawExercises": "brisk walking, cycling, swimming, or dancing."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight gain exercises and diet plans. It is important for individuals with diabetes and high blood pressure to consult with a health care professional, such as a registered dietitian or health care provider, to find an individualized plan that meets their unique needs. also, stop everything that can increase diabetes and blood pressure whether you are doing fitness or not. measure your sugar (diabetes) and blood before starting fitness. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 90,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 89.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 89.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 89.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 88.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 88.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 88.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 87.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 87.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 87.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 87,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 86.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 86.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:23:13.760Z"
+  },
+  {
+    "id": "adc51e03-9f0f-45d1-932f-4fc941b9fb11",
+    "name": "Areeba",
+    "email": "areeba123@gmail.com",
+    "passwordHash": "$2b$10$gVMW.5blDlcDeS9fuLd3NOKIGsejY4l4VCrocfcKqgHVFtHSiZyWu",
+    "profile": {
+      "name": "Areeba",
+      "age": "22",
+      "gender": "Female",
+      "height": "250",
+      "weight": "90",
+      "targetWeight": "70",
+      "bmi": 14.4,
+      "bmiLevel": "Underweight",
+      "goal": "lose",
+      "hypertension": "Yes",
+      "diabetes": "Yes",
+      "activityLevel": "active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Female",
+        "age": 22,
+        "heightCm": 250,
+        "weightKg": 90,
+        "bmi": 14.4,
+        "bmiLevel": "Underweight",
+        "hypertension": "Yes",
+        "diabetes": "Yes",
+        "activityLevel": "active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 2192,
+        "tdee": 3781,
+        "calorieTarget": 3281,
+        "daysToGoal": 280,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Brisk walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Cycling",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Dancing.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat, Treadmill",
+        "rawExercises": "brisk walking, cycling, swimming, or dancing."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight gain exercises and diet plans. It is important for individuals with diabetes and high blood pressure to consult with a health care professional, such as a registered dietitian or health care provider, to find an individualized plan that meets their unique needs. also, stop everything that can increase diabetes and blood pressure whether you are doing fitness or not. measure your sugar (diabetes) and blood before starting fitness. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 90,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 89.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 89.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 89.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 88.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 88.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 88.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 87.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 87.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 87.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 87,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 86.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 86.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:29:28.607Z"
+  },
+  {
+    "id": "b2d4778b-0b97-4c1d-8c43-d7c2de39179c",
+    "name": "kalsoom",
+    "email": "kalsoom123@gmail.com",
+    "passwordHash": "$2b$10$MLvyV5OKUTPWAL46Kd83FeHaIGe195ipk0EAFoua5FeI.hvQmL1zC",
+    "profile": {
+      "name": "kalsoom",
+      "email": "kalsoom123@gmail.com",
+      "age": "26",
+      "gender": "Female",
+      "height": "160",
+      "weight": "60",
+      "targetWeight": "70",
+      "bmi": 20,
+      "bmiLevel": "Normal",
+      "goal": "gain",
+      "hypertension": "Yes",
+      "diabetes": "Yes",
+      "activityLevel": "active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Female",
+        "age": 22,
+        "heightCm": 250,
+        "weightKg": 90,
+        "bmi": 14.4,
+        "bmiLevel": "Underweight",
+        "hypertension": "Yes",
+        "diabetes": "Yes",
+        "activityLevel": "active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 2192,
+        "tdee": 3781,
+        "calorieTarget": 3281,
+        "daysToGoal": 280,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Brisk walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Cycling",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Dancing.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat, Treadmill",
+        "rawExercises": "brisk walking, cycling, swimming, or dancing."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight gain exercises and diet plans. It is important for individuals with diabetes and high blood pressure to consult with a health care professional, such as a registered dietitian or health care provider, to find an individualized plan that meets their unique needs. also, stop everything that can increase diabetes and blood pressure whether you are doing fitness or not. measure your sugar (diabetes) and blood before starting fitness. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 90,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 89.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 89.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 89.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 88.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 88.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 88.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 87.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 87.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 87.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 87,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 86.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 86.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:33:29.604Z"
+  },
+  {
+    "id": "eaabe3d0-6214-44cd-b84e-87ac5fff88b7",
+    "name": "Talha",
+    "email": "talhaahmad123@gmail.com",
+    "passwordHash": "$2b$10$VC1TiMVcaazF0PyaWvQVKO8Uj35OSp3.oUFz6itcK14yW6JIdECs.",
+    "profile": {
+      "name": "Talha",
+      "email": "talhaahmad123@gmail.com",
+      "age": "26",
+      "gender": "Male",
+      "height": "160",
+      "weight": "100",
+      "targetWeight": "70",
+      "bmi": 39.1,
+      "bmiLevel": "Obese",
+      "goal": "lose",
+      "hypertension": "Yes",
+      "diabetes": "No",
+      "activityLevel": "very_active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 26,
+        "heightCm": 160,
+        "weightKg": 100,
+        "bmi": 39.1,
+        "bmiLevel": "Obese",
+        "hypertension": "Yes",
+        "diabetes": "No",
+        "activityLevel": "very_active",
+        "goal": "lose",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 1875,
+        "tdee": 3563,
+        "calorieTarget": 3063,
+        "daysToGoal": 365,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Brisk walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Cycling",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Swimming",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Running",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          },
+          {
+            "id": 5,
+            "name": "Dancing.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": false
+          }
+        ],
+        "equipment": "Ellipticals, Indoor Rowers,Treadmills, Rowing machine",
+        "rawExercises": "Brisk walking, cycling, swimming, running , or dancing."
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. It is important to approach weight loss in a healthy and balanced way, focusing on exercise and nutrition. Keep in mind that weight lossshould be gradual and focused on building lean muscle rather than increasing fat. Additionally, it's always a good idea to consult with a healthcare professional or registered dietitian before making any significant changes to your exercise or diet plan. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like hypertension. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber.Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 100,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 99.7,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 99.4,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 99.1,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 98.8,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 98.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 98.2,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 97.9,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 97.6,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 97.3,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 97,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 96.7,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 96.4,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:41:31.620Z"
+  },
+  {
+    "id": "da140146-77ab-4577-b205-7ee3ce851965",
+    "name": "malik",
+    "email": "malik123@gmail.com",
+    "passwordHash": "$2b$10$iieX3fFZZtgR9S8Y2u4DIunvumXCrFgkcrD9YlCqOT1YmC04BjQtG",
+    "profile": {
+      "name": "malik",
+      "age": "26",
+      "gender": "Male",
+      "height": "200",
+      "weight": "80",
+      "targetWeight": "70",
+      "bmi": 20,
+      "bmiLevel": "Normal",
+      "goal": "gain",
+      "hypertension": "Yes",
+      "diabetes": "No",
+      "activityLevel": "active",
+      "fitnessTypePreference": "muscular"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 26,
+        "heightCm": 200,
+        "weightKg": 80,
+        "bmi": 20,
+        "bmiLevel": "Normal",
+        "hypertension": "Yes",
+        "diabetes": "No",
+        "activityLevel": "active",
+        "goal": "gain",
+        "fitnessGoal": "Weight Gain",
+        "fitnessType": "Muscular Fitness"
+      },
+      "health": {
+        "bmr": 1925,
+        "tdee": 3321,
+        "calorieTarget": 3621,
+        "daysToGoal": 200,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Muscle Building Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 50,
+        "caloriesBurn": 280,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Squats",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Deadlifts",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Bench presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Overhead presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          }
+        ],
+        "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+        "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, mushroon, green papper and water chestnut);Protein Intake: ( Baru Nuts, Beech Nuts, and black walnut); Juice : (Apple juice, Mango, and Beetroot Juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a medical professional, but I can give you general advice that you should talk to your healthcare provider before making any changes to your exercise or diet, especially if you have hypertension. It is important to work with a health care professional to create an individualized plan based on your unique health needs. Always consult a health care professional or dietician for personalized advice based on your specific medical condition, as high blood pressure requires careful management of diet and exercise. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your personal doctor or a professional counselor."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 80,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 80.3,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 80.6,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 80.9,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 81.2,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 81.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 81.8,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 82.1,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 82.4,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 82.7,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 83,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 83.3,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 83.6,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T00:50:53.158Z"
+  },
+  {
+    "id": "0927d408-afc7-4f47-865c-c574fea07aba",
+    "name": "Blade",
+    "email": "blade123@gmail.com",
+    "passwordHash": "$2b$10$zeZgpaqt.J2d.mUACADcJeBi00AruOAhlzCI8TO0Mh1kHyvv3BPqG",
+    "profile": {
+      "name": "Blade",
+      "age": "26",
+      "gender": "Male",
+      "height": "200",
+      "weight": "80",
+      "targetWeight": "70",
+      "bmi": 20,
+      "bmiLevel": "Normal",
+      "goal": "gain",
+      "hypertension": "No",
+      "diabetes": "Yes",
+      "activityLevel": "very_active",
+      "fitnessTypePreference": "muscular",
+      "countryCode": "PK",
+      "country": "Pakistan",
+      "countryName": "Pakistan"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 26,
+        "heightCm": 200,
+        "weightKg": 80,
+        "bmi": 20,
+        "bmiLevel": "Normal",
+        "hypertension": "No",
+        "diabetes": "Yes",
+        "activityLevel": "very_active",
+        "goal": "gain",
+        "fitnessGoal": "Weight Gain",
+        "fitnessType": "Muscular Fitness"
+      },
+      "health": {
+        "bmr": 1925,
+        "tdee": 3658,
+        "calorieTarget": 3958,
+        "daysToGoal": 200,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Muscle Building Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 50,
+        "caloriesBurn": 280,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Squats",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Yoga",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Deadlifts",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Bench presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 5,
+            "name": "Overhead presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          }
+        ],
+        "equipment": "Dumbbells, barbells and Blood glucose monitor",
+        "rawExercises": "Squats, yoga, deadlifts, bench presses, and overhead presses"
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, mushroon, green papper);Protein Intake: ( Baru Nuts, Beech Nuts, and Hemp Seeds); Juice : (Apple juice, Mango, and Beetroot Juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight gain exercises and diet plans. It is important for individuals with diabetes to consult with a health care professional, such as a registered dietitian or health care provider, to create an individualized plan that meets their unique needs. Also, avoid anything that can cause diabetes whether you are doing fitness or not. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your personal doctor or a professional counselor."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 80,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 80.3,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 80.6,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 80.9,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 81.2,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 81.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 81.8,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 82.1,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 82.4,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 82.7,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 83,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 83.3,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 83.6,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T01:02:43.300Z"
+  },
+  {
+    "id": "ba418b23-1d64-46bf-abfc-2045ec0107b5",
+    "name": "Blade",
+    "email": "blade1235@gmail.com",
+    "passwordHash": "$2b$10$VlyZ0Xp3Lm9IvH6NUHaIj.jczU8aWxiXRo4/NOwXc6oBf9u6/Ap.G",
+    "profile": {
+      "name": "Blade",
+      "age": "26",
+      "gender": "Male",
+      "height": "200",
+      "weight": "60",
+      "targetWeight": "70",
+      "bmi": 15,
+      "bmiLevel": "Underweight",
+      "goal": "gain",
+      "hypertension": "Yes",
+      "diabetes": "No",
+      "activityLevel": "active",
+      "fitnessTypePreference": "muscular",
+      "countryCode": "BE",
+      "country": "Belgium",
+      "countryName": "Belgium"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 26,
+        "heightCm": 200,
+        "weightKg": 60,
+        "bmi": 15,
+        "bmiLevel": "Underweight",
+        "hypertension": "Yes",
+        "diabetes": "No",
+        "activityLevel": "active",
+        "goal": "gain",
+        "fitnessGoal": "Weight Gain",
+        "fitnessType": "Muscular Fitness"
+      },
+      "health": {
+        "bmr": 1725,
+        "tdee": 2976,
+        "calorieTarget": 3276,
+        "daysToGoal": 200,
+        "targetWeight": 70
+      },
+      "workout": {
+        "title": "Muscle Building Program",
+        "subtitle": "Generated from gym recommendation dataset (ML lookup)",
+        "durationMin": 50,
+        "caloriesBurn": 280,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Squats",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Deadlifts",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Bench presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Overhead presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          }
+        ],
+        "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+        "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+      },
+      "diet": {
+        "plan": "Vegetables: (Tomatoes, Garlic, leafy greens, broccoli, carrots, and bell peppers); Protein Intake: (poultry, fish, tofu, legumes, and low-fat dairy products); Juice: (Apple juice, beetroot juice and mango juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a medical professional, but I can give you general advice that you should talk to your healthcare provider before making any changes to your exercise or diet, especially if you have hypertension. It is important to work with a health care professional to create an individualized plan based on your unique health needs. Always consult a health care professional or dietician for personalized advice based on your specific medical condition, as high blood pressure requires careful management of diet and exercise. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your personal doctor or a professional counselor."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 60,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 60.3,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 60.6,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 60.9,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 61.2,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 61.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 61.8,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 62.1,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 62.4,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 62.7,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 63,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 63.3,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 63.6,
+          "pct": 100
+        }
+      ]
+    },
+    "createdAt": "2026-06-05T01:06:02.637Z"
+  },
+  {
+    "id": "f889083e-1fc3-4275-8876-2daf0a81829c",
+    "name": "Talha1234567",
+    "email": "talha1234456@gmail.com",
+    "passwordHash": "$2b$10$5o.82NWeFfud3THGNTDTvOBwAX3djKcwKjuXlSaLuuF9UScM2VSm2",
+    "profile": {
+      "name": "Talha",
+      "age": "26",
+      "gender": "Male",
+      "height": "200",
+      "weight": "70",
+      "targetWeight": "60",
+      "bmi": 17.5,
+      "bmiLevel": "Underweight",
+      "goal": "gain",
+      "hypertension": "Yes",
+      "diabetes": "No",
+      "activityLevel": "light",
+      "fitnessTypePreference": "auto",
+      "countryCode": "IN",
+      "country": "India",
+      "countryName": "India"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 26,
+        "heightCm": 200,
+        "weightKg": 70,
+        "bmi": 17.5,
+        "bmiLevel": "Underweight",
+        "hypertension": "Yes",
+        "diabetes": "No",
+        "activityLevel": "light",
+        "goal": "gain",
+        "fitnessGoal": "Weight Gain",
+        "fitnessType": "Muscular Fitness"
+      },
+      "health": {
+        "bmr": 1825,
+        "tdee": 2509,
+        "calorieTarget": 2809,
+        "daysToGoal": 200,
+        "targetWeight": 60
+      },
+      "workout": {
+        "title": "Muscle Building Program · Monday",
+        "subtitle": "Pairs with Monday meals — Muscle-building surplus",
+        "durationMin": 50,
+        "caloriesBurn": 280,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Squats",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Deadlifts",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Bench presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Overhead presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          }
+        ],
+        "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+        "rawExercises": "Squats, deadlifts, bench presses, and overhead presses",
+        "dayIndex": 0,
+        "dayName": "Monday",
+        "theme": "Push (chest/shoulders)"
+      },
+      "diet": {
+        "plan": "Vegetables: (Tomatoes, Garlic, leafy greens, broccoli, carrots, and bell peppers); Protein Intake: (poultry, fish, tofu, legumes, and low-fat dairy products); Juice: (Apple juice, beetroot juice and mango juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a medical professional, but I can give you general advice that you should talk to your healthcare provider before making any changes to your exercise or diet, especially if you have hypertension. It is important to work with a health care professional to create an individualized plan based on your unique health needs. Always consult a health care professional or dietician for personalized advice based on your specific medical condition, as high blood pressure requires careful management of diet and exercise. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your personal doctor or a professional counselor."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 70,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 70.3,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 70.6,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 70.9,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 71.2,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 71.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 71.8,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 72.1,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 72.4,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 72.7,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 73,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 73.3,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 73.6,
+          "pct": 100
+        }
+      ],
+      "workoutWeek": {
+        "title": "Muscle Building Program",
+        "subtitle": "7-day ML plan aligned with your weekly meals",
+        "days": [
+          {
+            "day": 1,
+            "dayName": "Monday",
+            "theme": "Push (chest/shoulders)",
+            "dietTheme": "Muscle-building surplus",
+            "subtitle": "Pairs with Monday meals — Muscle-building surplus",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 2,
+            "dayName": "Tuesday",
+            "theme": "Pull (back/biceps)",
+            "dietTheme": "Push day nutrition",
+            "subtitle": "Pairs with Tuesday meals — Push day nutrition",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 3,
+            "dayName": "Wednesday",
+            "theme": "Legs & glutes",
+            "dietTheme": "Pull day nutrition",
+            "subtitle": "Pairs with Wednesday meals — Pull day nutrition",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 4,
+            "dayName": "Thursday",
+            "theme": "Active recovery",
+            "dietTheme": "Leg day fuel",
+            "subtitle": "Pairs with Thursday meals — Leg day fuel",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 5,
+            "dayName": "Friday",
+            "theme": "Upper hypertrophy",
+            "dietTheme": "Recovery & carbs",
+            "subtitle": "Pairs with Friday meals — Recovery & carbs",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 6,
+            "dayName": "Saturday",
+            "theme": "Lower power",
+            "dietTheme": "Strength surplus",
+            "subtitle": "Pairs with Saturday meals — Strength surplus",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 7,
+            "dayName": "Sunday",
+            "theme": "Mobility & abs",
+            "dietTheme": "Refuel & grow",
+            "subtitle": "Pairs with Sunday meals — Refuel & grow",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-06-05T01:19:36.003Z"
+  },
+  {
+    "id": "b4344cd6-be7f-42dc-bdbf-4a0709de7ba6",
+    "name": "Talha",
+    "email": "talhanaveedgoku123@gmail.com",
+    "passwordHash": "$2b$10$2JuJQ1MjYrYD7yk5tRVSFuXHRcY6epIAmknISLEwVycjgsCcfK1Lu",
+    "profile": {
+      "name": "Talha",
+      "age": "30",
+      "gender": "Male",
+      "height": "170",
+      "weight": "70",
+      "targetWeight": "100",
+      "bmi": 24.2,
+      "bmiLevel": "Normal",
+      "goal": "gain",
+      "hypertension": "Yes",
+      "diabetes": "No",
+      "activityLevel": "active",
+      "fitnessTypePreference": "auto",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "countryName": "Argentina"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 30,
+        "heightCm": 170,
+        "weightKg": 70,
+        "bmi": 24.2,
+        "bmiLevel": "Normal",
+        "hypertension": "Yes",
+        "diabetes": "No",
+        "activityLevel": "active",
+        "goal": "gain",
+        "fitnessGoal": "Weight Gain",
+        "fitnessType": "Muscular Fitness"
+      },
+      "health": {
+        "bmr": 1618,
+        "tdee": 2791,
+        "calorieTarget": 3091,
+        "daysToGoal": 365,
+        "targetWeight": 100
+      },
+      "workout": {
+        "title": "Muscle Building Program · Monday",
+        "subtitle": "Pairs with Monday meals — Muscle-building surplus",
+        "durationMin": 50,
+        "caloriesBurn": 280,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Squats",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 2,
+            "name": "Deadlifts",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 3,
+            "name": "Bench presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          },
+          {
+            "id": 4,
+            "name": "Overhead presses",
+            "sets": "4 sets",
+            "reps": "8-12",
+            "level": "Beginner",
+            "muscles": "Strength",
+            "done": false
+          }
+        ],
+        "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+        "rawExercises": "Squats, deadlifts, bench presses, and overhead presses",
+        "dayIndex": 0,
+        "dayName": "Monday",
+        "theme": "Push (chest/shoulders)"
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, mushroon, green papper and water chestnut);Protein Intake: ( Baru Nuts, Beech Nuts, and black walnut); Juice : (Apple juice, Mango, and Beetroot Juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a medical professional, but I can give you general advice that you should talk to your healthcare provider before making any changes to your exercise or diet, especially if you have hypertension. It is important to work with a health care professional to create an individualized plan based on your unique health needs. Always consult a health care professional or dietician for personalized advice based on your specific medical condition, as high blood pressure requires careful management of diet and exercise. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your personal doctor or a professional counselor."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 70,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 70.3,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 70.6,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 70.9,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 71.2,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 71.5,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 71.8,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 72.1,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 72.4,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 72.7,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 73,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 73.3,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 73.6,
+          "pct": 100
+        }
+      ],
+      "workoutWeek": {
+        "title": "Muscle Building Program",
+        "subtitle": "7-day ML plan aligned with your weekly meals",
+        "days": [
+          {
+            "day": 1,
+            "dayName": "Monday",
+            "theme": "Push (chest/shoulders)",
+            "dietTheme": "Muscle-building surplus",
+            "subtitle": "Pairs with Monday meals — Muscle-building surplus",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 2,
+            "dayName": "Tuesday",
+            "theme": "Pull (back/biceps)",
+            "dietTheme": "Push day nutrition",
+            "subtitle": "Pairs with Tuesday meals — Push day nutrition",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Cycling",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Swimming",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Running",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Dancing.",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 5,
+                "name": "Brisk walking",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Ellipticals, Indoor Rowers,Treadmills, Rowing machine",
+            "rawExercises": "Brisk walking, cycling, swimming, running , or dancing."
+          },
+          {
+            "day": 3,
+            "dayName": "Wednesday",
+            "theme": "Legs & glutes",
+            "dietTheme": "Pull day nutrition",
+            "subtitle": "Pairs with Wednesday meals — Pull day nutrition",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 4,
+            "dayName": "Thursday",
+            "theme": "Active recovery",
+            "dietTheme": "Leg day fuel",
+            "subtitle": "Pairs with Thursday meals — Leg day fuel",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 5,
+            "dayName": "Friday",
+            "theme": "Upper hypertrophy",
+            "dietTheme": "Recovery & carbs",
+            "subtitle": "Pairs with Friday meals — Recovery & carbs",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 6,
+            "dayName": "Saturday",
+            "theme": "Lower power",
+            "dietTheme": "Strength surplus",
+            "subtitle": "Pairs with Saturday meals — Strength surplus",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          },
+          {
+            "day": 7,
+            "dayName": "Sunday",
+            "theme": "Mobility & abs",
+            "dietTheme": "Refuel & grow",
+            "subtitle": "Pairs with Sunday meals — Refuel & grow",
+            "durationMin": 50,
+            "caloriesBurn": 280,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Bench presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Overhead presses",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Squats",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              },
+              {
+                "id": 4,
+                "name": "Deadlifts",
+                "sets": "4 sets",
+                "reps": "8-12",
+                "level": "Beginner",
+                "muscles": "Strength",
+                "done": false
+              }
+            ],
+            "equipment": "Light athletic shoes, resistance bands, and light dumbbells.",
+            "rawExercises": "Squats, deadlifts, bench presses, and overhead presses"
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-06-05T02:00:56.225Z"
+  },
+  {
+    "id": "101769c5-4cd9-40ce-9bbc-79bb32f9c35d",
+    "name": "Talha Ahamd",
+    "email": "talhanaveedgoku1234@gmail.com",
+    "passwordHash": "$2b$10$BeYnCsgIQAQ6P9UG6A3yOe0dhamTAfZlMbc0ydivDdjs80tJEL.22",
+    "profile": {
+      "name": "Abdullah ",
+      "age": "23",
+      "gender": "Male",
+      "height": "170",
+      "weight": "80",
+      "targetWeight": "60",
+      "bmi": 27.7,
+      "bmiLevel": "Overweight",
+      "goal": "maintain",
+      "hypertension": "No",
+      "diabetes": "Yes",
+      "activityLevel": "active",
+      "fitnessTypePreference": "cardio",
+      "countryCode": "PK",
+      "country": "Pakistan",
+      "countryName": "Pakistan"
+    },
+    "plan": {
+      "matchQuality": "high",
+      "profile": {
+        "sex": "Male",
+        "age": 23,
+        "heightCm": 170,
+        "weightKg": 80,
+        "bmi": 27.7,
+        "bmiLevel": "Overweight",
+        "hypertension": "No",
+        "diabetes": "Yes",
+        "activityLevel": "active",
+        "goal": "maintain",
+        "fitnessGoal": "Weight Loss",
+        "fitnessType": "Cardio Fitness"
+      },
+      "health": {
+        "bmr": 1753,
+        "tdee": 3024,
+        "calorieTarget": 3024,
+        "daysToGoal": 280,
+        "targetWeight": 60
+      },
+      "workout": {
+        "title": "Fat Loss & Cardio Program · Monday",
+        "subtitle": "Pairs with Monday meals — Balanced macros",
+        "durationMin": 45,
+        "caloriesBurn": 350,
+        "difficulty": "Beginner",
+        "exercises": [
+          {
+            "id": 1,
+            "name": "Walking",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": true
+          },
+          {
+            "id": 2,
+            "name": "Yoga",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": true
+          },
+          {
+            "id": 3,
+            "name": "Swimming.",
+            "sets": "1 session",
+            "reps": "20-30 min",
+            "level": "Beginner",
+            "muscles": "Cardio",
+            "done": true
+          }
+        ],
+        "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+        "rawExercises": "Walking, Yoga, Swimming.",
+        "dayIndex": 0,
+        "dayName": "Monday",
+        "theme": "Full-body strength"
+      },
+      "diet": {
+        "plan": "Vegetables: (Garlic, Mushroom, Green Papper, Icebetg Lettuce); Protein Intake: (Baru Nuts, Beech Nuts, Hemp Seeds, Cheese Spandwich); Juice: (Apple Juice, Mango juice,and Beetroot juice)",
+        "recommendation": "Follow a regular exercise schedule. Adhere to the exercise and diet plan to get better results. I'm not a doctor, but I give you general advice on weight loss exercises and diet plans. Individuals with diabetes need to consult with a health care professional, such as a registered dietitian or health care provider, to create an individualized plan that meets their unique needs. Also, avoid anything that can cause diabetes whether you are doing fitness or not. Here are some important tips:- Stay hydrated by drinking enough water throughout the day. Monitor your progress and adjust your diet and exercise routine accordingly. Get adequate sleep to support muscle recovery and overall health. Always monitor your situation, and consult your doctor or a professional counselor. Always consult with your healthcare provider before starting any new diet or exercise program, especially if you have underlying health conditions like diabetes. They can provide guidance based on your specific health needs and may recommend additional strategies or medications if necessary. Consistency: Establish a consistent eating and exercise routine. Consistency is key when it comes to long-term weight management. NOTICE: Opt for whole grains over refined grains for added fiber. Limit added sugars and opt for natural sources like honey or fruits."
+      },
+      "weightProjection": [
+        {
+          "week": 0,
+          "weight": 80,
+          "pct": 8.333333333333332
+        },
+        {
+          "week": 1,
+          "weight": 80,
+          "pct": 16.666666666666664
+        },
+        {
+          "week": 2,
+          "weight": 80,
+          "pct": 25
+        },
+        {
+          "week": 3,
+          "weight": 80,
+          "pct": 33.33333333333333
+        },
+        {
+          "week": 4,
+          "weight": 80,
+          "pct": 41.66666666666667
+        },
+        {
+          "week": 5,
+          "weight": 80,
+          "pct": 50
+        },
+        {
+          "week": 6,
+          "weight": 80,
+          "pct": 58.333333333333336
+        },
+        {
+          "week": 7,
+          "weight": 80,
+          "pct": 66.66666666666666
+        },
+        {
+          "week": 8,
+          "weight": 80,
+          "pct": 75
+        },
+        {
+          "week": 9,
+          "weight": 80,
+          "pct": 83.33333333333334
+        },
+        {
+          "week": 10,
+          "weight": 80,
+          "pct": 91.66666666666666
+        },
+        {
+          "week": 11,
+          "weight": 80,
+          "pct": 100
+        },
+        {
+          "week": 12,
+          "weight": 80,
+          "pct": 100
+        }
+      ],
+      "workoutWeek": {
+        "title": "Fat Loss & Cardio Program",
+        "subtitle": "7-day ML plan aligned with your weekly meals",
+        "days": [
+          {
+            "day": 1,
+            "dayName": "Monday",
+            "theme": "Full-body strength",
+            "dietTheme": "Balanced macros",
+            "subtitle": "Pairs with Monday meals — Balanced macros",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": true
+              },
+              {
+                "id": 2,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": true
+              },
+              {
+                "id": 3,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": true
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          },
+          {
+            "day": 2,
+            "dayName": "Tuesday",
+            "theme": "Cardio session",
+            "dietTheme": "Strength maintenance",
+            "subtitle": "Pairs with Tuesday meals — Strength maintenance",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          },
+          {
+            "day": 3,
+            "dayName": "Wednesday",
+            "theme": "Core & stability",
+            "dietTheme": "Cardio balance",
+            "subtitle": "Pairs with Wednesday meals — Cardio balance",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          },
+          {
+            "day": 4,
+            "dayName": "Thursday",
+            "theme": "Upper body",
+            "dietTheme": "Core & stability",
+            "subtitle": "Pairs with Thursday meals — Core & stability",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          },
+          {
+            "day": 5,
+            "dayName": "Friday",
+            "theme": "Lower body",
+            "dietTheme": "Mixed training",
+            "subtitle": "Pairs with Friday meals — Mixed training",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          },
+          {
+            "day": 6,
+            "dayName": "Saturday",
+            "theme": "Mixed conditioning",
+            "dietTheme": "Active lifestyle",
+            "subtitle": "Pairs with Saturday meals — Active lifestyle",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          },
+          {
+            "day": 7,
+            "dayName": "Sunday",
+            "theme": "Recovery walk",
+            "dietTheme": "Recovery focus",
+            "subtitle": "Pairs with Sunday meals — Recovery focus",
+            "durationMin": 45,
+            "caloriesBurn": 350,
+            "difficulty": "Beginner",
+            "exercises": [
+              {
+                "id": 1,
+                "name": "Walking",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 2,
+                "name": "Yoga",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              },
+              {
+                "id": 3,
+                "name": "Swimming.",
+                "sets": "1 session",
+                "reps": "20-30 min",
+                "level": "Beginner",
+                "muscles": "Cardio",
+                "done": false
+              }
+            ],
+            "equipment": "Kettlebell, Dumbbells, Yoga Mat",
+            "rawExercises": "Walking, Yoga, Swimming."
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-06-05T02:31:34.371Z"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231254162602",
+    "project_id": "nutriflex-fyp",
+    "storage_bucket": "nutriflex-fyp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231254162602:android:478f8855096fd4eec164d3",
+        "android_client_info": {
+          "package_name": "com.nutriflex.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkyrI0AP1bevpqncZXQ08f_chu1j61pzA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

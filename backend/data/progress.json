@@ -1,0 +1,52 @@
+[
+  {
+    "id": "6ef8ceaa-2145-4416-9c24-6193978a574e",
+    "userId": "41166345-ff27-4cc1-8870-120b760dac40",
+    "weight": 70,
+    "bodyFat": null,
+    "note": "",
+    "date": "2026-06-04T23:50:22.266Z"
+  },
+  {
+    "id": "24d7a5d1-3bb3-44ae-8042-fda771c6aedf",
+    "userId": "f889083e-1fc3-4275-8876-2daf0a81829c",
+    "type": "workout",
+    "weight": 60,
+    "bodyFat": null,
+    "note": "Workout: Muscle Building Program — 4/4 exercises (Squats, Deadlifts, Bench presses, Overhead presses)",
+    "workoutTitle": "Muscle Building Program",
+    "exercisesCompleted": 4,
+    "exercisesTotal": 4,
+    "durationMin": 1,
+    "caloriesBurn": 280,
+    "date": "2026-06-05T01:21:44.828Z"
+  },
+  {
+    "id": "1ea8de3a-258c-4fe9-8d40-0cbe777614c1",
+    "userId": "b4344cd6-be7f-42dc-bdbf-4a0709de7ba6",
+    "type": "workout",
+    "weight": 70,
+    "bodyFat": null,
+    "note": "Workout: Muscle Building Program — 4/4 exercises (Squats, Deadlifts, Bench presses, Overhead presses)",
+    "workoutTitle": "Muscle Building Program",
+    "exercisesCompleted": 4,
+    "exercisesTotal": 4,
+    "durationMin": 1,
+    "caloriesBurn": 280,
+    "date": "2026-06-05T02:02:25.242Z"
+  },
+  {
+    "id": "09875e4b-fe5e-4fe9-9fa6-99010d90aec9",
+    "userId": "101769c5-4cd9-40ce-9bbc-79bb32f9c35d",
+    "type": "workout",
+    "weight": 80,
+    "bodyFat": null,
+    "note": "Workout: Fat Loss & Cardio Program · Monday — 3/3 exercises (Walking, Yoga, Swimming.)",
+    "workoutTitle": "Fat Loss & Cardio Program · Monday",
+    "exercisesCompleted": 3,
+    "exercisesTotal": 3,
+    "durationMin": 1,
+    "caloriesBurn": 350,
+    "date": "2026-06-05T10:21:44.251Z"
+  }
+]
