@@ -1,5 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
+import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import {
   ActivityIndicator,
@@ -17,6 +18,7 @@ import { ScreenBackground } from '../../src/components/ScreenBackground';
 import { AnimatedBlobs, PremiumImage } from '../../src/components/premium';
 import { PREMIUM_IMAGES } from '../../src/data/premiumImages';
 import { useUser } from '../../src/context/UserContext';
+import { usePremium } from '../../src/context/PremiumContext';
 import { useResponsiveLayout } from '../../src/hooks/useResponsiveLayout';
 import { sendChatMessage, getChatHistory, getToken } from '../../src/services/api';
 import { theme } from '../../src/theme';
@@ -29,7 +31,9 @@ function todayName() {
 }
 
 export default function AIChatScreen() {
+  const router = useRouter();
   const { profile, plan, aiDiet } = useUser();
+  const { isPremium, chatUsage, refreshPremium } = usePremium();
   const { horizontalPad, tabBarOffset, wp } = useResponsiveLayout();
   const [query, setQuery] = useState('');
   const [messages, setMessages] = useState<{ role: 'user' | 'ai'; text: string }[]>([]);
@@ -87,27 +91,37 @@ export default function AIChatScreen() {
   const send = async (text: string) => {
     if (!text.trim() || loading) return;
     if (!getToken()) {
-      Alert.alert('Sign in required', 'Log in to use the AI coach with your meal & workout plans');
+      Alert.alert('Sign in required', 'Log in to chat with your fitness coach about meals and workouts');
       return;
     }
     setMessages((m) => [...m, { role: 'user', text: text.trim() }]);
     setQuery('');
     setLoading(true);
     try {
-      const { reply, source } = await sendChatMessage(text.trim());
+      const res = await sendChatMessage(text.trim());
+      await refreshPremium();
       setMessages((m) => [
         ...m,
         {
           role: 'ai',
-          text: reply + (source === 'fallback' ? '\n\n_(Offline coach — add GROQ_API_KEY for full AI)_' : ''),
+          text: res.reply + (res.source === 'fallback' ? '\n\n_(Limited connectivity — try again shortly.)_' : ''),
         },
       ]);
     } catch (e) {
+      const err = e as Error & { code?: string };
+      if (err.message.includes('Free plan limit') || err.code === 'CHAT_LIMIT') {
+        Alert.alert('Chat limit reached', err.message, [
+          { text: 'Upgrade', onPress: () => router.push('/subscription') },
+          { text: 'OK', style: 'cancel' },
+        ]);
+        setMessages((m) => m.slice(0, -1));
+        return;
+      }
       setMessages((m) => [
         ...m,
         {
           role: 'ai',
-          text: `Could not reach server: ${(e as Error).message}. Start backend: cd backend && npm run restart`,
+          text: 'I could not reach the server right now. Please check your connection and try again.',
         },
       ]);
     } finally {
@@ -122,9 +136,14 @@ export default function AIChatScreen() {
         <LinearGradient colors={[...theme.colors.gradientHero]} style={[styles.header, { marginHorizontal: horizontalPad }]}>
           <Ionicons name="sparkles" size={theme.layout.iconLg} color="#fff" />
           <View style={styles.headerText}>
-            <Text style={styles.headerTitle}>AI Fitness Coach</Text>
+            <Text style={styles.headerTitle}>Fitness Coach</Text>
             <Text style={styles.headerSub}>
               {country} cuisine · {profile.goal} · {plan?.health.calorieTarget ?? '—'} kcal
+              {!isPremium && chatUsage.limit
+                ? ` · Chat ${chatUsage.used}/${chatUsage.limit} today`
+                : isPremium
+                  ? ' · Premium unlimited'
+                  : ''}
             </Text>
           </View>
         </LinearGradient>

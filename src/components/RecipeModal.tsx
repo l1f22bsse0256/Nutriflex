@@ -1,10 +1,16 @@
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
 import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { WebView } from 'react-native-webview';
 import type { DietFoodItem } from '../services/api';
-import { hasVerifiedMealVideo, resolveMealImage } from '../utils/mealMediaHelpers';
-import { recipeVideoHtml, toYouTubeEmbedUrl } from '../utils/youtube';
+import {
+  getMealYoutubeSearchUrl,
+  hasVerifiedMealVideo,
+  isMealMediaMissing,
+  isVerifiedMealMedia,
+  mealMediaLabel,
+  resolveMealImage,
+} from '../utils/mealMediaHelpers';
+import { openYoutubeUrl, recipeVideoHtml, resolveYouTubeVideoId, toYouTubeEmbedUrl } from '../utils/youtube';
 import { PremiumImage } from './premium/PremiumImage';
 import { RF, RS } from '../theme/responsive';
 import { theme } from '../theme';
@@ -26,15 +32,19 @@ export function RecipeModal({ visible, item, onClose, onWatchTutorial }: Props) 
   const name = resolveName(item);
   const steps = item.instructions?.length ? item.instructions : item.recipeSteps ?? [];
   const youtubeUrl = item.youtubeUrl || item.recipeVideoUrl || null;
-  const embedUrl = item.recipeEmbedUrl || toYouTubeEmbedUrl(youtubeUrl);
+  const resolvedVideoId = resolveYouTubeVideoId(item.youtubeVideoId, item.youtubeUrl, item.recipeVideoUrl);
+  const embedUrl = item.recipeEmbedUrl || toYouTubeEmbedUrl(youtubeUrl) || toYouTubeEmbedUrl(resolvedVideoId);
   const imageUri = resolveMealImage(item);
+  const mediaMissing = isMealMediaMissing(item);
   const verifiedVideo = hasVerifiedMealVideo(item);
+  const youtubeSearchUrl = getMealYoutubeSearchUrl(item);
 
   const openTutorial = () => {
-    if (onWatchTutorial) {
-      onWatchTutorial(item);
-      return;
-    }
+    if (onWatchTutorial) onWatchTutorial(item);
+  };
+
+  const openYoutubeSearch = () => {
+    if (youtubeSearchUrl) void openYoutubeUrl(youtubeSearchUrl);
   };
 
   return (
@@ -50,7 +60,15 @@ export function RecipeModal({ visible, item, onClose, onWatchTutorial }: Props) 
         </View>
 
         <ScrollView contentContainerStyle={styles.body} showsVerticalScrollIndicator={false}>
-          <PremiumImage uri={imageUri} style={styles.hero} priority="high" />
+          {mediaMissing || !imageUri ? (
+            <View style={styles.mediaPlaceholder}>
+              <Ionicons name="image-outline" size={36} color={theme.colors.textMuted} />
+              <Text style={styles.mediaPlaceholderText}>Photo unavailable</Text>
+            </View>
+          ) : (
+            <PremiumImage uri={imageUri} style={styles.hero} priority="high" />
+          )}
+          <Text style={styles.mediaLabel}>{mealMediaLabel(item)}</Text>
 
           <View style={styles.metaRow}>
             <Text style={styles.meta}>{item.kcal} kcal</Text>
@@ -59,12 +77,8 @@ export function RecipeModal({ visible, item, onClose, onWatchTutorial }: Props) 
             <Text style={styles.meta}>F {item.fat}g</Text>
           </View>
 
-          {item.mealCategory || item.mealArea ? (
-            <Text style={styles.tag}>{[item.mealCategory, item.mealArea].filter(Boolean).join(' · ')}</Text>
-          ) : null}
-
-          {item.matchedDish && item.matchedDish !== name ? (
-            <Text style={styles.matched}>Matched: {item.matchedDish}</Text>
+          {isVerifiedMealMedia(item) && item.mealCategory ? (
+            <Text style={styles.tag}>{item.mealCategory}</Text>
           ) : null}
 
           <Text style={styles.sectionTitle}>Cooking instructions</Text>
@@ -78,13 +92,13 @@ export function RecipeModal({ visible, item, onClose, onWatchTutorial }: Props) 
               </View>
             ))
           ) : (
-            <Text style={styles.empty}>No verified instructions available for this dish.</Text>
+            <Text style={styles.empty}>No cooking steps available for this dish.</Text>
           )}
 
           {embedUrl && verifiedVideo ? (
             <View style={styles.videoBlock}>
               <Text style={styles.sectionTitle}>Cooking video</Text>
-              <Text style={styles.videoHint}>Plays inside NutriFlex — original YouTube recipe</Text>
+              <Text style={styles.videoHint}>Cooking video</Text>
               <View style={styles.videoFrame}>
                 <WebView
                   source={{ html: recipeVideoHtml(embedUrl) }}
@@ -97,14 +111,19 @@ export function RecipeModal({ visible, item, onClose, onWatchTutorial }: Props) 
             </View>
           ) : null}
 
-          {verifiedVideo ? (
-            <View style={styles.actions}>
+          <View style={styles.actions}>
+            {verifiedVideo ? (
               <Pressable style={styles.youtubeBtn} onPress={openTutorial}>
                 <Ionicons name="logo-youtube" size={18} color="#fff" />
                 <Text style={styles.youtubeBtnText}>Open full-screen tutorial</Text>
               </Pressable>
-            </View>
-          ) : null}
+            ) : youtubeSearchUrl ? (
+              <Pressable style={styles.searchBtn} onPress={openYoutubeSearch}>
+                <Ionicons name="logo-youtube" size={18} color="#fff" />
+                <Text style={styles.youtubeBtnText}>Search recipe on YouTube</Text>
+              </Pressable>
+            ) : null}
+          </View>
         </ScrollView>
       </View>
     </Modal>
@@ -125,11 +144,33 @@ const styles = StyleSheet.create({
   title: { flex: 1, fontSize: RF(20), fontWeight: '800', color: theme.colors.text, lineHeight: RF(26) },
   closeBtn: { marginLeft: RS(8) },
   body: { padding: theme.spacing.lg, paddingBottom: RS(40) },
-  hero: { width: '100%', height: RS(220), borderRadius: theme.radius.xl, marginBottom: theme.spacing.md },
+  hero: { width: '100%', height: RS(220), borderRadius: theme.radius.xl, marginBottom: theme.spacing.sm },
+  mediaPlaceholder: {
+    width: '100%',
+    height: RS(220),
+    borderRadius: theme.radius.xl,
+    marginBottom: theme.spacing.sm,
+    backgroundColor: theme.colors.backgroundAlt,
+    borderWidth: 1,
+    borderColor: theme.colors.borderLight,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: RS(10),
+  },
+  mediaPlaceholderText: {
+    fontSize: RF(13),
+    fontWeight: '700',
+    color: theme.colors.textMuted,
+  },
+  mediaLabel: {
+    fontSize: RF(12),
+    fontWeight: '700',
+    color: theme.colors.primary,
+    marginBottom: theme.spacing.md,
+  },
   metaRow: { flexDirection: 'row', flexWrap: 'wrap', gap: RS(10), marginBottom: RS(8) },
   meta: { fontSize: RF(13), fontWeight: '700', color: theme.colors.textSecondary },
-  tag: { fontSize: RF(12), color: theme.colors.primary, fontWeight: '600', marginBottom: RS(6) },
-  matched: { fontSize: RF(12), color: theme.colors.textMuted, marginBottom: RS(12) },
+  tag: { fontSize: RF(12), color: theme.colors.textMuted, marginBottom: RS(12) },
   sectionTitle: { fontSize: RF(16), fontWeight: '800', color: theme.colors.text, marginTop: RS(8), marginBottom: RS(12) },
   stepRow: { flexDirection: 'row', gap: RS(10), marginBottom: RS(10), alignItems: 'flex-start' },
   stepNum: {
@@ -159,6 +200,15 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: RS(8),
     backgroundColor: '#c4302b',
+    paddingVertical: RS(14),
+    borderRadius: theme.radius.lg,
+  },
+  searchBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: RS(8),
+    backgroundColor: theme.colors.textSecondary,
     paddingVertical: RS(14),
     borderRadius: theme.radius.lg,
   },

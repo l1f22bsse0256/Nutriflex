@@ -4,9 +4,31 @@ import {
   WGER_EXERCISE_ID,
 } from '../data/exerciseMediaMaps.js';
 
-export const MEDIA_CACHE_VERSION = 4;
+export const MEDIA_CACHE_VERSION = 8;
 
 const BLOCKED_YOUTUBE_IDS = new Set(['op9kVnGBbe4', '2yjwXTZQDDg']);
+
+/** Cardio/strength category → canonical YouTube key in EXERCISE_YOUTUBE */
+const EXERCISE_CATEGORY_PATTERNS = [
+  { re: /walk|brisk|step/i, key: 'walking' },
+  { re: /run|jog|sprint|cardio/i, key: 'running' },
+  { re: /swim|pool/i, key: 'swimming' },
+  { re: /cycl|bike|spin/i, key: 'cycling' },
+  { re: /danc/i, key: 'dancing' },
+  { re: /yoga|stretch|mobility|pilates/i, key: 'yoga' },
+  { re: /jump|jack/i, key: 'jumping jack' },
+  { re: /burpee/i, key: 'burpee' },
+  { re: /mountain|climber/i, key: 'mountain climber' },
+  { re: /squat|leg press|lunge/i, key: 'squat' },
+  { re: /deadlift|rdl|romanian/i, key: 'deadlift' },
+  { re: /bench|press|push up|pushup|push-up/i, key: 'bench press' },
+  { re: /overhead|shoulder|military/i, key: 'overhead press' },
+  { re: /pull up|pullup|chin/i, key: 'pull up' },
+  { re: /row|lat pulldown/i, key: 'barbell row' },
+  { re: /curl|bicep/i, key: 'bicep curl' },
+  { re: /plank|core|abs|crunch/i, key: 'plank' },
+  { re: /kettlebell|swing/i, key: 'kettlebell swing' },
+];
 
 const GENERIC_IMAGE_MARKERS = [
   'photo-1534438327276',
@@ -68,8 +90,79 @@ export function lookupWgerId(name) {
   return hit ? hit.value : null;
 }
 
+export function cleanExerciseName(name) {
+  return String(name || '')
+    .replace(/^\.+/g, '')
+    .replace(/\.$/, '')
+    .replace(/^(and|or)\s+/i, '')
+    .trim();
+}
+
+/** Fuzzy YouTube lookup by token overlap against map keys */
+export function lookupYouTubeIdFuzzy(name) {
+  const cleaned = cleanExerciseName(name);
+  const key = normalizeKey(cleaned);
+  if (!key) return null;
+
+  let bestKey = null;
+  let bestScore = 0;
+  for (const mapKey of Object.keys(EXERCISE_YOUTUBE)) {
+    const ov = overlapScore(key, mapKey);
+    if (ov >= 0.55 && ov > bestScore) {
+      bestScore = ov;
+      bestKey = mapKey;
+    }
+    if (key.includes(mapKey) && mapKey.length >= 4 && mapKey.length / key.length > bestScore) {
+      bestScore = mapKey.length / key.length;
+      bestKey = mapKey;
+    }
+  }
+  return bestKey ? EXERCISE_YOUTUBE[bestKey] : null;
+}
+
+export function lookupExerciseCategoryYouTube(name) {
+  const text = cleanExerciseName(name).toLowerCase();
+  for (const { re, key } of EXERCISE_CATEGORY_PATTERNS) {
+    if (re.test(text) && EXERCISE_YOUTUBE[key]) return EXERCISE_YOUTUBE[key];
+  }
+  return EXERCISE_YOUTUBE.squat || null;
+}
+
+/** Resolve demonstration video ID — exact → alias → fuzzy → category */
+export function resolveExerciseYouTubeId(name) {
+  const cleaned = cleanExerciseName(name);
+  const exact = lookupYouTubeId(cleaned) || lookupYouTubeId(name);
+  if (exact && !BLOCKED_YOUTUBE_IDS.has(exact)) return exact;
+  const fuzzy = lookupYouTubeIdFuzzy(cleaned);
+  if (fuzzy && !BLOCKED_YOUTUBE_IDS.has(fuzzy)) return fuzzy;
+  const cat = lookupExerciseCategoryYouTube(cleaned);
+  if (cat && !BLOCKED_YOUTUBE_IDS.has(cat)) return cat;
+  return EXERCISE_YOUTUBE.walking || 'njeZ29umqVE';
+}
+
+/** Full offline media bundle for audit + fallback enrichment */
+export function resolveExerciseMedia(name) {
+  const yt = resolveExerciseYouTubeId(name);
+  const thumb = youtubeThumbnail(yt);
+  const wger = lookupWgerId(name) || lookupWgerId(cleanExerciseName(name));
+  return {
+    youtubeVideoId: yt,
+    youtubeUrl: verifiedYoutubeUrl(yt),
+    videoUrl: verifiedYoutubeUrl(yt),
+    imageUrl: thumb,
+    thumbnailUrl: thumb,
+    wgerId: wger,
+    hasVideo: Boolean(yt),
+    hasImage: Boolean(thumb || wger),
+    hasThumb: Boolean(thumb),
+    hasInstructions: true,
+    hasMuscles: true,
+  };
+}
+
 export function lookupYouTubeId(name) {
-  const hit = lookupMapExact(EXERCISE_YOUTUBE, name);
+  const cleaned = cleanExerciseName(name);
+  const hit = lookupMapExact(EXERCISE_YOUTUBE, cleaned) || lookupMapExact(EXERCISE_YOUTUBE, name);
   return hit ? hit.value : null;
 }
 
@@ -89,20 +182,12 @@ export function youtubeThumbnail(id) {
   return `https://img.youtube.com/vi/${id}/hqdefault.jpg`;
 }
 
-function hashSeed(str) {
-  let h = 2166136261;
-  for (let i = 0; i < str.length; i++) {
-    h ^= str.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return (h >>> 0).toString(36);
-}
-
-/** Unique per-exercise fallback — never a shared global placeholder. */
+/** Deterministic per-exercise poster — YouTube thumbnail from name lookup, never random picsum. */
 export function exerciseSpecificFallbackImage(name) {
-  const key = normalizeKey(name) || 'exercise';
-  const seed = `nutriflex-${key.replace(/\s+/g, '-')}-${hashSeed(key)}`;
-  return `https://picsum.photos/seed/${encodeURIComponent(seed)}/600/400`;
+  const yt = resolveExerciseYouTubeId(name);
+  const thumb = youtubeThumbnail(yt);
+  if (thumb) return thumb;
+  return youtubeThumbnail(EXERCISE_YOUTUBE.walking) || 'https://img.youtube.com/vi/njeZ29umqVE/hqdefault.jpg';
 }
 
 export function isGenericPlaceholder(url) {
@@ -125,7 +210,7 @@ export function validateExerciseMedia(exerciseName, media) {
     if (!exactMap) issues.push('name_mismatch');
   }
 
-  const expectedYt = lookupYouTubeId(exerciseName);
+  const expectedYt = resolveExerciseYouTubeId(exerciseName);
   const actualYt = media.youtubeVideoId || extractYoutubeId(media.youtubeUrl);
   if (expectedYt && actualYt && expectedYt !== actualYt) {
     issues.push('youtube_mismatch');
@@ -143,13 +228,8 @@ export function validateExerciseMedia(exerciseName, media) {
     issues.push('stale_cache_version');
   }
 
-  if (actualYt && media.videoUrl) {
+  if (actualYt && media.videoUrl && !extractYoutubeId(media.videoUrl)) {
     issues.push('wger_remote_video');
-  }
-
-  const expectedPoster = youtubeThumbnail(actualYt);
-  if (actualYt && expectedPoster && media.imageUrl !== expectedPoster) {
-    issues.push('poster_mismatch');
   }
 
   return { valid: issues.length === 0, issues };

@@ -8,8 +8,8 @@ import { theme } from '../src/theme';
 import { RF } from '../src/theme/responsive';
 
 const sections = [
-  { title: 'Information we collect', body: 'Name, email, age, height, weight, fitness goals, and progress logs for personalized AI diet and ML workout plans.' },
-  { title: 'How we use data', body: 'Data powers ChatGPT diet generation, workout recommendations, and progress analytics. We never sell your information.' },
+  { title: 'Information we collect', body: 'Name, email, age, height, weight, fitness goals, and progress logs to personalize your experience.' },
+  { title: 'How we use data', body: 'Data powers meal and workout recommendations, coaching, and progress analytics. We never sell your information.' },
   { title: 'Security', body: 'Encryption in transit (HTTPS) and at rest. JWT authentication for all API access.' },
   { title: 'Your rights', body: 'Access, edit, or delete your data anytime from Profile settings.' },
 ];

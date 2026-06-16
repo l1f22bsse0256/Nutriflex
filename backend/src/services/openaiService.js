@@ -1,8 +1,10 @@
 import OpenAI from 'openai';
-import { buildGoalBasedDiet, buildGoalBasedWeekDiet } from './goalMealBuilder.js';
-import { alignDietToCountry, enrichDietPlan, dietNeedsEnrichment } from './mealEnrichmentService.js';
-import { getCountryDishCatalog } from './countryMealDb.js';
+import { enrichDietPlan } from './mealEnrichmentService.js';
+import { getVerifiedDishPromptBlock } from './verifiedDishService.js';
 import { buildChatSystemPrompt } from './chatContextService.js';
+
+export const AI_DIET_SERVICE_UNAVAILABLE = 'AI_DIET_SERVICE_UNAVAILABLE';
+const AI_DIET_SOURCES = new Set(['groq-ai', 'openai']);
 
 let client = null;
 const dietCache = new Map();
@@ -52,32 +54,66 @@ function goalLabel(goal) {
   return 'maintain weight (balanced macros)';
 }
 
-function dietPrompt(profile, baseDiet, varietyToken = '') {
+function dietServiceUnavailable(detail = '') {
+  const err = new Error(AI_DIET_SERVICE_UNAVAILABLE);
+  err.code = AI_DIET_SERVICE_UNAVAILABLE;
+  if (detail) err.detail = detail;
+  throw err;
+}
+
+function dietPrompt(profile, varietyToken = '', options = {}) {
   const kcal = profile.calorieTarget || 2200;
   const label = profile.fitnessGoalLabel || goalLabel(profile.fitnessGoal);
   const goal = profile.fitnessGoal || 'maintain';
-  const sampleDay = baseDiet.days?.[0] || { meals: baseDiet.meals };
-  const baseJson = JSON.stringify(sampleDay.meals);
-  const dishCatalog = getCountryDishCatalog(profile.countryCode, profile.countryName)
-    .map((d) => d.name)
-    .slice(0, 20)
-    .join(', ');
+  const budget = profile.dietBudget || 'medium';
+  const budgetGuide =
+    budget === 'low'
+      ? 'LOW budget — economical local ingredients, street-food style, lentils/rice/eggs, avoid premium cuts.'
+      : budget === 'high'
+        ? 'HIGH budget — premium proteins, restaurant-quality dishes, varied ingredients.'
+        : 'MEDIUM budget — balanced home-cooked meals, moderate cost.';
+  const sampleMeals = JSON.stringify([
+    {
+      name: 'Breakfast',
+      items: [
+        {
+          food: `authentic ${profile.countryName} breakfast dish`,
+          kcal: 0,
+          protein: 0,
+          carbs: 0,
+          fat: 0,
+          recipeSteps: ['step1', 'step2', 'step3'],
+        },
+      ],
+    },
+    { name: 'Lunch', items: [{ food: `authentic ${profile.countryName} lunch dish`, kcal: 0, protein: 0, carbs: 0, fat: 0, recipeSteps: ['step1', 'step2', 'step3'] }] },
+    { name: 'Dinner', items: [{ food: `authentic ${profile.countryName} dinner dish`, kcal: 0, protein: 0, carbs: 0, fat: 0, recipeSteps: ['step1', 'step2', 'step3'] }] },
+    { name: 'Snack', items: [{ food: `authentic ${profile.countryName} snack`, kcal: 0, protein: 0, carbs: 0, fat: 0, recipeSteps: ['step1', 'step2', 'step3'] }] },
+  ]);
+  const verifiedMenu = getVerifiedDishPromptBlock(profile);
+  const workoutLines = (options.workoutWeek?.days || [])
+    .map((d, i) => `Day ${i + 1} (${d.dayName}): workout "${d.theme}" burns ~${d.caloriesBurn || 0} kcal`)
+    .join('\n');
+  const workoutBlock = workoutLines
+    ? `User's ACTUAL workout week (align diet macros/calories per day):\n${workoutLines}`
+    : 'Workout week themes: Mon strength, Tue cardio, Wed recovery, Thu intervals, Fri strength, Sat active, Sun light.';
   return `You are a clinical nutritionist. Create a customized 7-DAY (Monday–Sunday) meal plan from the user's FULL metrics below.
 User: ${profile.name || 'User'}, ${profile.sex}, age ${profile.age}, ${profile.weightKg}kg, ${profile.heightCm}cm, BMI ${profile.bmi} (${profile.bmiLevel || 'Normal'}).
 Target weight: ${profile.targetWeightKg}kg. Primary goal: ${label} (${goal}).
 Activity level: ${profile.activityLevel || 'moderate'}. Workout preference: ${profile.fitnessTypePreference || 'auto'}.
+Diet budget: ${budget.toUpperCase()}. ${budgetGuide}
 Health: hypertension ${profile.hypertension}, diabetes ${profile.diabetes}.
-BMR ${profile.bmr} kcal, TDEE ${profile.tdee} kcal. Daily calorie target: ${kcal} kcal EACH day.
+BMR ${profile.bmr} kcal, TDEE ${profile.tdee} kcal. Daily calorie target: ${kcal} kcal EACH day (derived from user metrics — do NOT use a generic number).
 Country: ${profile.countryName || 'Unknown'} (${profile.countryCode || ''}) — EVERY meal must be authentic ${profile.countryName} cuisine only.
 Cuisine guide: ${profile.cuisineGuide || 'Balanced local traditional foods'}.
-OFFICIAL ${profile.countryName} DISH NAMES (use ONLY these styles of real dish names in the "food" field — e.g. ${dishCatalog}):
-Never use generic Western meals (no plain oatmeal, grilled chicken salad, salmon bowl) unless that country eats them daily.
-Spell dish names in clear English suitable for recipe lookup (e.g. "Chicken Biryani", "Daal", "Chapati", "Fish Curry").
-Each day must have DIFFERENT dishes (no repeating the same breakfast all week). Align higher carbs on training days and lighter meals on rest days.
-Workout week themes: Mon strength, Tue cardio, Wed recovery, Thu intervals, Fri strength, Sat active, Sun light.
+VERIFIED DISH LIBRARY — you MUST use ONLY these exact dish names (copy spelling exactly, one per meal item):
+${verifiedMenu}
+Do NOT invent, paraphrase, or combine dish names. Pick from the list above for each meal slot and country budget (${budget}).
+Each day must use DIFFERENT dishes from the library (no repeating the same breakfast all week).
+${workoutBlock}
 
 Sample meal structure (vary dishes daily, keep meal slots Breakfast/Lunch/Dinner/Snack):
-${baseJson}
+${sampleMeals}
 
 Each food item needs recipeSteps: 3-4 short cooking steps in English.
 Return ONLY valid JSON:
@@ -194,44 +230,74 @@ async function callOpenAI(prompt, retries = 2) {
   return null;
 }
 
-/** Free-tier compatible OpenAI API (use when OpenAI billing has no quota) */
+function groqDietModels() {
+  const preferred = process.env.GROQ_MODEL?.trim();
+  return [...new Set([preferred, 'llama-3.1-8b-instant', 'llama-3.3-70b-versatile'].filter(Boolean))];
+}
+
+/** Free-tier Groq — rotates models on 429 (each model has separate rate limits). */
 async function callGroq(prompt) {
   const key = process.env.GROQ_API_KEY?.trim();
   if (!key) return null;
-  const model = process.env.GROQ_MODEL?.trim() || 'llama-3.3-70b-versatile';
-  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${key}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      model,
-      messages: [
-        {
-          role: 'system',
-          content:
-            'You output JSON meal plans using the user country cuisine. Never default to generic Western meals when a country is specified. Honor goal and local food culture.',
+
+  const models = groqDietModels();
+  let lastError = null;
+
+  for (const model of models) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${key}`,
+          'Content-Type': 'application/json',
         },
-        { role: 'user', content: prompt },
-      ],
-      response_format: { type: 'json_object' },
-      max_tokens: 4000,
-      temperature: 0.9,
-    }),
-  });
-  if (!res.ok) {
-    const err = await res.text();
-    throw new Error(`Groq ${res.status}: ${err.slice(0, 200)}`);
+        body: JSON.stringify({
+          model,
+          messages: [
+            {
+              role: 'system',
+              content:
+                'You output JSON meal plans using ONLY exact dish names from the verified library in the user prompt. Never invent new dish names. Honor goal, budget, and local cuisine.',
+            },
+            { role: 'user', content: prompt },
+          ],
+          response_format: { type: 'json_object' },
+          max_tokens: 3200,
+          temperature: 0.9,
+        }),
+      });
+
+      if (res.status === 429) {
+        lastError = new Error(`Groq 429 (${model})`);
+        await sleep(attempt === 0 ? 800 : 1500);
+        continue;
+      }
+
+      if (!res.ok) {
+        const err = await res.text();
+        lastError = new Error(`Groq ${res.status}: ${err.slice(0, 200)}`);
+        break;
+      }
+
+      const data = await res.json();
+      if (model !== models[0]) {
+        console.log(`Groq diet succeeded on fallback model: ${model}`);
+      }
+      return parseDietJson(data.choices[0].message.content);
+    }
   }
-  const data = await res.json();
-  return parseDietJson(data.choices[0].message.content);
+
+  throw lastError || new Error('Groq diet failed');
 }
 
 function getCached(key) {
   const hit = dietCache.get(key);
   if (!hit) return null;
   if (Date.now() - hit.at > DIET_CACHE_TTL_MS) {
+    dietCache.delete(key);
+    return null;
+  }
+  if (!AI_DIET_SOURCES.has(hit.diet?.source)) {
     dietCache.delete(key);
     return null;
   }
@@ -248,12 +314,12 @@ async function finalizeDiet(parsed, source, profile) {
     source,
     advice: (parsed.advice || `Personalized 7-day ${profile.countryName || ''} meal plan.`).trim(),
   };
-  diet = alignDietToCountry(diet, profile);
   return enrichDietPlan(diet, profile);
 }
 
 async function generateWithGroq(prompt, ck, profile) {
   const parsed = await callGroq(prompt);
+  if (!parsed) dietServiceUnavailable('Groq returned empty response');
   const diet = await finalizeDiet(parsed, 'groq-ai', profile);
   setCache(ck, diet);
   console.log('7-day diet generated via Groq AI');
@@ -262,22 +328,26 @@ async function generateWithGroq(prompt, ck, profile) {
 
 async function generateWithOpenAI(prompt, ck, profile) {
   const parsed = await callOpenAI(prompt);
+  if (!parsed) dietServiceUnavailable('OpenAI returned empty response');
   const diet = await finalizeDiet(parsed, 'openai', profile);
   setCache(ck, diet);
   console.log('7-day diet generated via OpenAI (ChatGPT)');
   return diet;
 }
 
-export async function generateDietPlan(profile, _datasetDiet, cacheKey = '', skipCache = false) {
-  const baseDiet = buildGoalBasedWeekDiet(profile);
+export async function generateDietPlan(profile, cacheKey = '', skipCache = false, options = {}) {
+  if (!aiDietConfigured()) {
+    dietServiceUnavailable('No Groq or OpenAI API key configured');
+  }
+
   const varietyToken = skipCache ? String(Date.now()) : '';
-  const prompt = dietPrompt(profile, baseDiet, varietyToken);
+  const prompt = dietPrompt(profile, varietyToken, options);
   const ck = cacheKey || JSON.stringify(profile);
+
   if (!skipCache) {
     const cached = getCached(ck);
     if (cached) {
-      const aligned = alignDietToCountry(cached, profile);
-      const out = dietNeedsEnrichment(aligned) ? await enrichDietPlan(aligned, profile) : aligned;
+      const out = await enrichDietPlan(cached, profile);
       return { ...out, source: cached.source, cached: true };
     }
   }
@@ -286,11 +356,7 @@ export async function generateDietPlan(profile, _datasetDiet, cacheKey = '', ski
 
   if (provider === 'groq') {
     if (!isValidGroqKey()) {
-      const err = new Error(
-        'GROQ_API_KEY missing or invalid (must start with gsk_). Get one at https://console.groq.com and add to backend/.env',
-      );
-      err.code = 'GROQ_NOT_CONFIGURED';
-      throw err;
+      dietServiceUnavailable('GROQ_API_KEY missing or invalid');
     }
     try {
       const diet = await generateWithGroq(prompt, ck, profile);
@@ -299,37 +365,27 @@ export async function generateDietPlan(profile, _datasetDiet, cacheKey = '', ski
       );
       return diet;
     } catch (e) {
-      console.warn('Groq diet error, using country fallback template:', e.message?.slice(0, 120));
-      const fallback = await enrichDietPlan(baseDiet, profile);
-      const out = { ...fallback, source: 'country-fallback', cached: false };
-      setCache(ck, out);
-      return out;
+      console.error('Groq diet error:', e.message?.slice(0, 200));
+      dietServiceUnavailable(e.message?.slice(0, 200));
     }
   }
 
   if (provider === 'openai') {
     if (!isValidOpenAIKey()) {
-      throw new Error('OPENAI_API_KEY missing. Set it in backend/.env or use AI_DIET_PROVIDER=groq');
+      dietServiceUnavailable('OPENAI_API_KEY missing');
     }
     try {
       return await generateWithOpenAI(prompt, ck, profile);
     } catch (e) {
-      if (isQuotaError(e) && isValidGroqKey()) {
-        console.warn('OpenAI quota exceeded — switching to Groq for this request');
-        return await generateWithGroq(prompt, ck, profile);
-      }
+      console.error('OpenAI diet error:', e.message?.slice(0, 200));
       if (isQuotaError(e)) {
-        const err = new Error(
-          'OPENAI_QUOTA_EXCEEDED: Add billing at platform.openai.com OR set GROQ_API_KEY in backend/.env',
-        );
-        err.code = 'OPENAI_QUOTA_EXCEEDED';
-        throw err;
+        dietServiceUnavailable('OpenAI quota or rate limit exceeded');
       }
-      throw e;
+      dietServiceUnavailable(e.message?.slice(0, 200));
     }
   }
 
-  return await fallbackDiet(_datasetDiet, profile);
+  dietServiceUnavailable('AI diet provider not configured');
 }
 
 function sleep(ms) {
@@ -431,32 +487,6 @@ async function callGroqChat(system, message, history) {
   }
 
   throw lastError || new Error('Groq chat failed');
-}
-
-async function fallbackDiet(datasetDiet, profile) {
-  const catalog = getCountryDishCatalog(profile.countryCode, profile.countryName);
-  const dishA = catalog[0]?.name || 'Traditional breakfast';
-  const dishB = catalog[1]?.name || 'Traditional lunch';
-  const dishC = catalog[2]?.name || 'Traditional dinner';
-  const dayNames = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
-  const days = dayNames.map((dayName, i) => ({
-    day: i + 1,
-    dayName,
-    theme: `${profile.countryName} cuisine`,
-    meals: [
-      { name: 'Breakfast', items: [{ food: dishA, kcal: 350, protein: 12, carbs: 55, fat: 8 }] },
-      { name: 'Lunch', items: [{ food: dishB, kcal: 450, protein: 35, carbs: 45, fat: 12 }] },
-      { name: 'Dinner', items: [{ food: dishC, kcal: 400, protein: 30, carbs: 20, fat: 18 }] },
-    ],
-    totalKcal: profile.calorieTarget || 2200,
-  }));
-  const diet = {
-    days,
-    totalKcal: profile.calorieTarget || 2200,
-    advice: `7-day ${profile.countryName} meal template — add GROQ_API_KEY for full AI variety.`,
-    source: 'dataset',
-  };
-  return enrichDietPlan(alignDietToCountry(diet, profile), profile);
 }
 
 function fallbackChat(message, context) {

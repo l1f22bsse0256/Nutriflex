@@ -4,11 +4,13 @@
   "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index.js",
+    "start": "node scripts/free-port.js && node src/index.js",
     "stop": "node scripts/free-port.js",
     "restart": "node scripts/free-port.js && node src/index.js",
-    "dev": "node --watch src/index.js",
+    "dev": "node scripts/free-port.js && node --watch src/index.js",
     "import-data": "node scripts/import-xlsx.js",
+    "train-ml": "node scripts/train-ml.cjs",
+    "validate-production": "node scripts/validate-production.js",
     "enrich-exercises": "node scripts/enrich-dataset-exercises.js",
     "migrate-mongo": "node scripts/migrate-json-to-mongo.js"
   },
@@ -23,6 +25,7 @@
     "node-cron": "^4.2.1",
     "nodemailer": "^8.0.10",
     "openai": "^6.42.0",
+    "stripe": "^22.2.1",
     "uuid": "^14.0.0",
     "xlsx": "^0.18.5"
   }

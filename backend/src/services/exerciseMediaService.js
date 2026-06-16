@@ -1,4 +1,4 @@
-import { DATASET_EXERCISE_NAMES } from '../data/exerciseMediaMaps.js';
+import { DATASET_EXERCISE_NAMES, EXERCISE_YOUTUBE, EXERCISE_YOUTUBE_ALTS, exerciseImageForKey } from '../data/exerciseMediaMaps.js';
 import { getCachedExerciseMedia, saveCachedExerciseMedia } from './exerciseMediaRepo.js';
 import { syncWorkoutForDay } from './weekPlanBuilder.js';
 import {
@@ -11,7 +11,10 @@ import {
   lookupWgerId,
   lookupYouTubeId,
   normalizeKey,
+  cleanExerciseName,
   overlapScore,
+  resolveCanonicalKey,
+  resolveExerciseYouTubeId,
   validateExerciseMedia,
   verifiedYoutubeUrl,
   youtubeThumbnail,
@@ -19,6 +22,12 @@ import {
 
 const WGER_API = 'https://wger.de/api/v2';
 const memoryCache = new Map();
+
+function formatExerciseDisplayName(name) {
+  const cleaned = cleanExerciseName(name);
+  if (!cleaned) return 'Exercise';
+  return cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+}
 
 function buildSearchTerms(name) {
   const normalized = normalizeKey(name);
@@ -194,7 +203,7 @@ async function resolveExerciseImage(name, wgerId, info, ytId) {
 function finalizeMediaDoc(exerciseName, partial) {
   const youtubeVideoId =
     partial.youtubeVideoId ||
-    lookupYouTubeId(exerciseName) ||
+    resolveExerciseYouTubeId(exerciseName) ||
     extractYoutubeId(partial.youtubeUrl);
   const youtubeUrl = partial.youtubeUrl || verifiedYoutubeUrl(youtubeVideoId);
   const ytPoster = youtubeThumbnail(youtubeVideoId);
@@ -327,7 +336,7 @@ export async function searchExercise(name) {
 function buildFallbackExercise(exercise) {
   logUnmatched(exercise.name, 'no wger/youtube match');
   const targetMuscles = exercise.muscles || exercise.targetMuscles || 'Full body';
-  const ytId = lookupYouTubeId(exercise.name);
+  const ytId = resolveExerciseYouTubeId(exercise.name);
   return finalizeMediaDoc(exercise.name, {
     matchedName: exercise.name,
     matchedKey: normalizeKey(exercise.name),
@@ -358,15 +367,19 @@ export async function enrichExercise(exercise, ctx = {}) {
 
   let media = cached;
   const validation = validateExerciseMedia(exercise.name, media);
-  const expectedYt = lookupYouTubeId(exercise.name);
+  const expectedYt = resolveExerciseYouTubeId(exercise.name);
+  const legacyWgerVideo =
+    media?.videoUrl &&
+    /wger\.de|\/videos\/\d+\//i.test(String(media.videoUrl)) &&
+    !extractYoutubeId(media.videoUrl);
   const needsRefresh =
     !media ||
     !validation.valid ||
     media.source === 'fallback' ||
     isGenericPlaceholder(media.imageUrl) ||
-    media.videoUrl ||
+    legacyWgerVideo ||
     (expectedYt && media.youtubeVideoId !== expectedYt) ||
-    (!media.youtubeVideoId && !expectedYt && !media.videoUrl) ||
+    (!media.youtubeVideoId && !expectedYt) ||
     (media.mediaVersion ?? 0) < MEDIA_CACHE_VERSION;
 
   if (needsRefresh) {
@@ -396,7 +409,7 @@ export async function enrichExercise(exercise, ctx = {}) {
     name: exercise.name,
     imageUrl: media.imageUrl,
     thumbnailUrl: media.thumbnailUrl,
-    videoUrl: media.youtubeVideoId ? null : media.videoUrl,
+    videoUrl: media.youtubeVideoId ? verifiedYoutubeUrl(media.youtubeVideoId) : media.videoUrl,
     youtubeUrl: media.youtubeUrl,
     youtubeVideoId: media.youtubeVideoId || extractYoutubeId(media.youtubeUrl),
     instructions: media.instructions || [],
@@ -406,6 +419,9 @@ export async function enrichExercise(exercise, ctx = {}) {
     muscles: media.targetMuscles || exercise.muscles,
     level: media.difficulty || exercise.level,
     mediaSource: media.source,
+    source: media.source,
+    searchResult: media.searchResult,
+    mediaVersion: media.mediaVersion ?? MEDIA_CACHE_VERSION,
     matchedName: media.matchedName,
     wgerId: media.wgerId,
   };
@@ -419,28 +435,100 @@ async function enrichExerciseList(exercises, ctx) {
   return out;
 }
 
-/** Enrich every exercise in active workout + 7-day week */
+/** Pick a YouTube ID unique among other exercise types in this plan. */
+function pickUniqueYouTubeId(exerciseName, usedByOtherTypes) {
+  const canonical = resolveCanonicalKey(exerciseName);
+  const candidates = [];
+  const primary = resolveExerciseYouTubeId(exerciseName);
+  if (primary) candidates.push(primary);
+  for (const id of EXERCISE_YOUTUBE_ALTS[canonical] || []) {
+    if (!candidates.includes(id)) candidates.push(id);
+  }
+  for (const id of candidates) {
+    if (id && !usedByOtherTypes.has(id)) return id;
+  }
+  return primary || candidates[0] || null;
+}
+
+/** Enrich every exercise in active workout + 7-day week — unique media per exercise type */
 export async function enrichWorkoutPlan(plan) {
   if (!plan?.workout) return plan;
 
   const ctx = { equipment: plan.workout.equipment || 'Gym basics' };
-  const enrichedByKey = new Map();
+  /** Reuse exact media when the same exercise appears on multiple days */
+  const mediaByCanonical = new Map();
+  /** YouTube IDs assigned to other exercise types (not reused across different exercises) */
+  const youtubeByCanonical = new Map();
+  const usedImageUrls = new Set();
 
-  async function getEnriched(ex) {
-    const key = normalizeKey(ex.name);
-    if (!key) return ex;
-    if (!enrichedByKey.has(key)) {
-      enrichedByKey.set(key, await enrichExercise(ex, ctx));
+  async function enrichUnique(ex, slotKey) {
+    const canonical = resolveCanonicalKey(ex.name);
+
+    if (mediaByCanonical.has(canonical)) {
+      const cached = mediaByCanonical.get(canonical);
+      return { ...ex, ...cached, name: formatExerciseDisplayName(ex.name), done: ex.done };
     }
-    const base = enrichedByKey.get(key);
-    return {
-      ...base,
-      id: ex.id,
-      name: ex.name,
-      sets: ex.sets,
-      reps: ex.reps,
-      done: ex.done,
+
+    let enriched = await enrichExercise(ex, ctx);
+    const mappedYt = resolveExerciseYouTubeId(ex.name);
+    let yt =
+      mappedYt ||
+      enriched.youtubeVideoId ||
+      extractYoutubeId(enriched.videoUrl) ||
+      extractYoutubeId(enriched.youtubeUrl);
+
+    const takenByOther = new Set(
+      [...youtubeByCanonical.entries()]
+        .filter(([key]) => key !== canonical)
+        .map(([, id]) => id),
+    );
+    if (!yt || takenByOther.has(yt)) {
+      yt = pickUniqueYouTubeId(ex.name, takenByOther);
+    }
+
+    let img =
+      exerciseImageForKey(canonical, yt) ||
+      enriched.imageUrl ||
+      youtubeThumbnail(yt);
+    if (!img || isGenericPlaceholder(img)) {
+      img = youtubeThumbnail(yt) || exerciseSpecificFallbackImage(canonical);
+    }
+    if (usedImageUrls.has(img)) {
+      const altYt = pickUniqueYouTubeId(ex.name, new Set([...youtubeByCanonical.values()]));
+      if (altYt && altYt !== yt) {
+        yt = altYt;
+        img = exerciseImageForKey(canonical, yt) || youtubeThumbnail(yt) || exerciseSpecificFallbackImage(canonical);
+      }
+    }
+
+    const ytUrl = verifiedYoutubeUrl(yt);
+    const mediaSource =
+      resolveExerciseYouTubeId(ex.name) === yt ? enriched.mediaSource || 'youtube' : 'map-unique';
+    const media = {
+      imageUrl: img,
+      thumbnailUrl: youtubeThumbnail(yt) || img,
+      youtubeVideoId: yt,
+      youtubeUrl: ytUrl,
+      videoUrl: ytUrl,
+      instructions: enriched.instructions,
+      targetMuscles: enriched.targetMuscles || ex.muscles || ex.targetMuscles,
+      equipment: enriched.equipment || ex.equipment || ctx.equipment,
+      difficulty: enriched.difficulty || ex.level || ex.difficulty || 'Beginner',
+      muscles: enriched.targetMuscles || ex.muscles,
+      level: enriched.difficulty || ex.level,
+      mediaSource,
+      source: mediaSource,
+      searchResult: enriched.searchResult || `plan-enriched:${canonical}`,
+      mediaVersion: enriched.mediaVersion ?? MEDIA_CACHE_VERSION,
+      matchedName: enriched.matchedName || ex.name,
+      wgerId: enriched.wgerId,
     };
+
+    mediaByCanonical.set(canonical, media);
+    if (yt) youtubeByCanonical.set(canonical, yt);
+    if (img) usedImageUrls.add(img);
+
+    return { ...enriched, ...media, name: formatExerciseDisplayName(ex.name), done: ex.done };
   }
 
   let workoutWeek = plan.workoutWeek;
@@ -448,8 +536,11 @@ export async function enrichWorkoutPlan(plan) {
     const days = [];
     for (const day of workoutWeek.days) {
       const exercises = [];
-      for (const ex of day.exercises || []) {
-        exercises.push(await getEnriched(ex));
+      for (let i = 0; i < (day.exercises || []).length; i++) {
+        const ex = day.exercises[i];
+        exercises.push(
+          await enrichUnique(ex, `${day.day}-${i}-${normalizeKey(ex.name)}`),
+        );
       }
       days.push({ ...day, exercises });
     }
@@ -461,11 +552,15 @@ export async function enrichWorkoutPlan(plan) {
     ? syncWorkoutForDay({ ...plan, workoutWeek }, dayIndex)
     : {
         ...plan.workout,
-        exercises: await enrichExerciseList(plan.workout.exercises, ctx),
+        exercises: await Promise.all(
+          (plan.workout.exercises || []).map((ex, i) =>
+            enrichUnique(ex, `w-${i}-${normalizeKey(ex.name)}`),
+          ),
+        ),
       };
 
   console.log(
-    `[exercise-media] plan enriched unique=${enrichedByKey.size} days=${workoutWeek?.days?.length ?? 0}`,
+    `[exercise-media] plan enriched types=${mediaByCanonical.size} days=${workoutWeek?.days?.length ?? 0}`,
   );
 
   return { ...plan, workout, workoutWeek };
@@ -519,6 +614,8 @@ export function flattenWorkoutExercises(plan) {
         sets: ex.sets,
         reps: ex.reps,
         source: ex.mediaSource ?? ex.source ?? 'unknown',
+        searchResult: ex.searchResult ?? null,
+        mediaVersion: ex.mediaVersion ?? MEDIA_CACHE_VERSION,
         matchedName: ex.matchedName ?? null,
       });
     }

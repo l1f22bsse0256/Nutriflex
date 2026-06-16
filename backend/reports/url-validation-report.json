@@ -1,0 +1,3497 @@
+{
+  "generatedAt": "2026-06-14T22:43:01.655Z",
+  "entries": [
+    {
+      "type": "workout_image",
+      "label": "Brisk walking",
+      "url": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Brisk walking",
+      "url": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Cycling",
+      "url": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Cycling",
+      "url": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Swimming",
+      "url": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Swimming",
+      "url": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Running",
+      "url": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Running",
+      "url": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Dancing",
+      "url": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Dancing",
+      "url": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Squats",
+      "url": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Squats",
+      "url": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Deadlifts",
+      "url": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Deadlifts",
+      "url": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Bench presses",
+      "url": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Bench presses",
+      "url": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_image",
+      "label": "Overhead presses",
+      "url": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "workout_video",
+      "label": "Overhead presses",
+      "url": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://img.youtube.com/vi/ptkNY3lUvCM/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Vegetable upma",
+      "url": "https://www.youtube.com/watch?v=ptkNY3lUvCM",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://www.themealdb.com/images/media/meals/qrtpyw1663908004.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Daal chawal",
+      "url": "https://www.youtube.com/watch?v=J4D855Q9-jg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://www.themealdb.com/images/media/meals/vyjbop2585905011.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Chana masala with roti",
+      "url": "https://www.youtube.com/watch?v=EL9X-P98m2Q",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Roasted chana",
+      "url": "https://www.youtube.com/watch?v=YEGuTbpJckM",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://img.youtube.com/vi/e3aEI1xA4dQ/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Vegetable upma",
+      "url": "https://www.youtube.com/watch?v=e3aEI1xA4dQ",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://img.youtube.com/vi/ca51e7nMI2g/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Daal chawal",
+      "url": "https://www.youtube.com/watch?v=ca51e7nMI2g",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://img.youtube.com/vi/EL9X-P98m2Q/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-roasted-chana-d2-snack-7-mjshj5/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://picsum.photos/seed/nutriflex-meal-vegetable-upma-d3-breakfast-8-1k9lcc3/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://img.youtube.com/vi/J4D855Q9-jg/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chana-masala-with-roti-d3-dinner-10-v0okbp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-roasted-chana-d3-snack-11-1i13mmj/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://picsum.photos/seed/nutriflex-meal-vegetable-upma-d4-breakfast-12-a7qdhd/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://picsum.photos/seed/nutriflex-meal-daal-chawal-d4-lunch-13-mbsyk1/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chana-masala-with-roti-d4-dinner-14-1o25p0c/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-roasted-chana-d4-snack-15-1u3ujxk/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://picsum.photos/seed/nutriflex-meal-vegetable-upma-d5-breakfast-16-1n3qul8/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://picsum.photos/seed/nutriflex-meal-daal-chawal-d5-lunch-17-r84lww/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chana-masala-with-roti-d5-dinner-18-16o9gz3/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-roasted-chana-d5-snack-19-exp8dp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://picsum.photos/seed/nutriflex-meal-vegetable-upma-d6-breakfast-20-12dzre2/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://picsum.photos/seed/nutriflex-meal-daal-chawal-d6-lunch-21-1qcnwpy/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chana-masala-with-roti-d6-dinner-22-1tg2ksb/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-roasted-chana-d6-snack-23-6paofb/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable upma",
+      "url": "https://picsum.photos/seed/nutriflex-meal-vegetable-upma-d7-breakfast-24-lrwvqz/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Daal chawal",
+      "url": "https://picsum.photos/seed/nutriflex-meal-daal-chawal-d7-lunch-25-1904fp7/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chana masala with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chana-masala-with-roti-d7-dinner-26-evuvxk/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-roasted-chana-d7-snack-27-o8jewm/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Paratha with omelette",
+      "url": "https://www.youtube.com/watch?v=qXPhVYpQLPA",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://www.themealdb.com/images/media/meals/uuxwvq1483908761.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Chicken karahi with roti",
+      "url": "https://www.youtube.com/watch?v=IO0issT0Rmc",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Fish curry with rice",
+      "url": "https://www.youtube.com/watch?v=FXtCris37nE",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://www.themealdb.com/images/media/meals/advant4081683107558.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Fruit with yogurt",
+      "url": "https://www.youtube.com/watch?v=JE8crtueXs8",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://img.youtube.com/vi/qXPhVYpQLPA/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://img.youtube.com/vi/IO0issT0Rmc/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://img.youtube.com/vi/FXtCris37nE/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://img.youtube.com/vi/JE8crtueXs8/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paratha-with-omelette-d3-breakfast-8-cd7762/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chicken-karahi-with-roti-d3-lunch-9-1fy5g04/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-rice-d3-dinner-10-1n928er/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-with-yogurt-d3-snack-11-1x86y7/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paratha-with-omelette-d4-breakfast-12-pe0b96/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chicken-karahi-with-roti-d4-lunch-13-1o4ca/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-rice-d4-dinner-14-1rndw8m/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-with-yogurt-d4-snack-15-ltfj1o/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paratha-with-omelette-d5-breakfast-16-ft5k33/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chicken-karahi-with-roti-d5-lunch-17-1fzx9sr/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-rice-d5-dinner-18-1rt6p1d/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-with-yogurt-d5-snack-19-3qyuvd/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paratha-with-omelette-d6-breakfast-20-1lnmnf9/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chicken-karahi-with-roti-d6-lunch-21-1m0hatl/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-rice-d6-dinner-22-14tby95/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-with-yogurt-d6-snack-23-emkvzn/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paratha with omelette",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paratha-with-omelette-d7-breakfast-24-tt71tg/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken karahi with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chicken-karahi-with-roti-d7-lunch-25-1vyhx50/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-rice-d7-dinner-26-5crzz2/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit with yogurt",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-with-yogurt-d7-snack-27-1pe8zei/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Nihari with naan",
+      "url": "https://www.themealdb.com/images/media/meals/ssrrrs1503664277.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Mutton biryani with raita",
+      "url": "https://www.youtube.com/watch?v=r7SYVSG5nxo",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://www.themealdb.com/images/media/meals/wyxwsp1486976797.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Butter chicken with naan",
+      "url": "https://www.youtube.com/watch?v=RKNogWbAivY",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://img.youtube.com/vi/3zX4v3Yv_V8/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Premium lassi & dates",
+      "url": "https://www.youtube.com/watch?v=3zX4v3Yv_V8",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://img.youtube.com/vi/iJUdcbCoIcA/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Mutton biryani with raita",
+      "url": "https://www.youtube.com/watch?v=iJUdcbCoIcA",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://img.youtube.com/vi/RKNogWbAivY/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://img.youtube.com/vi/Szfb-6hleiU/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Premium lassi & dates",
+      "url": "https://www.youtube.com/watch?v=Szfb-6hleiU",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Nihari with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-nihari-with-naan-d3-breakfast-8-14q6ul9/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://img.youtube.com/vi/r7SYVSG5nxo/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-with-naan-d3-dinner-10-403m2a/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://picsum.photos/seed/nutriflex-meal-premium-lassi-dates-d3-snack-11-3mor8t/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Nihari with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-nihari-with-naan-d4-breakfast-12-1wghst3/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-mutton-biryani-with-raita-d4-lunch-13-5h370b/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-with-naan-d4-dinner-14-139j1e7/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://picsum.photos/seed/nutriflex-meal-premium-lassi-dates-d4-snack-15-1im21ji/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Nihari with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-nihari-with-naan-d5-breakfast-16-psx35m/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-mutton-biryani-with-raita-d5-lunch-17-gvg6mi/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-with-naan-d5-dinner-18-t51fl0/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://picsum.photos/seed/nutriflex-meal-premium-lassi-dates-d5-snack-19-1l1vrgb/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Nihari with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-nihari-with-naan-d6-breakfast-20-nlgozg/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-mutton-biryani-with-raita-d6-lunch-21-1dz441o/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-with-naan-d6-dinner-22-1y6cmmo/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://picsum.photos/seed/nutriflex-meal-premium-lassi-dates-d6-snack-23-1hzoqp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Nihari with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-nihari-with-naan-d7-breakfast-24-tkckhx/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mutton biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-mutton-biryani-with-raita-d7-lunch-25-d9v9c1/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter chicken with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-with-naan-d7-dinner-26-119r0or/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Premium lassi & dates",
+      "url": "https://picsum.photos/seed/nutriflex-meal-premium-lassi-dates-d7-snack-27-11cei34/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Idli with sambar",
+      "url": "https://img.youtube.com/vi/3duuGV-D3Wo/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Idli with sambar",
+      "url": "https://www.youtube.com/watch?v=3duuGV-D3Wo",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Palak paneer with roti",
+      "url": "https://img.youtube.com/vi/syNyW7Q0k-g/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Palak paneer with roti",
+      "url": "https://www.youtube.com/watch?v=syNyW7Q0k-g",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala chai with roasted chana",
+      "url": "https://img.youtube.com/vi/5znyXc_D_gk/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Masala chai with roasted chana",
+      "url": "https://www.youtube.com/watch?v=5znyXc_D_gk",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Tandoori chicken with salad",
+      "url": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Tandoori chicken with salad",
+      "url": "https://www.youtube.com/watch?v=-CKvt1KNU74",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mixed vegetable curry with chapati",
+      "url": "https://img.youtube.com/vi/T4YB1996guA/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Mixed vegetable curry with chapati",
+      "url": "https://www.youtube.com/watch?v=T4YB1996guA",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Coconut water",
+      "url": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Coconut water",
+      "url": "https://www.youtube.com/watch?v=1OeM2sdLOPk",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Idli with sambar",
+      "url": "https://img.youtube.com/vi/pbut8MlmjGk/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Idli with sambar",
+      "url": "https://www.youtube.com/watch?v=pbut8MlmjGk",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Palak paneer with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-palak-paneer-with-roti-d3-dinner-10-19l3j73/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Tandoori chicken with salad",
+      "url": "https://img.youtube.com/vi/-CKvt1KNU74/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mixed vegetable curry with chapati",
+      "url": "https://picsum.photos/seed/nutriflex-meal-mixed-vegetable-curry-with-chapati-d4-dinner-14-1sy1008/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Coconut water",
+      "url": "https://img.youtube.com/vi/1OeM2sdLOPk/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Idli with sambar",
+      "url": "https://img.youtube.com/vi/yIwrVipTwmM/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Idli with sambar",
+      "url": "https://www.youtube.com/watch?v=yIwrVipTwmM",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Dal Tadka",
+      "url": "https://picsum.photos/seed/nutriflex-meal-dal-tadka-d5-lunch-17-11wdr4a/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Palak paneer with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-palak-paneer-with-roti-d5-dinner-18-tocf5h/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala chai with roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-masala-chai-with-roasted-chana-d5-snack-19-veqpmq/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Tandoori chicken with salad",
+      "url": "https://picsum.photos/seed/nutriflex-meal-tandoori-chicken-with-salad-d6-lunch-21-yaj3xu/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mixed vegetable curry with chapati",
+      "url": "https://picsum.photos/seed/nutriflex-meal-mixed-vegetable-curry-with-chapati-d6-dinner-22-ghtmhb/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Coconut water",
+      "url": "https://picsum.photos/seed/nutriflex-meal-coconut-water-d6-snack-23-8vxn5k/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Idli with sambar",
+      "url": "https://picsum.photos/seed/nutriflex-meal-idli-with-sambar-d7-breakfast-24-1ribo56/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Dal Tadka",
+      "url": "https://picsum.photos/seed/nutriflex-meal-dal-tadka-d7-lunch-25-yasttt/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Palak paneer with roti",
+      "url": "https://picsum.photos/seed/nutriflex-meal-palak-paneer-with-roti-d7-dinner-26-cbs0hm/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala chai with roasted chana",
+      "url": "https://picsum.photos/seed/nutriflex-meal-masala-chai-with-roasted-chana-d7-snack-27-1fjp8ct/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://img.youtube.com/vi/TcEqD0c_Qfo/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Masala dosa with chutney",
+      "url": "https://www.youtube.com/watch?v=TcEqD0c_Qfo",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://img.youtube.com/vi/0JF8RfBSFRk/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Masala dosa with chutney",
+      "url": "https://www.youtube.com/watch?v=0JF8RfBSFRk",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://img.youtube.com/vi/e9XFHjdw3Cg/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Masala dosa with chutney",
+      "url": "https://www.youtube.com/watch?v=e9XFHjdw3Cg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter Chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-d3-lunch-9-xgxp22/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with steamed rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-steamed-rice-d3-dinner-10-1ahdwfr/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit lassi",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-lassi-d3-snack-11-177zygi/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://picsum.photos/seed/nutriflex-meal-masala-dosa-with-chutney-d4-breakfast-12-1ptrw13/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter Chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-d4-lunch-13-dhsef0/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with steamed rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-steamed-rice-d4-dinner-14-rfg6kq/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit lassi",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-lassi-d4-snack-15-1l2wcm1/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://picsum.photos/seed/nutriflex-meal-masala-dosa-with-chutney-d5-breakfast-16-seusy2/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter Chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-d5-lunch-17-5fkbgd/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with steamed rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-steamed-rice-d5-dinner-18-17rh6p9/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit lassi",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-lassi-d5-snack-19-8lr1rg/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://picsum.photos/seed/nutriflex-meal-masala-dosa-with-chutney-d6-breakfast-20-1mal2j0/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter Chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-d6-lunch-21-j5v7uv/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with steamed rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-steamed-rice-d6-dinner-22-qxplmd/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit lassi",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-lassi-d6-snack-23-7zz9u/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Masala dosa with chutney",
+      "url": "https://picsum.photos/seed/nutriflex-meal-masala-dosa-with-chutney-d7-breakfast-24-6pv9cl/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Butter Chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-butter-chicken-d7-lunch-25-oxnlv6/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fish curry with steamed rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fish-curry-with-steamed-rice-d7-dinner-26-e1ol42/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Fruit lassi",
+      "url": "https://picsum.photos/seed/nutriflex-meal-fruit-lassi-d7-snack-27-184lxyj/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://img.youtube.com/vi/j1_05wNTUYY/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Stuffed paratha with curd",
+      "url": "https://www.youtube.com/watch?v=j1_05wNTUYY",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://img.youtube.com/vi/BwIJHI4KdIE/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://www.youtube.com/watch?v=BwIJHI4KdIE",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://www.themealdb.com/images/media/meals/qspkkf1639026812.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Kheer with pistachios",
+      "url": "https://www.youtube.com/watch?v=akJIO6UhXtA",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://img.youtube.com/vi/cl4YH8wblRs/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Stuffed paratha with curd",
+      "url": "https://www.youtube.com/watch?v=cl4YH8wblRs",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paneer-tikka-masala-with-naan-d2-dinner-6-tly4ye/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://img.youtube.com/vi/akJIO6UhXtA/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://picsum.photos/seed/nutriflex-meal-stuffed-paratha-with-curd-d3-breakfast-8-vkwi5j/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lamb biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-lamb-biryani-with-raita-d3-lunch-9-14mwq3s/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paneer-tikka-masala-with-naan-d3-dinner-10-1fv4h12/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://picsum.photos/seed/nutriflex-meal-kheer-with-pistachios-d3-snack-11-8xei5j/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://picsum.photos/seed/nutriflex-meal-stuffed-paratha-with-curd-d4-breakfast-12-m43zfp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lamb biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-lamb-biryani-with-raita-d4-lunch-13-v35tv2/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paneer-tikka-masala-with-naan-d4-dinner-14-1ji3cxv/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://picsum.photos/seed/nutriflex-meal-kheer-with-pistachios-d4-snack-15-195l3vo/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://picsum.photos/seed/nutriflex-meal-stuffed-paratha-with-curd-d5-breakfast-16-jvc720/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paneer-tikka-masala-with-naan-d5-dinner-18-17df5s/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://picsum.photos/seed/nutriflex-meal-kheer-with-pistachios-d5-snack-19-tdh8c1/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://picsum.photos/seed/nutriflex-meal-stuffed-paratha-with-curd-d6-breakfast-20-19wosmm/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lamb biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-lamb-biryani-with-raita-d6-lunch-21-g3nbgd/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paneer-tikka-masala-with-naan-d6-dinner-22-iufm1o/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://picsum.photos/seed/nutriflex-meal-kheer-with-pistachios-d6-snack-23-s7batn/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Stuffed paratha with curd",
+      "url": "https://picsum.photos/seed/nutriflex-meal-stuffed-paratha-with-curd-d7-breakfast-24-z3p42f/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lamb biryani with raita",
+      "url": "https://picsum.photos/seed/nutriflex-meal-lamb-biryani-with-raita-d7-lunch-25-psf5sw/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Paneer tikka masala with naan",
+      "url": "https://picsum.photos/seed/nutriflex-meal-paneer-tikka-masala-with-naan-d7-dinner-26-2iytpr/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Kheer with pistachios",
+      "url": "https://picsum.photos/seed/nutriflex-meal-kheer-with-pistachios-d7-snack-27-uyuz1u/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://www.themealdb.com/images/media/meals/uwyvup1618347944.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Turkey sandwich with apple",
+      "url": "https://www.youtube.com/watch?v=N4EdUt0Ou48",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d1-dinner-2-1h0kqfb/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://www.themealdb.com/images/media/meals/np958p1510275802.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Carrot sticks with hummus",
+      "url": "https://www.youtube.com/watch?v=NZcWedPKysk",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://img.youtube.com/vi/N4EdUt0Ou48/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-with-apple-d2-lunch-5-xhikff/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d2-dinner-6-10mb2to/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://img.youtube.com/vi/NZcWedPKysk/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Caesar Salad",
+      "url": "https://www.themealdb.com/images/media/meals/1546068977.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-with-apple-d3-lunch-9-1az9uxc/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d3-dinner-10-ch5yyc/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://picsum.photos/seed/nutriflex-meal-carrot-sticks-with-hummus-d3-snack-11-lh7f0h/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-with-apple-d4-lunch-13-17kawja/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d4-dinner-14-142n5t9/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://picsum.photos/seed/nutriflex-meal-carrot-sticks-with-hummus-d4-snack-15-1sb60qa/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-with-apple-d5-lunch-17-1irjipr/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d5-dinner-18-tuapuq/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://picsum.photos/seed/nutriflex-meal-carrot-sticks-with-hummus-d5-snack-19-qp3cpz/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "grilled chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-grilled-chicken-d6-breakfast-20-1yq36ee/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-with-apple-d6-lunch-21-1m1psxx/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d6-dinner-22-mxbsrm/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://picsum.photos/seed/nutriflex-meal-carrot-sticks-with-hummus-d6-snack-23-hnmzgt/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-d7-breakfast-24-djfpl8/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey sandwich with apple",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-with-apple-d7-lunch-25-1xczdns/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Baked chicken with rice & beans",
+      "url": "https://picsum.photos/seed/nutriflex-meal-baked-chicken-with-rice-beans-d7-dinner-26-jbqbjh/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Carrot sticks with hummus",
+      "url": "https://picsum.photos/seed/nutriflex-meal-carrot-sticks-with-hummus-d7-snack-27-15f154k/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Protein smoothie",
+      "url": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Protein smoothie",
+      "url": "https://www.youtube.com/watch?v=kkrRFWN4LG4",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Scrambled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-scrambled-eggs-with-toast-d2-breakfast-4-khejvs/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Protein smoothie",
+      "url": "https://www.themealdb.com/images/media/meals/wuwqxu1468825763.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Protein smoothie",
+      "url": "https://www.youtube.com/watch?v=4MpYuaJsvRw",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Scrambled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-scrambled-eggs-with-toast-d3-breakfast-8-fk5lrv/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-d3-lunch-9-i73m2w/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "grilled chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-grilled-chicken-d3-dinner-10-s093rp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Protein smoothie",
+      "url": "https://www.themealdb.com/images/media/meals/h7zrys1779736460.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Protein smoothie",
+      "url": "https://www.youtube.com/watch?v=QAVOTHkYXLc",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Scrambled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-scrambled-eggs-with-toast-d4-breakfast-12-1o9cfd5/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-d4-lunch-13-16b78su/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "grilled chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-grilled-chicken-d4-dinner-14-pjwgp8/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Scrambled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-scrambled-eggs-with-toast-d5-breakfast-16-1xatlac/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-d5-lunch-17-cxfb87/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "grilled chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-grilled-chicken-d5-dinner-18-164v6vz/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Scrambled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-scrambled-eggs-with-toast-d6-breakfast-20-rezk42/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-d6-lunch-21-1dclogt/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "grilled chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-grilled-chicken-d6-dinner-22-z5pcmj/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Protein smoothie",
+      "url": "https://www.themealdb.com/images/media/meals/hx335q1619789561.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Scrambled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-scrambled-eggs-with-toast-d7-breakfast-24-1jwbiwz/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey Sandwich",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-sandwich-d7-lunch-25-cmgj28/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "grilled chicken",
+      "url": "https://picsum.photos/seed/nutriflex-meal-grilled-chicken-d7-dinner-26-4nb5ug/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Avocado toast with poached eggs",
+      "url": "https://picsum.photos/seed/nutriflex-meal-avocado-toast-with-poached-eggs-d2-breakfast-4-ciob7f/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Filet mignon with asparagus",
+      "url": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Filet mignon with asparagus",
+      "url": "https://www.youtube.com/watch?v=BoD0TIO9nE4",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Avocado toast with poached eggs",
+      "url": "https://picsum.photos/seed/nutriflex-meal-avocado-toast-with-poached-eggs-d3-breakfast-8-cjcj28/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lobster roll with greens",
+      "url": "https://picsum.photos/seed/nutriflex-meal-lobster-roll-with-greens-d3-lunch-9-11jikv9/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Filet mignon with asparagus",
+      "url": "https://www.youtube.com/watch?v=pKXACYjwMns",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Artisan cheese plate",
+      "url": "https://picsum.photos/seed/nutriflex-meal-artisan-cheese-plate-d3-snack-11-14fmyiq/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Avocado toast with poached eggs",
+      "url": "https://picsum.photos/seed/nutriflex-meal-avocado-toast-with-poached-eggs-d4-breakfast-12-7k6wr0/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lobster roll with greens",
+      "url": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Artisan cheese plate",
+      "url": "https://picsum.photos/seed/nutriflex-meal-artisan-cheese-plate-d4-snack-15-1ed1o6h/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Avocado toast with poached eggs",
+      "url": "https://picsum.photos/seed/nutriflex-meal-avocado-toast-with-poached-eggs-d5-breakfast-16-18gicyp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lobster roll with greens",
+      "url": "https://picsum.photos/seed/nutriflex-meal-lobster-roll-with-greens-d5-lunch-17-t6oyj8/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Artisan cheese plate",
+      "url": "https://picsum.photos/seed/nutriflex-meal-artisan-cheese-plate-d5-snack-19-1itkfzw/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Avocado toast with poached eggs",
+      "url": "https://picsum.photos/seed/nutriflex-meal-avocado-toast-with-poached-eggs-d6-breakfast-20-1wdgmwj/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lobster roll with greens",
+      "url": "https://www.themealdb.com/images/media/meals/1548773377.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Lobster roll with greens",
+      "url": "https://www.youtube.com/watch?v=WlosNFMCnE4",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Filet mignon with asparagus",
+      "url": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Filet mignon with asparagus",
+      "url": "https://www.youtube.com/watch?v=SQnr4Z-7rok",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Artisan cheese plate",
+      "url": "https://picsum.photos/seed/nutriflex-meal-artisan-cheese-plate-d6-snack-23-166sd42/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Avocado toast with poached eggs",
+      "url": "https://picsum.photos/seed/nutriflex-meal-avocado-toast-with-poached-eggs-d7-breakfast-24-9b8hpe/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Lobster roll with greens",
+      "url": "https://www.themealdb.com/images/media/meals/k76kng1675773824.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Artisan cheese plate",
+      "url": "https://picsum.photos/seed/nutriflex-meal-artisan-cheese-plate-d7-snack-27-b9mta3/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Pasta with tomato sauce & vegetables",
+      "url": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Pasta with tomato sauce & vegetables",
+      "url": "https://www.youtube.com/watch?v=-gF8d-fitkU",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Beef stew with bread",
+      "url": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Roast chicken with potatoes",
+      "url": "https://www.themealdb.com/images/media/meals/urspx51514836784.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Roast chicken with potatoes",
+      "url": "https://www.youtube.com/watch?v=xvPR2Tfw5k0",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Boiled eggs with toast",
+      "url": "https://picsum.photos/seed/nutriflex-meal-boiled-eggs-with-toast-d4-breakfast-12-glqo99/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Vegetable curry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-vegetable-curry-with-rice-d4-dinner-14-1ok5w2n/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Schnitzel with salad",
+      "url": "https://img.youtube.com/vi/zQMxBljUJ-I/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Schnitzel with salad",
+      "url": "https://www.youtube.com/watch?v=zQMxBljUJ-I",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Apple strudel (small)",
+      "url": "https://picsum.photos/seed/nutriflex-meal-apple-strudel-d5-snack-19-1nurv85/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Beef stir-fry with noodles",
+      "url": "https://picsum.photos/seed/nutriflex-meal-beef-stir-fry-with-noodles-d6-dinner-22-11bzgo5/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Margherita pizza (2 slices)",
+      "url": "https://www.themealdb.com/images/media/meals/x0lk4c1597722475.jpg",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "unreachable_404"
+        ]
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Margherita pizza (2 slices)",
+      "url": "https://www.youtube.com/watch?v=3fK4zsa2AYM",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Mixed nuts",
+      "url": "https://img.youtube.com/vi/ZjWo8AyCnu0/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Mixed nuts",
+      "url": "https://www.youtube.com/watch?v=ZjWo8AyCnu0",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Overnight oats",
+      "url": "https://img.youtube.com/vi/kkrRFWN4LG4/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Pancakes with fruit",
+      "url": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_video",
+      "label": "Pancakes with fruit",
+      "url": "https://www.youtube.com/watch?v=LWuuCndtJr0",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Popcorn",
+      "url": "https://picsum.photos/seed/nutriflex-meal-popcorn-d5-snack-19-1i3cpva/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Egg muffins with vegetables",
+      "url": "https://picsum.photos/seed/nutriflex-meal-egg-muffins-with-vegetables-d6-breakfast-20-moj8bp/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Chicken stir-fry with rice",
+      "url": "https://picsum.photos/seed/nutriflex-meal-chicken-stir-fry-with-rice-d6-lunch-21-gvrj8w/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Turkey chili with cornbread",
+      "url": "https://picsum.photos/seed/nutriflex-meal-turkey-chili-with-cornbread-d6-dinner-22-174wk1u/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "Grilled fish with vegetables",
+      "url": "https://img.youtube.com/vi/WlosNFMCnE4/hqdefault.jpg",
+      "reachable": true,
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "type": "diet_image",
+      "label": "BBQ chicken with coleslaw",
+      "url": "https://picsum.photos/seed/nutriflex-meal-bbq-chicken-with-coleslaw-d7-lunch-25-sp7wst/600/400",
+      "reachable": false,
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "placeholder",
+          "unreachable_405"
+        ]
+      }
+    }
+  ]
+}

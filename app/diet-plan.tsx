@@ -15,11 +15,26 @@ import { MacroBar } from '../src/components/ui/MacroBar';
 import { PremiumCard } from '../src/components/ui/PremiumCard';
 import { ProgressRing } from '../src/components/ui/ProgressRing';
 import { useUser } from '../src/context/UserContext';
+import { usePremium } from '../src/context/PremiumContext';
+import { useTodayProgress } from '../src/hooks/useTodayProgress';
 import { getCountryByCode } from '../src/data/countries';
 import { generateDiet, type DietFoodItem, type GeneratedDiet } from '../src/services/api';
-import { hasVerifiedMealVideo } from '../src/utils/mealMediaHelpers';
+import { getMealYoutubeSearchUrl, hasVerifiedMealVideo } from '../src/utils/mealMediaHelpers';
 import { profileToDietPayload, dietCacheKeyFromProfile } from '../src/services/dietMetrics';
-import { getDietDays, normalizeGeneratedDiet, sumDayMacros } from '../src/utils/dietHelpers';
+import { dietMediaNeedsRefresh, getDietDays, normalizeGeneratedDiet, sumDayMacros } from '../src/utils/dietHelpers';
+import { computeBaseCalorieTarget } from '../src/utils/dailyProgress';
+import { todayDietDayIndex } from '../src/utils/dateUtils';
+import { openYoutubeUrl } from '../src/utils/youtube';
+import {
+  assignMealItemIds,
+  countCompletedMeals,
+  sumConsumedMacrosForDay,
+} from '../src/utils/mealTracking';
+import {
+  AI_DIET_UNAVAILABLE_MESSAGE,
+  isAiDietUnavailableError,
+  isAiGeneratedDietSource,
+} from '../src/utils/dietAi';
 import { theme } from '../src/theme';
 import { RF, RS } from '../src/theme/responsive';
 
@@ -35,72 +50,64 @@ function sourceLabel(source: string, goal?: string, kcal?: number, country?: str
     ? `${goal === 'lose' ? 'Weight loss' : goal === 'gain' ? 'Muscle gain' : 'Maintain'} · ${kcal ?? '—'} kcal/day`
     : '';
   const countryBit = country ? ` · ${country} cuisine` : '';
-  if (source === 'openai' || source === 'groq-ai') {
-    return { title: '7-day food diary', sub: (goalLine || 'AI weekly meals') + countryBit };
-  }
-  if (source === 'country-fallback') {
-    return {
-      title: '7-day food diary',
-      sub: (goalLine || 'Regional weekly plan') + countryBit + ' · offline template',
-    };
-  }
-  if (source === 'goal-personalized') {
-    return {
-      title: '7-day food diary',
-      sub: (goalLine || 'Personalized weekly plan') + countryBit,
-    };
+  if (isAiGeneratedDietSource(source)) {
+    return { title: '7-day food diary', sub: (goalLine || 'Weekly meals') + countryBit };
   }
   return { title: 'Food diary', sub: 'Complete input metrics first' };
 }
 
 function planBadgeLabel(source: string) {
-  if (source === 'country-fallback') return 'regional offline plan';
-  if (source === 'groq-ai' || source === 'openai') return 'AI-generated plan';
-  if (source === 'goal-personalized') return 'goal-based plan';
+  if (isAiGeneratedDietSource(source)) return 'Personalized plan';
   return 'personalized plan';
-}
-
-function hydrateFromCache(
-  diet: GeneratedDiet,
-  meta: { source: string; goal: string; calorieTarget: number; countryName?: string } | null | undefined,
-) {
-  return {
-    diet: normalizeGeneratedDiet(diet) ?? diet,
-    source: meta?.source || '',
-    goal: meta?.goal || '',
-    kcal: meta?.calorieTarget,
-  };
 }
 
 export default function DietPlanScreen() {
   const router = useRouter();
-  const { plan, profile, aiDiet: cachedDiet, aiDietMeta, setAiDiet } = useUser();
-  const [aiDiet, setLocalDiet] = useState<GeneratedDiet | null>(cachedDiet);
+  const { plan, profile, aiDiet, aiDietMeta, setAiDiet, setMealDone, syncFromBackend } = useUser();
+  const { isPremium } = usePremium();
+  const {
+    calorieTarget: connectedCalorieTarget,
+    workoutBurn,
+    macroGoals: connectedMacroGoals,
+    caloriesConsumed: todayConsumed,
+    caloriesRemaining: todayRemaining,
+    mealsCompletedToday,
+    totalMealsToday,
+    macros: todayMacros,
+  } = useTodayProgress();
+  const [dietUnavailable, setDietUnavailable] = useState(false);
   const [source, setSource] = useState(aiDietMeta?.source || '');
   const [dietGoal, setDietGoal] = useState(aiDietMeta?.goal || '');
-  const [apiKcal, setApiKcal] = useState<number | undefined>(aiDietMeta?.calorieTarget);
-  const [initialLoading, setInitialLoading] = useState(() => !cachedDiet);
+  const [initialLoading, setInitialLoading] = useState(() => !aiDiet);
   const [refreshing, setRefreshing] = useState(false);
-  const [dayIndex, setDayIndex] = useState(0);
+  const [dayIndex, setDayIndex] = useState(todayDietDayIndex);
   const [recipeItem, setRecipeItem] = useState<DietFoodItem | null>(null);
   const [tutorialItem, setTutorialItem] = useState<DietFoodItem | null>(null);
 
-  const displayDiet = aiDiet ?? cachedDiet;
+  const displayDiet = aiDiet;
   const days = useMemo(() => getDietDays(displayDiet), [displayDiet]);
   const activeDay = days[dayIndex] ?? days[0];
   const hasPlanData = days.length > 0 && Boolean(activeDay?.meals?.length);
-  const calorieTarget = apiKcal ?? activeDay?.totalKcal ?? displayDiet?.totalKcal ?? plan?.health.calorieTarget ?? 2200;
+  const isToday = dayIndex === todayDietDayIndex();
+  const calorieTarget = connectedCalorieTarget;
   const dayMacros = activeDay ? sumDayMacros(activeDay) : { protein: 0, carbs: 0, fat: 0, kcal: 0 };
-  const eaten = Math.round(dayMacros.kcal * 0.56);
+  const consumed = isToday ? todayMacros : activeDay ? sumConsumedMacrosForDay(activeDay) : { protein: 0, carbs: 0, fat: 0, kcal: 0 };
+  const mealProgress = isToday
+    ? { completed: mealsCompletedToday, total: totalMealsToday }
+    : activeDay
+      ? countCompletedMeals(activeDay)
+      : { completed: 0, total: 0 };
+  const eaten = isToday ? todayConsumed : consumed.kcal;
+  const kcalLeft = isToday ? todayRemaining : Math.max(0, calorieTarget - consumed.kcal);
+  const macroProteinGoal = connectedMacroGoals.protein;
+  const macroCarbsGoal = connectedMacroGoals.carbs;
+  const macroFatGoal = connectedMacroGoals.fat;
+  const showFullLoader = initialLoading && !hasPlanData;
+
   const country = getCountryByCode(profile.countryCode);
   const countryLabel = aiDietMeta?.countryName || profile.countryName || country?.name;
   const labels = sourceLabel(source, dietGoal || profile.goal, calorieTarget, countryLabel);
-  const isAiPlan = source === 'openai' || source === 'groq-ai' || source === 'goal-personalized' || source === 'country-fallback';
-  const macroProteinGoal = Math.round((calorieTarget * 0.3) / 4);
-  const macroCarbsGoal = Math.round((calorieTarget * 0.45) / 4);
-  const macroFatGoal = Math.round((calorieTarget * 0.25) / 9);
-  const showFullLoader = initialLoading && !hasPlanData;
-
+  const isAiPlan = isAiGeneratedDietSource(source);
   const goalLabel =
     (dietGoal || profile.goal) === 'lose'
       ? 'Weight loss'
@@ -112,6 +119,15 @@ export default function DietPlanScreen() {
     profile.diabetes === 'Yes' ? 'diabetes-friendly' : null,
   ].filter(Boolean);
 
+  const toggleMealDone = useCallback(
+    (item: DietFoodItem, done: boolean) => {
+      const itemId = item.itemId;
+      if (!itemId) return;
+      setMealDone(itemId, done);
+    },
+    [setMealDone],
+  );
+
   const openRecipe = useCallback((item: DietFoodItem) => {
     setRecipeItem(item);
   }, []);
@@ -121,31 +137,35 @@ export default function DietPlanScreen() {
       setTutorialItem(item);
       return;
     }
+    const url = getMealYoutubeSearchUrl(item);
+    if (url) {
+      void openYoutubeUrl(url);
+      return;
+    }
     setRecipeItem(item);
   }, []);
 
   const metricsKey = JSON.stringify(profileToDietPayload(profile));
   const profileCacheKey = useMemo(() => dietCacheKeyFromProfile(profile), [metricsKey]);
   const prevMetricsRef = useRef(metricsKey);
+  const loadInFlightRef = useRef(false);
 
   const applyDietResult = useCallback(
-    (diet: GeneratedDiet, res: { source?: string; goal?: string; calorieTarget?: number }) => {
-      const normalized = normalizeGeneratedDiet(diet) ?? diet;
+    async (diet: GeneratedDiet, res: { source?: string; goal?: string; calorieTarget?: number }) => {
+      const normalized = assignMealItemIds(normalizeGeneratedDiet(diet) ?? diet, profile.countryCode);
       const cacheKey = dietCacheKeyFromProfile(profile);
-      setLocalDiet(normalized);
-      setAiDiet(normalized, {
+      await setAiDiet(normalized, {
         source: res.source || '',
         goal: res.goal || profile.goal,
-        calorieTarget: res.calorieTarget ?? plan?.health.calorieTarget ?? 2200,
+        calorieTarget: computeBaseCalorieTarget(profile, plan) || res.calorieTarget || 2200,
         countryName: profile.countryName,
         cacheKey,
       });
       setSource(res.source || '');
       setDietGoal(res.goal || profile.goal);
-      setApiKcal(res.calorieTarget);
       setDayIndex(0);
     },
-    [plan?.health.calorieTarget, profile, setAiDiet],
+    [plan, profile, setAiDiet],
   );
 
   const loadAiDiet = useCallback(
@@ -158,28 +178,78 @@ export default function DietPlanScreen() {
         return;
       }
 
+      if (refresh && !isPremium) {
+        Alert.alert(
+          'Premium required',
+          'Regenerating your weekly meal plan is a Premium feature.',
+          [
+            { text: 'Upgrade', onPress: () => router.push('/subscription') },
+            { text: 'Cancel', style: 'cancel' },
+          ],
+        );
+        return;
+      }
+
+      if (loadInFlightRef.current) return;
+      loadInFlightRef.current = true;
+
       if (background) setRefreshing(true);
       else setInitialLoading(true);
 
       try {
         const metrics = profileToDietPayload(profile);
-        const res = await generateDiet(refresh, metrics);
-        applyDietResult(res.diet, res);
+        const res = await generateDiet(refresh, metrics, plan?.workoutWeek ?? null);
+        if (!isAiGeneratedDietSource(res.source)) {
+          throw new Error(AI_DIET_UNAVAILABLE_MESSAGE);
+        }
+        setDietUnavailable(false);
+        await applyDietResult(res.diet, res);
       } catch (e) {
-        const msg = (e as Error).message;
-        if (!background && !hasPlanData) {
-          if (msg.includes('GROQ') || msg.includes('OPENAI') || msg.includes('402')) {
-            Alert.alert('AI diet unavailable', msg);
+        const err = e as Error & { friendlyMessage?: string; status?: number; code?: string };
+        if (err.status === 422 || err.code === 'PLAN_VALIDATION_FAILED') {
+          setDietUnavailable(true);
+          await setAiDiet(null, null);
+          Alert.alert(
+            'Could not generate plan',
+            err.friendlyMessage || err.message || 'Your meal plan could not be generated. Please try again.',
+          );
+          return;
+        }
+        if (isAiDietUnavailableError(e) || isAiDietUnavailableError({ message: (e as Error).message })) {
+          if (!background || !hasPlanData) {
+            setDietUnavailable(true);
+            await setAiDiet(null, null);
           } else {
-            Alert.alert('Could not load meals', msg);
+            Alert.alert('Diet unavailable', AI_DIET_UNAVAILABLE_MESSAGE);
           }
+          return;
+        }
+        const msg = (e as Error).message;
+        if (refresh && msg.toLowerCase().includes('premium')) {
+          Alert.alert('Premium required', msg, [
+            { text: 'Upgrade', onPress: () => router.push('/subscription') },
+            { text: 'OK', style: 'cancel' },
+          ]);
+          return;
+        }
+        if (!background && !hasPlanData) {
+          setDietUnavailable(true);
+          await setAiDiet(null, null);
+          Alert.alert('Diet unavailable', AI_DIET_UNAVAILABLE_MESSAGE);
         }
       } finally {
+        loadInFlightRef.current = false;
         setInitialLoading(false);
         setRefreshing(false);
       }
     },
-    [applyDietResult, hasPlanData, plan, profile, router],
+    [applyDietResult, hasPlanData, isPremium, plan, profile, router, setAiDiet],
+  );
+
+  useFocusEffect(
+    useCallback(() => {
+      void syncFromBackend();
+    }, [syncFromBackend]),
   );
 
   useFocusEffect(
@@ -193,34 +263,40 @@ export default function DietPlanScreen() {
       prevMetricsRef.current = metricsKey;
 
       const cacheStillValid =
-        Boolean(cachedDiet && getDietDays(cachedDiet).length > 0) &&
+        Boolean(aiDiet && getDietDays(aiDiet).length > 0 && isAiGeneratedDietSource(aiDietMeta?.source)) &&
         (!aiDietMeta?.cacheKey || aiDietMeta.cacheKey === profileCacheKey);
 
-      if (cacheStillValid && !metricsChanged) {
-        const hydrated = hydrateFromCache(cachedDiet!, aiDietMeta);
-        setLocalDiet(hydrated.diet);
-        setSource(hydrated.source);
-        setDietGoal(hydrated.goal || profile.goal);
-        setApiKcal(hydrated.kcal);
+      const mediaStale = dietMediaNeedsRefresh(aiDiet);
+
+      if (cacheStillValid && !metricsChanged && !mediaStale) {
+        setSource(aiDietMeta?.source || '');
+        setDietGoal(aiDietMeta?.goal || profile.goal);
         setInitialLoading(false);
         return;
       }
 
-      if (metricsChanged) {
-        setLocalDiet(null);
-        setSource('');
-        setApiKcal(undefined);
-      } else if (cachedDiet) {
-        const hydrated = hydrateFromCache(cachedDiet, aiDietMeta);
-        setLocalDiet(hydrated.diet);
-        setSource(hydrated.source);
-        setDietGoal(hydrated.goal || profile.goal);
-        setApiKcal(hydrated.kcal);
+      if (cacheStillValid && !metricsChanged && mediaStale) {
+        setSource(aiDietMeta?.source || '');
+        setDietGoal(aiDietMeta?.goal || profile.goal);
+        void loadAiDiet(false, true);
+        return;
       }
 
-      const showCachedWhileLoading = Boolean(cachedDiet && getDietDays(cachedDiet).length > 0 && !metricsChanged);
-      void loadAiDiet(metricsChanged || !cacheStillValid, showCachedWhileLoading);
-    }, [plan, metricsKey, profileCacheKey, cachedDiet, aiDietMeta, profile.goal, loadAiDiet]),
+      if (metricsChanged) {
+        setSource('');
+      } else if (aiDiet) {
+        setSource(aiDietMeta?.source || '');
+        setDietGoal(aiDietMeta?.goal || profile.goal);
+      }
+
+      const showCachedWhileLoading = Boolean(
+        aiDiet &&
+          getDietDays(aiDiet).length > 0 &&
+          isAiGeneratedDietSource(aiDietMeta?.source) &&
+          !metricsChanged,
+      );
+      void loadAiDiet(false, showCachedWhileLoading);
+    }, [plan, metricsKey, profileCacheKey, aiDiet, aiDietMeta, profile.goal, loadAiDiet]),
   );
 
   if (!plan) {
@@ -232,6 +308,31 @@ export default function DietPlanScreen() {
             <Text style={styles.dietText}>
               Complete Input Metrics and tap Generate my plan. Then open Food diary for your 7-day plan.
             </Text>
+          </PremiumCard>
+        </ScreenScroll>
+      </ScreenBackground>
+    );
+  }
+
+  if (dietUnavailable && !hasPlanData) {
+    return (
+      <ScreenBackground>
+        <ScreenScroll contentStyle={{ paddingTop: theme.spacing.lg }}>
+          <AppHeader title="Food diary" subtitle="Weekly meal plan" showBack />
+          <PremiumCard>
+            <Text style={styles.unavailableTitle}>{AI_DIET_UNAVAILABLE_MESSAGE}</Text>
+            <Text style={styles.dietText}>
+              Your workout plan is ready, but we could not generate your meals right now.
+            </Text>
+            <Pressable
+              style={styles.retryBtn}
+              onPress={() => {
+                setDietUnavailable(false);
+                void loadAiDiet(false);
+              }}
+            >
+              <Text style={styles.retryBtnText}>Try again</Text>
+            </Pressable>
           </PremiumCard>
         </ScreenScroll>
       </ScreenBackground>
@@ -270,13 +371,11 @@ export default function DietPlanScreen() {
               </Text>
               <Text style={styles.aiBadgeText} numberOfLines={3}>
                 {goalLabel} · {calorieTarget} kcal/day
+                {workoutBurn > 0 ? ` · +${workoutBurn} kcal workout` : ''}
                 {healthBits.length ? ` · ${healthBits.join(' · ')}` : ''}
               </Text>
-              <Text style={styles.aiBadgeHint}>
-                Each dish has its own photo and verified recipe video when available
-              </Text>
             </View>
-            <Ionicons name={source === 'country-fallback' ? 'earth' : 'sparkles'} size={20} color={theme.colors.primary} />
+            <Ionicons name="sparkles" size={20} color={theme.colors.primary} />
           </View>
         ) : null}
 
@@ -284,7 +383,7 @@ export default function DietPlanScreen() {
           <View style={styles.heroRow}>
             <ProgressRing
               size={90}
-              progress={eaten / calorieTarget}
+              progress={Math.min(1, eaten / Math.max(1, calorieTarget))}
               value={String(eaten)}
               label={`/ ${calorieTarget}`}
               color="#fff"
@@ -292,8 +391,11 @@ export default function DietPlanScreen() {
             />
             <View>
               <Text style={styles.heroTitle}>{activeDay?.dayName ?? 'Weekly'} nutrition</Text>
-              <Text style={styles.heroSub}>{activeDay?.theme ?? 'Select a day below'}</Text>
-              <Text style={styles.remaining}>{calorieTarget - eaten} kcal left today</Text>
+              <Text style={styles.heroSub}>
+                {isToday ? 'Live tracking · ' : ''}
+                {mealProgress.completed}/{mealProgress.total} meals logged
+              </Text>
+              <Text style={styles.remaining}>{kcalLeft} kcal left{isToday ? ' today' : ''}</Text>
             </View>
           </View>
         </LinearGradient>
@@ -303,16 +405,26 @@ export default function DietPlanScreen() {
         ) : null}
 
         <PremiumCard style={styles.macroCard} variant="elevated">
-          <Text style={styles.macroHead}>MACRONUTRIENTS · {activeDay?.dayName}</Text>
-          <MacroBar label="Protein" current={dayMacros.protein} goal={macroProteinGoal} color={theme.colors.protein} />
-          <MacroBar label="Carbs" current={dayMacros.carbs} goal={macroCarbsGoal} color={theme.colors.carbs} />
-          <MacroBar label="Fat" current={dayMacros.fat} goal={macroFatGoal} color={theme.colors.fat} />
+          <Text style={styles.macroHead}>
+            MACRONUTRIENTS · {activeDay?.dayName} · eaten / goal
+          </Text>
+          <MacroBar label="Protein" current={consumed.protein} goal={macroProteinGoal} color={theme.colors.protein} />
+          <MacroBar label="Carbs" current={consumed.carbs} goal={macroCarbsGoal} color={theme.colors.carbs} />
+          <MacroBar label="Fat" current={consumed.fat} goal={macroFatGoal} color={theme.colors.fat} />
+          <Text style={styles.plannedHint}>
+            Planned for day: {dayMacros.kcal} kcal · tap Done eating on each dish to track live
+          </Text>
         </PremiumCard>
 
         <View style={styles.sectionRow}>
           <Text style={styles.section}>{activeDay?.dayName ?? 'Weekly'} meals</Text>
-          <Pressable onPress={() => loadAiDiet(true, hasPlanData)} disabled={refreshing || initialLoading}>
-            <Text style={styles.refresh}>{refreshing ? 'Updating…' : 'Regenerate week'}</Text>
+          <Pressable
+            onPress={() => loadAiDiet(true, hasPlanData)}
+            disabled={refreshing || initialLoading}
+          >
+            <Text style={styles.refresh}>
+              {refreshing ? 'Updating…' : isPremium ? 'Regenerate week' : 'Regenerate week · Premium'}
+            </Text>
           </Pressable>
         </View>
 
@@ -333,9 +445,11 @@ export default function DietPlanScreen() {
                 </View>
                 {meal.items.map((item, idx) => (
                   <MealDishCard
-                    key={`${activeDay.day}-${meal.name}-${idx}-${item.food}`}
+                    key={item.itemId || `${activeDay.day}-${meal.name}-${idx}-${item.food}`}
                     item={item}
                     countryCode={profile.countryCode}
+                    done={item.done}
+                    onToggleDone={toggleMealDone}
                     onViewRecipe={openRecipe}
                     onWatchTutorial={watchTutorial}
                   />
@@ -348,14 +462,15 @@ export default function DietPlanScreen() {
         {!hasPlanData && !initialLoading ? (
           <PremiumCard>
             <Text style={styles.dietText}>
-              Tap Regenerate week to build your 7-day meal plan for {countryLabel}.
+              Your meal plan is loading. Pull to refresh or reopen Food diary. Complete Input Metrics if you have not
+              generated a plan yet.
             </Text>
           </PremiumCard>
         ) : null}
 
         {displayDiet?.advice ? (
           <PremiumCard style={styles.tipCard}>
-            <Text style={styles.tipTitle}>Coach notes (week)</Text>
+            <Text style={styles.tipTitle}>Weekly tips</Text>
             <Text style={styles.tipBody}>{displayDiet.advice}</Text>
           </PremiumCard>
         ) : null}
@@ -434,6 +549,7 @@ const styles = StyleSheet.create({
   heroSub: { fontSize: 13, color: 'rgba(255,255,255,0.85)', marginTop: 4 },
   remaining: { fontSize: 22, fontWeight: '800', color: '#fff', marginTop: 12 },
   macroCard: { marginBottom: theme.spacing.lg },
+  plannedHint: { fontSize: RF(11), color: theme.colors.textMuted, marginTop: theme.spacing.sm, lineHeight: RF(16) },
   sectionRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: theme.spacing.md },
   section: { ...theme.typography.h3 },
   refresh: { color: theme.colors.primary, fontWeight: '700', fontSize: 14 },
@@ -441,6 +557,15 @@ const styles = StyleSheet.create({
   mealHeader: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 10, width: '100%' },
   mealTitle: { fontSize: RF(17), fontWeight: '800', color: theme.colors.text, lineHeight: RF(22) },
   dietText: { flex: 1, fontSize: RF(14), lineHeight: RF(22), color: theme.colors.text },
+  unavailableTitle: { ...theme.typography.h3, color: theme.colors.error, marginBottom: theme.spacing.sm },
+  retryBtn: {
+    marginTop: theme.spacing.lg,
+    backgroundColor: theme.colors.primary,
+    paddingVertical: theme.spacing.md,
+    borderRadius: theme.radius.md,
+    alignItems: 'center',
+  },
+  retryBtnText: { color: '#fff', fontWeight: '700', fontSize: RF(15) },
   tipCard: { marginTop: theme.spacing.md },
   tipTitle: { fontWeight: '700', marginBottom: 8, fontSize: RF(14) },
   tipBody: { fontSize: RF(13), color: theme.colors.textSecondary, lineHeight: RF(20) },

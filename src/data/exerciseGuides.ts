@@ -126,7 +126,7 @@ const DEFAULT = guide(
     title: 'Exercise demonstration',
     muscles: 'Full body',
     cues: [
-      'Watch the in-app demo and copy the movement',
+      'Watch the video and copy the movement',
       'Keep core braced throughout',
       'Use a weight you control for all reps',
       'Rest 60–90s between sets',

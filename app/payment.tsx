@@ -4,29 +4,39 @@ import { Alert, StyleSheet, Text } from 'react-native';
 import { ScreenBackground } from '../src/components/ScreenBackground';
 import { ScreenScroll } from '../src/components/ScreenScroll';
 import { GradientButton } from '../src/components/GradientButton';
-import { InputField } from '../src/components/InputField';
 import { AppHeader } from '../src/components/ui/AppHeader';
 import { PremiumCard } from '../src/components/ui/PremiumCard';
-import { processPayment } from '../src/services/api';
+import { usePremium } from '../src/context/PremiumContext';
+import { PREMIUM_CURRENCY, PREMIUM_MONTHLY_PRICE } from '../src/data/premiumPlans';
+import { getToken } from '../src/services/api';
+import { loadToken } from '../src/services/authStorage';
+import { startStripeCheckout } from '../src/utils/stripeCheckout';
 import { theme } from '../src/theme';
 import { RF } from '../src/theme/responsive';
 
 export default function PaymentScreen() {
   const router = useRouter();
-  const [phone, setPhone] = useState('03');
+  const { refreshPremium } = usePremium();
   const [loading, setLoading] = useState(false);
 
   const pay = async () => {
-    if (phone.length < 11) {
-      Alert.alert('Invalid number', 'Enter a valid JazzCash mobile number (03XXXXXXXXX)');
+    await loadToken();
+    if (!getToken()) {
+      Alert.alert('Sign in required', 'Log in before upgrading to Premium');
+      router.replace('/sign-in');
       return;
     }
     setLoading(true);
     try {
-      const res = await processPayment('monthly', phone);
-      Alert.alert('Success', `${res.message}\nTransaction: ${res.transactionId}`, [
-        { text: 'OK', onPress: () => router.back() },
-      ]);
+      const { navigatedAway } = await startStripeCheckout();
+      if (!navigatedAway) {
+        await refreshPremium();
+        Alert.alert(
+          'Payment window closed',
+          'Tap Refresh status on the Upgrade screen if Premium is not active yet.',
+          [{ text: 'OK', onPress: () => router.replace('/subscription') }],
+        );
+      }
     } catch (e) {
       Alert.alert('Payment failed', (e as Error).message);
     } finally {
@@ -37,13 +47,21 @@ export default function PaymentScreen() {
   return (
     <ScreenBackground>
       <ScreenScroll contentStyle={{ paddingTop: theme.spacing.lg }}>
-        <AppHeader title="JazzCash" subtitle="Mock payment gateway" showBack backFallbackHref="/subscription" />
+        <AppHeader title="Checkout" subtitle="Secure payment" showBack backFallbackHref="/subscription" />
         <PremiumCard>
-          <Text style={styles.amount}>Rs. 499 / month</Text>
-          <Text style={styles.note}>Demo mode — no real charge. Stores subscription in backend.</Text>
+          <Text style={styles.amount}>
+            {PREMIUM_CURRENCY} {PREMIUM_MONTHLY_PRICE.toFixed(2)} / month
+          </Text>
+          <Text style={styles.note}>
+            Complete your purchase securely. Premium activates as soon as payment is confirmed.
+          </Text>
         </PremiumCard>
-        <InputField icon="call-outline" placeholder="Mobile (03XXXXXXXXX)" value={phone} onChangeText={setPhone} keyboardType="phone-pad" />
-        <GradientButton title={loading ? 'Processing…' : 'Pay with JazzCash'} icon="wallet" onPress={pay} />
+        <GradientButton
+          title={loading ? 'Opening checkout…' : 'Continue to payment'}
+          icon="card"
+          onPress={pay}
+          loading={loading}
+        />
       </ScreenScroll>
     </ScreenBackground>
   );

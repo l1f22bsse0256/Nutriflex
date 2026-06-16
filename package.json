@@ -43,11 +43,13 @@
     "typescript": "~5.9.2"
   },
   "scripts": {
-    "start": "set NODE_OPTIONS=--max-old-space-size=8192&& set EXPO_METRO_MAX_WORKERS=1&& node ./node_modules/expo/bin/cli start",
-    "start:clear": "set NODE_OPTIONS=--max-old-space-size=8192&& set EXPO_METRO_MAX_WORKERS=1&& node ./node_modules/expo/bin/cli start -c",
-    "web": "set NODE_OPTIONS=--max-old-space-size=8192&& set EXPO_METRO_MAX_WORKERS=1&& node ./node_modules/expo/bin/cli start --web",
-    "android": "set NODE_OPTIONS=--max-old-space-size=8192&& set EXPO_METRO_MAX_WORKERS=1&& node ./node_modules/expo/bin/cli start --android",
-    "ios": "set NODE_OPTIONS=--max-old-space-size=8192&& set EXPO_METRO_MAX_WORKERS=1&& node ./node_modules/expo/bin/cli start --ios",
+    "stop:metro": "node scripts/free-metro-port.cjs",
+    "restart:metro": "node scripts/start-expo.cjs -c",
+    "start": "node scripts/start-expo.cjs",
+    "start:clear": "node scripts/start-expo.cjs -c",
+    "web": "node scripts/start-expo.cjs --web",
+    "android": "node scripts/start-expo.cjs --android",
+    "ios": "node scripts/start-expo.cjs --ios",
     "eas:login": "eas login",
     "eas:init": "eas init"
   },

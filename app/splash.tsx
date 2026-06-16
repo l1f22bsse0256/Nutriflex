@@ -5,7 +5,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { MotiView } from 'moti';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaShell } from '../src/components/SafeAreaShell';
 import { GradientButton } from '../src/components/GradientButton';
 import { PremiumImage } from '../src/components/premium';
 import { useResponsiveLayout } from '../src/hooks/useResponsiveLayout';
@@ -18,21 +18,21 @@ const slides = [
     uri: PREMIUM_IMAGES.dietHero,
     icon: 'restaurant' as const,
     title: 'Track like the pros',
-    desc: 'Calorie rings, macro bars, and country-specific AI meals.',
+    desc: 'Calorie rings, macro bars, and country-specific meal plans.',
     color: theme.colors.accent,
   },
   {
     uri: PREMIUM_IMAGES.workoutHero,
     icon: 'barbell' as const,
-    title: 'ML workout engine',
-    desc: 'Personalized splits from BMI, goals, and 14K+ exercise records.',
+    title: 'Smart training',
+    desc: 'Personalized splits built around your goals, schedule, and fitness level.',
     color: theme.colors.primary,
   },
   {
     uri: PREMIUM_IMAGES.homeHero,
     icon: 'sparkles' as const,
-    title: 'AI fitness coach',
-    desc: 'ChatGPT-powered nutrition and training guidance in your pocket.',
+    title: 'Fitness coach',
+    desc: 'Nutrition and training guidance tailored to your plan.',
     color: theme.colors.secondary,
   },
 ];
@@ -49,7 +49,7 @@ export default function SplashScreen() {
       <StatusBar style="light" />
       <PremiumImage uri={slide.uri} style={StyleSheet.absoluteFillObject} priority="high" />
       <LinearGradient colors={['rgba(15,118,110,0.35)', 'rgba(15,23,42,0.88)']} style={StyleSheet.absoluteFill} />
-      <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
+      <SafeAreaShell style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
         <ScrollView
           contentContainerStyle={[styles.scrollContent, { paddingHorizontal: horizontalPad }]}
           showsVerticalScrollIndicator={false}
@@ -106,7 +106,7 @@ export default function SplashScreen() {
             <Text style={styles.skip}>Skip intro</Text>
           </Pressable>
         </ScrollView>
-      </SafeAreaView>
+      </SafeAreaShell>
     </View>
   );
 }

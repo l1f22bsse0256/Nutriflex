@@ -3,7 +3,7 @@ import { MotiView } from 'moti';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { WorkoutExercise } from '../../services/api';
 import { useResponsiveLayout } from '../../hooks/useResponsiveLayout';
-import { resolveExerciseImage } from '../../utils/exerciseMediaHelpers';
+import { resolveExerciseImage, isGenericExerciseImage } from '../../utils/exerciseMediaHelpers';
 import { resolveExerciseYouTubeId } from '../../utils/exerciseYouTubeLookup';
 import { RF, RS } from '../../theme/responsive';
 import { theme } from '../../theme';
@@ -21,7 +21,7 @@ export function ExerciseThumbnailCard({ exercise, index, done, delay = 0, onPres
   const { exerciseThumbSize } = useResponsiveLayout();
   const youtubeId = resolveExerciseYouTubeId(
     exercise.name,
-    exercise.youtubeUrl,
+    exercise.youtubeUrl ?? exercise.videoUrl,
     exercise.youtubeVideoId,
   );
   const imageUri = resolveExerciseImage(
@@ -30,7 +30,12 @@ export function ExerciseThumbnailCard({ exercise, index, done, delay = 0, onPres
     exercise.thumbnailUrl,
     youtubeId,
   );
-  const hasVideo = Boolean(youtubeId);
+  const hasBackendImage = Boolean(
+    (exercise.imageUrl && !isGenericExerciseImage(exercise.imageUrl)) ||
+      (exercise.thumbnailUrl && !isGenericExerciseImage(exercise.thumbnailUrl)),
+  );
+  const showImage = hasBackendImage || (imageUri && !isGenericExerciseImage(imageUri));
+  const hasVideo = Boolean(youtubeId || exercise.videoUrl || exercise.youtubeUrl);
   const muscles = exercise.targetMuscles || exercise.muscles;
 
   return (
@@ -44,11 +49,18 @@ export function ExerciseThumbnailCard({ exercise, index, done, delay = 0, onPres
         style={({ pressed }) => [styles.card, done && styles.done, pressed && styles.pressed]}
       >
         <View style={[styles.thumbWrap, { width: exerciseThumbSize, height: exerciseThumbSize }]}>
-          <PremiumImage
-            uri={imageUri}
-            style={[styles.thumb, { width: exerciseThumbSize, height: exerciseThumbSize }]}
-            maxRetries={2}
-          />
+          {showImage ? (
+            <PremiumImage
+              uri={imageUri}
+              style={[styles.thumb, { width: exerciseThumbSize, height: exerciseThumbSize }]}
+              maxRetries={2}
+              fallbackUri={undefined}
+            />
+          ) : (
+            <View style={[styles.thumb, styles.thumbPlaceholder, { width: exerciseThumbSize, height: exerciseThumbSize }]}>
+              <Ionicons name="barbell-outline" size={28} color={theme.colors.textMuted} />
+            </View>
+          )}
           {hasVideo ? (
             <View style={styles.playOverlay}>
               <Ionicons name="play-circle" size={28} color="#fff" />
@@ -76,7 +88,7 @@ export function ExerciseThumbnailCard({ exercise, index, done, delay = 0, onPres
           ) : null}
           <Text style={styles.hint}>
             <Ionicons name="images-outline" size={12} color={theme.colors.primary} /> Pose guide
-            {hasVideo ? ' · video demo' : ''}
+            {hasVideo ? ' · Video' : ''}
           </Text>
         </View>
         <Ionicons name="chevron-forward" size={22} color={theme.colors.textMuted} />
@@ -101,6 +113,13 @@ const styles = StyleSheet.create({
   pressed: { transform: [{ scale: 0.97 }] },
   thumbWrap: { borderRadius: theme.radius.md, marginRight: RS(10), overflow: 'hidden' },
   thumb: { borderRadius: theme.radius.md },
+  thumbPlaceholder: {
+    backgroundColor: theme.colors.surface,
+    borderWidth: 1,
+    borderColor: theme.colors.borderLight,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   playOverlay: {
     ...StyleSheet.absoluteFillObject,
     backgroundColor: 'rgba(15,23,42,0.28)',

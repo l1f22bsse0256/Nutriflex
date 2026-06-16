@@ -1,0 +1,4404 @@
+{
+  "generatedAt": "2026-06-15T00:17:03.443Z",
+  "stage": "before_fix",
+  "totalDishes": 235,
+  "uniqueImageUrls": 60,
+  "uniqueYoutubeIds": 56,
+  "duplicateImageGroupCount": 39,
+  "duplicateYoutubeGroupCount": 35,
+  "dishesWithDuplicateImage": 214,
+  "dishesWithDuplicateYoutube": 214,
+  "duplicateImageGroups": [
+    {
+      "imageUrl": "https://img.youtube.com/vi/JE8crtueXs8/hqdefault.jpg",
+      "count": 63,
+      "dishes": [
+        {
+          "id": "almonds",
+          "canonicalName": "Almonds"
+        },
+        {
+          "id": "apple-with-peanut-butter",
+          "canonicalName": "Apple with peanut butter"
+        },
+        {
+          "id": "bagel-with-cream-cheese-eggs",
+          "canonicalName": "Bagel with cream cheese & eggs"
+        },
+        {
+          "id": "baguette-with-butter-jam",
+          "canonicalName": "Baguette with butter & jam"
+        },
+        {
+          "id": "baked-white-fish-with-steamed-vegetables",
+          "canonicalName": "Baked white fish with steamed vegetables"
+        },
+        {
+          "id": "bbq-ribs-with-cornbread",
+          "canonicalName": "BBQ ribs with cornbread"
+        },
+        {
+          "id": "beef-goulash-with-dumplings",
+          "canonicalName": "Beef goulash with dumplings"
+        },
+        {
+          "id": "beef-stew-with-salad",
+          "canonicalName": "Beef stew (lean) with salad"
+        },
+        {
+          "id": "boiled-eggs-with-rye-bread",
+          "canonicalName": "Boiled eggs with rye bread"
+        },
+        {
+          "id": "buttermilk",
+          "canonicalName": "Buttermilk (chaas)"
+        },
+        {
+          "id": "cheese-crackers",
+          "canonicalName": "Cheese & crackers"
+        },
+        {
+          "id": "cheeseburger-with-sweet-potato-fries",
+          "canonicalName": "Cheeseburger with sweet potato fries"
+        },
+        {
+          "id": "cheesecake-slice",
+          "canonicalName": "Cheesecake slice"
+        },
+        {
+          "id": "chicken-piccata-with-vegetables",
+          "canonicalName": "Chicken piccata with vegetables"
+        },
+        {
+          "id": "chicken-schnitzel-with-rice",
+          "canonicalName": "Chicken schnitzel with rice"
+        },
+        {
+          "id": "chicken-soup-with-vegetables",
+          "canonicalName": "Chicken soup with vegetables"
+        },
+        {
+          "id": "cottage-cheese",
+          "canonicalName": "Cottage cheese"
+        },
+        {
+          "id": "double-chicken-sandwich-with-fries",
+          "canonicalName": "Double chicken sandwich with fries"
+        },
+        {
+          "id": "duck-confit-with-potatoes",
+          "canonicalName": "Duck confit with potatoes"
+        },
+        {
+          "id": "egg-scramble-with-whole-grain-toast",
+          "canonicalName": "Egg scramble with whole-grain toast"
+        },
+        {
+          "id": "eggs-benedict",
+          "canonicalName": "Eggs Benedict"
+        },
+        {
+          "id": "eggs-toast-fruit-smoothie",
+          "canonicalName": "Eggs, toast & fruit smoothie"
+        },
+        {
+          "id": "full-breakfast-platter",
+          "canonicalName": "Full breakfast platter"
+        },
+        {
+          "id": "full-english-style-eggs-toast-beans",
+          "canonicalName": "Full English style eggs, toast & beans"
+        },
+        {
+          "id": "grilled-halloumi-salad",
+          "canonicalName": "Grilled halloumi salad"
+        },
+        {
+          "id": "grilled-kebab-with-salad",
+          "canonicalName": "Grilled kebab with salad"
+        },
+        {
+          "id": "grilled-ribeye-with-mashed-potatoes",
+          "canonicalName": "Grilled ribeye with mashed potatoes"
+        },
+        {
+          "id": "grilled-shrimp-salad",
+          "canonicalName": "Grilled shrimp salad"
+        },
+        {
+          "id": "herbal-tea-almonds",
+          "canonicalName": "Herbal tea & almonds"
+        },
+        {
+          "id": "hot-chocolate",
+          "canonicalName": "Hot chocolate"
+        },
+        {
+          "id": "ice-cream-with-nuts",
+          "canonicalName": "Ice cream with nuts"
+        },
+        {
+          "id": "kefir",
+          "canonicalName": "Kefir"
+        },
+        {
+          "id": "lamb-stew-with-bread",
+          "canonicalName": "Lamb stew with bread"
+        },
+        {
+          "id": "lean-beef-with-sweet-potato",
+          "canonicalName": "Lean beef with sweet potato"
+        },
+        {
+          "id": "lentil-soup-with-whole-grain-bread",
+          "canonicalName": "Lentil soup with whole-grain bread"
+        },
+        {
+          "id": "loaded-nachos-with-ground-beef",
+          "canonicalName": "Loaded nachos with ground beef"
+        },
+        {
+          "id": "milkshake",
+          "canonicalName": "Milkshake"
+        },
+        {
+          "id": "olives",
+          "canonicalName": "Olives (small portion)"
+        },
+        {
+          "id": "paella-with-seafood-chicken",
+          "canonicalName": "Paella with seafood & chicken"
+        },
+        {
+          "id": "peanut-butter-sandwich",
+          "canonicalName": "Peanut butter sandwich"
+        },
+        {
+          "id": "pear",
+          "canonicalName": "Pear"
+        },
+        {
+          "id": "pork-roast-with-sauerkraut",
+          "canonicalName": "Pork roast with sauerkraut"
+        },
+        {
+          "id": "protein-bar",
+          "canonicalName": "Protein bar"
+        },
+        {
+          "id": "protein-shake",
+          "canonicalName": "Protein shake"
+        },
+        {
+          "id": "pulled-pork-with-coleslaw-bun",
+          "canonicalName": "Pulled pork with coleslaw & bun"
+        },
+        {
+          "id": "roast-beef-with-potatoes-gravy",
+          "canonicalName": "Roast beef with potatoes & gravy"
+        },
+        {
+          "id": "roasted-makhana",
+          "canonicalName": "Roasted makhana"
+        },
+        {
+          "id": "schnitzel-with-potato-salad",
+          "canonicalName": "Schnitzel with potato salad"
+        },
+        {
+          "id": "scrambled-eggs-with-spinach",
+          "canonicalName": "Scrambled eggs with spinach"
+        },
+        {
+          "id": "shrimp-salad-with-lemon-dressing",
+          "canonicalName": "Shrimp salad with lemon dressing"
+        },
+        {
+          "id": "sirloin-steak-with-sweet-potato",
+          "canonicalName": "Sirloin steak with sweet potato"
+        },
+        {
+          "id": "smoothie-with-protein-powder",
+          "canonicalName": "Smoothie with protein powder"
+        },
+        {
+          "id": "steak-bowl-with-rice-avocado",
+          "canonicalName": "Steak bowl with rice & avocado"
+        },
+        {
+          "id": "steak-frites",
+          "canonicalName": "Steak frites"
+        },
+        {
+          "id": "trail-mix",
+          "canonicalName": "Trail mix"
+        },
+        {
+          "id": "trail-mix-milk",
+          "canonicalName": "Trail mix & milk"
+        },
+        {
+          "id": "tuna-ni-oise-salad",
+          "canonicalName": "Tuna niçoise salad"
+        },
+        {
+          "id": "tuna-salad-plate",
+          "canonicalName": "Tuna salad plate"
+        },
+        {
+          "id": "turkey-breast-with-roasted-vegetables",
+          "canonicalName": "Turkey breast with roasted vegetables"
+        },
+        {
+          "id": "turkey-wrap-with-avocado",
+          "canonicalName": "Turkey wrap with avocado"
+        },
+        {
+          "id": "vegetable-soup-with-lean-beef",
+          "canonicalName": "Vegetable soup with lean beef"
+        },
+        {
+          "id": "whole-grain-toast-with-avocado",
+          "canonicalName": "Whole-grain toast with avocado"
+        },
+        {
+          "id": "whole-grain-toast-with-eggs",
+          "canonicalName": "Whole-grain toast with eggs"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/zQMxBljUJ-I/hqdefault.jpg",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "apple-slices-with-almonds",
+          "canonicalName": "Apple slices with almonds"
+        },
+        {
+          "id": "apple-with-almond-butter",
+          "canonicalName": "Apple with almond butter"
+        },
+        {
+          "id": "fresh-fruit",
+          "canonicalName": "Fresh fruit"
+        },
+        {
+          "id": "fruit-cup",
+          "canonicalName": "Fruit cup"
+        },
+        {
+          "id": "seasonal-fruit-bowl",
+          "canonicalName": "Seasonal fruit bowl"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/fbr4oagI7Ak/hqdefault.jpg",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "avocado-toast",
+          "canonicalName": "Avocado toast"
+        },
+        {
+          "id": "avocado-toast-with-egg",
+          "canonicalName": "Avocado toast with egg"
+        },
+        {
+          "id": "avocado-toast-with-poached-eggs",
+          "canonicalName": "Avocado toast with poached eggs"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+      "count": 17,
+      "dishes": [
+        {
+          "id": "baked-chicken-with-rice-beans",
+          "canonicalName": "Baked chicken with rice & beans"
+        },
+        {
+          "id": "baked-chicken-with-roasted-carrots",
+          "canonicalName": "Baked chicken with roasted carrots"
+        },
+        {
+          "id": "bbq-chicken-with-coleslaw",
+          "canonicalName": "BBQ chicken with coleslaw"
+        },
+        {
+          "id": "caesar-salad-with-grilled-chicken",
+          "canonicalName": "Caesar salad with grilled chicken"
+        },
+        {
+          "id": "chicken-tikka-with-salad",
+          "canonicalName": "Chicken tikka with salad"
+        },
+        {
+          "id": "greek-salad-with-grilled-chicken",
+          "canonicalName": "Greek salad with grilled chicken"
+        },
+        {
+          "id": "grilled-chicken-salad",
+          "canonicalName": "Grilled chicken salad"
+        },
+        {
+          "id": "grilled-chicken-with-greens",
+          "canonicalName": "Grilled chicken with greens"
+        },
+        {
+          "id": "grilled-chicken-with-mixed-salad",
+          "canonicalName": "Grilled chicken with mixed salad"
+        },
+        {
+          "id": "grilled-chicken-with-rice",
+          "canonicalName": "Grilled chicken with rice"
+        },
+        {
+          "id": "grilled-chicken-with-rice-salad",
+          "canonicalName": "Grilled chicken with rice & salad"
+        },
+        {
+          "id": "grilled-chicken-with-sweet-potato",
+          "canonicalName": "Grilled chicken with sweet potato"
+        },
+        {
+          "id": "grilled-chicken-wrap-in-roti",
+          "canonicalName": "Grilled chicken wrap in roti"
+        },
+        {
+          "id": "herb-roasted-chicken-with-rice",
+          "canonicalName": "Herb-roasted chicken with rice"
+        },
+        {
+          "id": "ratatouille-with-grilled-chicken",
+          "canonicalName": "Ratatouille with grilled chicken"
+        },
+        {
+          "id": "tandoori-chicken-with-raita",
+          "canonicalName": "Tandoori chicken with raita"
+        },
+        {
+          "id": "tandoori-chicken-with-salad",
+          "canonicalName": "Tandoori chicken with salad"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1548773377.jpg",
+      "count": 8,
+      "dishes": [
+        {
+          "id": "baked-cod-with-vegetables",
+          "canonicalName": "Baked cod with vegetables"
+        },
+        {
+          "id": "baked-salmon-with-broccoli",
+          "canonicalName": "Baked salmon with broccoli"
+        },
+        {
+          "id": "grilled-fish-tacos",
+          "canonicalName": "Grilled fish tacos (corn tortilla)"
+        },
+        {
+          "id": "grilled-salmon-with-dill-sauce",
+          "canonicalName": "Grilled salmon with dill sauce"
+        },
+        {
+          "id": "grilled-salmon-with-greens",
+          "canonicalName": "Grilled salmon with greens"
+        },
+        {
+          "id": "grilled-salmon-with-vegetables",
+          "canonicalName": "Grilled salmon with vegetables"
+        },
+        {
+          "id": "minestrone-with-grilled-fish",
+          "canonicalName": "Minestrone with grilled fish"
+        },
+        {
+          "id": "salmon-with-rice-vegetables",
+          "canonicalName": "Salmon with rice & vegetables"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+      "count": 6,
+      "dishes": [
+        {
+          "id": "baked-fish-with-roasted-vegetables",
+          "canonicalName": "Baked fish with roasted vegetables"
+        },
+        {
+          "id": "fish-curry-with-rice",
+          "canonicalName": "Fish curry with rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-rice",
+          "canonicalName": "Fish curry with steamed rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-vegetables",
+          "canonicalName": "Fish curry with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-steamed-vegetables",
+          "canonicalName": "Grilled fish with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-vegetables",
+          "canonicalName": "Grilled fish with vegetables"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uwyvup1618347944.jpg",
+      "count": 7,
+      "dishes": [
+        {
+          "id": "beef-burrito-bowl-with-rice-beans",
+          "canonicalName": "Beef burrito bowl with rice & beans"
+        },
+        {
+          "id": "burrito-bowl",
+          "canonicalName": "Burrito bowl (light rice)"
+        },
+        {
+          "id": "taco-plate-with-lean-beef",
+          "canonicalName": "Taco plate with lean beef"
+        },
+        {
+          "id": "tuna-sandwich-with-salad",
+          "canonicalName": "Tuna sandwich with salad"
+        },
+        {
+          "id": "turkey-sandwich-with-apple",
+          "canonicalName": "Turkey sandwich with apple"
+        },
+        {
+          "id": "turkey-sandwich-with-salad",
+          "canonicalName": "Turkey sandwich with salad"
+        },
+        {
+          "id": "turkey-sandwich-with-side-salad",
+          "canonicalName": "Turkey sandwich with side salad"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/AbJNVnkndS4/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "boiled-eggs-with-toast",
+          "canonicalName": "Boiled eggs with toast"
+        },
+        {
+          "id": "boiled-eggs-with-whole-wheat-roti",
+          "canonicalName": "Boiled eggs with whole-wheat roti"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wyxwsp1486976797.jpg",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "butter-chicken-with-chapati",
+          "canonicalName": "Butter chicken with chapati"
+        },
+        {
+          "id": "butter-chicken-with-jeera-rice",
+          "canonicalName": "Butter chicken with jeera rice"
+        },
+        {
+          "id": "butter-chicken-with-naan",
+          "canonicalName": "Butter chicken with naan"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/np958p1510275802.jpg",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "carrot-sticks-with-hummus",
+          "canonicalName": "Carrot sticks with hummus"
+        },
+        {
+          "id": "hummus-with-pita",
+          "canonicalName": "Hummus with pita"
+        },
+        {
+          "id": "hummus-with-veggies",
+          "canonicalName": "Hummus with veggies"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vyjbop2585905011.jpg",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "chana-masala-with-1-chapati",
+          "canonicalName": "Chana masala with 1 chapati"
+        },
+        {
+          "id": "chana-masala-with-roti",
+          "canonicalName": "Chana masala with roti"
+        },
+        {
+          "id": "chana-masala-with-salad",
+          "canonicalName": "Chana masala with salad"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/UhQPwO4uymo/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "cheese-slice",
+          "canonicalName": "Cheese slice"
+        },
+        {
+          "id": "string-cheese",
+          "canonicalName": "String cheese"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "chicken-alfredo-pasta",
+          "canonicalName": "Chicken alfredo pasta"
+        },
+        {
+          "id": "pasta-carbonara-with-garlic-bread",
+          "canonicalName": "Pasta carbonara with garlic bread"
+        },
+        {
+          "id": "pasta-primavera-with-chicken",
+          "canonicalName": "Pasta primavera with chicken"
+        },
+        {
+          "id": "pasta-with-meat-sauce-garlic-bread",
+          "canonicalName": "Pasta with meat sauce & garlic bread"
+        },
+        {
+          "id": "pasta-with-tomato-sauce-vegetables",
+          "canonicalName": "Pasta with tomato sauce & vegetables"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "chicken-biryani-with-raita",
+          "canonicalName": "Chicken biryani with raita"
+        },
+        {
+          "id": "chicken-biryani-with-seekh-kebab",
+          "canonicalName": "Chicken biryani with seekh kebab"
+        },
+        {
+          "id": "lamb-biryani-with-raita",
+          "canonicalName": "Lamb biryani with raita"
+        },
+        {
+          "id": "mutton-biryani-with-raita",
+          "canonicalName": "Mutton biryani with raita"
+        },
+        {
+          "id": "vegetable-biryani",
+          "canonicalName": "Vegetable biryani (light oil)"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uuxwvq1483908761.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "chicken-karahi-with-roti",
+          "canonicalName": "Chicken karahi with roti"
+        },
+        {
+          "id": "chicken-karahi-with-salad",
+          "canonicalName": "Chicken karahi with salad (minimal oil)"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/k76kng1675773824.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "chicken-quinoa-bowl",
+          "canonicalName": "Chicken quinoa bowl"
+        },
+        {
+          "id": "quinoa-bowl-with-black-beans",
+          "canonicalName": "Quinoa bowl with black beans"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "coconut-water",
+          "canonicalName": "Coconut water"
+        },
+        {
+          "id": "coconut-water-handful-of-nuts",
+          "canonicalName": "Coconut water & handful of nuts"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/VAR10T9mfhU/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "croissant-with-coffee",
+          "canonicalName": "Croissant with coffee"
+        },
+        {
+          "id": "croissant-with-ham-cheese",
+          "canonicalName": "Croissant with ham & cheese"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qrtpyw1663908004.jpg",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "daal-chawal",
+          "canonicalName": "Daal chawal"
+        },
+        {
+          "id": "daal-chawal-with-cucumber-raita",
+          "canonicalName": "Daal chawal with cucumber raita"
+        },
+        {
+          "id": "mixed-daal-with-steamed-rice",
+          "canonicalName": "Mixed daal with steamed rice (small portion)"
+        },
+        {
+          "id": "moong-daal-chilla",
+          "canonicalName": "Moong daal chilla"
+        },
+        {
+          "id": "palak-daal-with-1-chapati",
+          "canonicalName": "Palak daal with 1 chapati"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/J4D855Q9-jg/hqdefault.jpg",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "dal-tadka-with-brown-rice",
+          "canonicalName": "Dal tadka with brown rice"
+        },
+        {
+          "id": "masala-dosa-with-chutney",
+          "canonicalName": "Masala dosa with chutney"
+        },
+        {
+          "id": "palak-paneer-with-roti",
+          "canonicalName": "Palak paneer with roti"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/dsJtgmAhFF4/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "dark-chocolate",
+          "canonicalName": "Dark chocolate (1 square)"
+        },
+        {
+          "id": "dark-chocolate-square",
+          "canonicalName": "Dark chocolate square"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/3zX4v3Yv_V8/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "dry-fruits-premium-lassi",
+          "canonicalName": "Dry fruits & premium lassi"
+        },
+        {
+          "id": "fruit-lassi",
+          "canonicalName": "Fruit lassi"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/urspx51514836784.jpg",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (baked)"
+        },
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (regular)"
+        },
+        {
+          "id": "roast-chicken-with-potatoes",
+          "canonicalName": "Roast chicken with potatoes"
+        },
+        {
+          "id": "roast-chicken-with-stuffing-gravy",
+          "canonicalName": "Roast chicken with stuffing & gravy"
+        },
+        {
+          "id": "shepherd-pie-with-extra-mash",
+          "canonicalName": "Shepherd pie with extra mash"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/r1ZLSbQ0r0I/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "french-toast",
+          "canonicalName": "French toast"
+        },
+        {
+          "id": "french-toast-with-syrup",
+          "canonicalName": "French toast with syrup"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/advant4081683107558.jpg",
+      "count": 12,
+      "dishes": [
+        {
+          "id": "fresh-berries",
+          "canonicalName": "Fresh berries"
+        },
+        {
+          "id": "fruit-with-yogurt",
+          "canonicalName": "Fruit with yogurt"
+        },
+        {
+          "id": "greek-yogurt",
+          "canonicalName": "Greek yogurt"
+        },
+        {
+          "id": "greek-yogurt-parfait",
+          "canonicalName": "Greek yogurt parfait"
+        },
+        {
+          "id": "greek-yogurt-with-honey",
+          "canonicalName": "Greek yogurt with honey"
+        },
+        {
+          "id": "greek-yogurt-with-honey-nuts",
+          "canonicalName": "Greek yogurt with honey & nuts"
+        },
+        {
+          "id": "mixed-berries",
+          "canonicalName": "Mixed berries"
+        },
+        {
+          "id": "plain-yogurt-with-flax-seeds",
+          "canonicalName": "Plain yogurt with flax seeds"
+        },
+        {
+          "id": "poridge-with-berries",
+          "canonicalName": "Poridge with berries"
+        },
+        {
+          "id": "yogurt",
+          "canonicalName": "Yogurt"
+        },
+        {
+          "id": "yogurt-with-granola",
+          "canonicalName": "Yogurt with granola"
+        },
+        {
+          "id": "yogurt-with-muesli",
+          "canonicalName": "Yogurt with muesli"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "count": 9,
+      "dishes": [
+        {
+          "id": "granola-bar-banana",
+          "canonicalName": "Granola bar & banana"
+        },
+        {
+          "id": "oatmeal-with-banana",
+          "canonicalName": "Oatmeal with banana"
+        },
+        {
+          "id": "oatmeal-with-berries",
+          "canonicalName": "Oatmeal with berries"
+        },
+        {
+          "id": "oats-porridge-with-cinnamon",
+          "canonicalName": "Oats porridge with cinnamon"
+        },
+        {
+          "id": "oats-with-cinnamon",
+          "canonicalName": "Oats with cinnamon"
+        },
+        {
+          "id": "oats-with-whole-milk-banana",
+          "canonicalName": "Oats with whole milk & banana"
+        },
+        {
+          "id": "protein-oats-with-banana-peanut-butter",
+          "canonicalName": "Protein oats with banana & peanut butter"
+        },
+        {
+          "id": "protein-smoothie",
+          "canonicalName": "Protein smoothie"
+        },
+        {
+          "id": "smoothie-bowl",
+          "canonicalName": "Smoothie bowl"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qspkkf1639026812.jpg",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "kheer",
+          "canonicalName": "Kheer (small portion)"
+        },
+        {
+          "id": "kheer-with-pistachios",
+          "canonicalName": "Kheer with pistachios"
+        },
+        {
+          "id": "premium-lassi-dates",
+          "canonicalName": "Premium lassi & dates"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x0lk4c1597722475.jpg",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "lasagne-with-garlic-bread",
+          "canonicalName": "Lasagne with garlic bread"
+        },
+        {
+          "id": "margherita-pizza",
+          "canonicalName": "Margherita pizza (2 slices)"
+        },
+        {
+          "id": "pizza-with-chicken-wings",
+          "canonicalName": "Pizza (2 slices) with chicken wings"
+        },
+        {
+          "id": "pizza-margherita-with-chicken",
+          "canonicalName": "Pizza margherita (2 slices) with chicken"
+        },
+        {
+          "id": "vegetable-lasagna",
+          "canonicalName": "Vegetable lasagna"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/T4YB1996guA/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "mixed-vegetable-curry-with-chapati",
+          "canonicalName": "Mixed vegetable curry with chapati"
+        },
+        {
+          "id": "vegetable-curry-with-rice",
+          "canonicalName": "Vegetable curry with rice"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ssrrrs1503664277.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "mutton-karahi-with-naan",
+          "canonicalName": "Mutton karahi with naan"
+        },
+        {
+          "id": "nihari-with-naan",
+          "canonicalName": "Nihari with naan"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "omelette-with-toast",
+          "canonicalName": "Omelette with toast"
+        },
+        {
+          "id": "scrambled-eggs-with-toast",
+          "canonicalName": "Scrambled eggs with toast"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/kkrRFWN4LG4/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "overnight-oats",
+          "canonicalName": "Overnight oats"
+        },
+        {
+          "id": "poridge-with-honey",
+          "canonicalName": "Poridge with honey"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+      "count": 4,
+      "dishes": [
+        {
+          "id": "pancakes-with-eggs-bacon",
+          "canonicalName": "Pancakes with eggs & bacon"
+        },
+        {
+          "id": "pancakes-with-fruit",
+          "canonicalName": "Pancakes with fruit"
+        },
+        {
+          "id": "pancakes-with-nutella-milk",
+          "canonicalName": "Pancakes with Nutella & milk"
+        },
+        {
+          "id": "protein-pancakes",
+          "canonicalName": "Protein pancakes"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/j1_05wNTUYY/hqdefault.jpg",
+      "count": 4,
+      "dishes": [
+        {
+          "id": "paneer-tikka-masala-with-naan",
+          "canonicalName": "Paneer tikka masala with naan"
+        },
+        {
+          "id": "paratha-with-omelette",
+          "canonicalName": "Paratha with omelette"
+        },
+        {
+          "id": "stuffed-paratha-with-curd",
+          "canonicalName": "Stuffed paratha with curd"
+        },
+        {
+          "id": "whole-wheat-paratha-with-curd",
+          "canonicalName": "Whole-wheat paratha with curd"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/e3aEI1xA4dQ/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "poha-with-peanuts",
+          "canonicalName": "Poha with peanuts"
+        },
+        {
+          "id": "poha-with-peanuts-lemon",
+          "canonicalName": "Poha with peanuts & lemon"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "roasted-chana",
+          "canonicalName": "Roasted chana"
+        },
+        {
+          "id": "roasted-chana-green-tea",
+          "canonicalName": "Roasted chana & green tea"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/pKmqawK2Tqs/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "turkey-chili-with-cornbread",
+          "canonicalName": "Turkey chili with cornbread"
+        },
+        {
+          "id": "turkey-chili-with-vegetables",
+          "canonicalName": "Turkey chili with vegetables"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://img.youtube.com/vi/ptkNY3lUvCM/hqdefault.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "vegetable-upma",
+          "canonicalName": "Vegetable upma"
+        },
+        {
+          "id": "vegetable-upma-with-peas",
+          "canonicalName": "Vegetable upma with peas"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://www.themealdb.com/images/media/meals/h7zrys1779736460.jpg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "waffles-with-peanut-butter",
+          "canonicalName": "Waffles with peanut butter"
+        },
+        {
+          "id": "waffles-with-syrup-whipped-cream",
+          "canonicalName": "Waffles with syrup & whipped cream"
+        }
+      ]
+    }
+  ],
+  "duplicateYoutubeGroups": [
+    {
+      "youtubeVideoId": "JE8crtueXs8",
+      "count": 75,
+      "dishes": [
+        {
+          "id": "almonds",
+          "canonicalName": "Almonds"
+        },
+        {
+          "id": "apple-with-peanut-butter",
+          "canonicalName": "Apple with peanut butter"
+        },
+        {
+          "id": "bagel-with-cream-cheese-eggs",
+          "canonicalName": "Bagel with cream cheese & eggs"
+        },
+        {
+          "id": "baguette-with-butter-jam",
+          "canonicalName": "Baguette with butter & jam"
+        },
+        {
+          "id": "baked-white-fish-with-steamed-vegetables",
+          "canonicalName": "Baked white fish with steamed vegetables"
+        },
+        {
+          "id": "bbq-ribs-with-cornbread",
+          "canonicalName": "BBQ ribs with cornbread"
+        },
+        {
+          "id": "beef-goulash-with-dumplings",
+          "canonicalName": "Beef goulash with dumplings"
+        },
+        {
+          "id": "beef-stew-with-salad",
+          "canonicalName": "Beef stew (lean) with salad"
+        },
+        {
+          "id": "boiled-eggs-with-rye-bread",
+          "canonicalName": "Boiled eggs with rye bread"
+        },
+        {
+          "id": "buttermilk",
+          "canonicalName": "Buttermilk (chaas)"
+        },
+        {
+          "id": "cheese-crackers",
+          "canonicalName": "Cheese & crackers"
+        },
+        {
+          "id": "cheeseburger-with-sweet-potato-fries",
+          "canonicalName": "Cheeseburger with sweet potato fries"
+        },
+        {
+          "id": "cheesecake-slice",
+          "canonicalName": "Cheesecake slice"
+        },
+        {
+          "id": "chicken-piccata-with-vegetables",
+          "canonicalName": "Chicken piccata with vegetables"
+        },
+        {
+          "id": "chicken-schnitzel-with-rice",
+          "canonicalName": "Chicken schnitzel with rice"
+        },
+        {
+          "id": "chicken-soup-with-vegetables",
+          "canonicalName": "Chicken soup with vegetables"
+        },
+        {
+          "id": "cottage-cheese",
+          "canonicalName": "Cottage cheese"
+        },
+        {
+          "id": "double-chicken-sandwich-with-fries",
+          "canonicalName": "Double chicken sandwich with fries"
+        },
+        {
+          "id": "duck-confit-with-potatoes",
+          "canonicalName": "Duck confit with potatoes"
+        },
+        {
+          "id": "egg-scramble-with-whole-grain-toast",
+          "canonicalName": "Egg scramble with whole-grain toast"
+        },
+        {
+          "id": "eggs-benedict",
+          "canonicalName": "Eggs Benedict"
+        },
+        {
+          "id": "eggs-toast-fruit-smoothie",
+          "canonicalName": "Eggs, toast & fruit smoothie"
+        },
+        {
+          "id": "fresh-berries",
+          "canonicalName": "Fresh berries"
+        },
+        {
+          "id": "fruit-with-yogurt",
+          "canonicalName": "Fruit with yogurt"
+        },
+        {
+          "id": "full-breakfast-platter",
+          "canonicalName": "Full breakfast platter"
+        },
+        {
+          "id": "full-english-style-eggs-toast-beans",
+          "canonicalName": "Full English style eggs, toast & beans"
+        },
+        {
+          "id": "greek-yogurt",
+          "canonicalName": "Greek yogurt"
+        },
+        {
+          "id": "greek-yogurt-parfait",
+          "canonicalName": "Greek yogurt parfait"
+        },
+        {
+          "id": "greek-yogurt-with-honey",
+          "canonicalName": "Greek yogurt with honey"
+        },
+        {
+          "id": "greek-yogurt-with-honey-nuts",
+          "canonicalName": "Greek yogurt with honey & nuts"
+        },
+        {
+          "id": "grilled-halloumi-salad",
+          "canonicalName": "Grilled halloumi salad"
+        },
+        {
+          "id": "grilled-kebab-with-salad",
+          "canonicalName": "Grilled kebab with salad"
+        },
+        {
+          "id": "grilled-ribeye-with-mashed-potatoes",
+          "canonicalName": "Grilled ribeye with mashed potatoes"
+        },
+        {
+          "id": "grilled-shrimp-salad",
+          "canonicalName": "Grilled shrimp salad"
+        },
+        {
+          "id": "herbal-tea-almonds",
+          "canonicalName": "Herbal tea & almonds"
+        },
+        {
+          "id": "hot-chocolate",
+          "canonicalName": "Hot chocolate"
+        },
+        {
+          "id": "ice-cream-with-nuts",
+          "canonicalName": "Ice cream with nuts"
+        },
+        {
+          "id": "kefir",
+          "canonicalName": "Kefir"
+        },
+        {
+          "id": "lamb-stew-with-bread",
+          "canonicalName": "Lamb stew with bread"
+        },
+        {
+          "id": "lean-beef-with-sweet-potato",
+          "canonicalName": "Lean beef with sweet potato"
+        },
+        {
+          "id": "lentil-soup-with-whole-grain-bread",
+          "canonicalName": "Lentil soup with whole-grain bread"
+        },
+        {
+          "id": "loaded-nachos-with-ground-beef",
+          "canonicalName": "Loaded nachos with ground beef"
+        },
+        {
+          "id": "milkshake",
+          "canonicalName": "Milkshake"
+        },
+        {
+          "id": "mixed-berries",
+          "canonicalName": "Mixed berries"
+        },
+        {
+          "id": "olives",
+          "canonicalName": "Olives (small portion)"
+        },
+        {
+          "id": "paella-with-seafood-chicken",
+          "canonicalName": "Paella with seafood & chicken"
+        },
+        {
+          "id": "peanut-butter-sandwich",
+          "canonicalName": "Peanut butter sandwich"
+        },
+        {
+          "id": "pear",
+          "canonicalName": "Pear"
+        },
+        {
+          "id": "plain-yogurt-with-flax-seeds",
+          "canonicalName": "Plain yogurt with flax seeds"
+        },
+        {
+          "id": "poridge-with-berries",
+          "canonicalName": "Poridge with berries"
+        },
+        {
+          "id": "pork-roast-with-sauerkraut",
+          "canonicalName": "Pork roast with sauerkraut"
+        },
+        {
+          "id": "protein-bar",
+          "canonicalName": "Protein bar"
+        },
+        {
+          "id": "protein-shake",
+          "canonicalName": "Protein shake"
+        },
+        {
+          "id": "pulled-pork-with-coleslaw-bun",
+          "canonicalName": "Pulled pork with coleslaw & bun"
+        },
+        {
+          "id": "roast-beef-with-potatoes-gravy",
+          "canonicalName": "Roast beef with potatoes & gravy"
+        },
+        {
+          "id": "roasted-makhana",
+          "canonicalName": "Roasted makhana"
+        },
+        {
+          "id": "schnitzel-with-potato-salad",
+          "canonicalName": "Schnitzel with potato salad"
+        },
+        {
+          "id": "scrambled-eggs-with-spinach",
+          "canonicalName": "Scrambled eggs with spinach"
+        },
+        {
+          "id": "shrimp-salad-with-lemon-dressing",
+          "canonicalName": "Shrimp salad with lemon dressing"
+        },
+        {
+          "id": "sirloin-steak-with-sweet-potato",
+          "canonicalName": "Sirloin steak with sweet potato"
+        },
+        {
+          "id": "smoothie-with-protein-powder",
+          "canonicalName": "Smoothie with protein powder"
+        },
+        {
+          "id": "steak-bowl-with-rice-avocado",
+          "canonicalName": "Steak bowl with rice & avocado"
+        },
+        {
+          "id": "steak-frites",
+          "canonicalName": "Steak frites"
+        },
+        {
+          "id": "trail-mix",
+          "canonicalName": "Trail mix"
+        },
+        {
+          "id": "trail-mix-milk",
+          "canonicalName": "Trail mix & milk"
+        },
+        {
+          "id": "tuna-ni-oise-salad",
+          "canonicalName": "Tuna niçoise salad"
+        },
+        {
+          "id": "tuna-salad-plate",
+          "canonicalName": "Tuna salad plate"
+        },
+        {
+          "id": "turkey-breast-with-roasted-vegetables",
+          "canonicalName": "Turkey breast with roasted vegetables"
+        },
+        {
+          "id": "turkey-wrap-with-avocado",
+          "canonicalName": "Turkey wrap with avocado"
+        },
+        {
+          "id": "vegetable-soup-with-lean-beef",
+          "canonicalName": "Vegetable soup with lean beef"
+        },
+        {
+          "id": "whole-grain-toast-with-avocado",
+          "canonicalName": "Whole-grain toast with avocado"
+        },
+        {
+          "id": "whole-grain-toast-with-eggs",
+          "canonicalName": "Whole-grain toast with eggs"
+        },
+        {
+          "id": "yogurt",
+          "canonicalName": "Yogurt"
+        },
+        {
+          "id": "yogurt-with-granola",
+          "canonicalName": "Yogurt with granola"
+        },
+        {
+          "id": "yogurt-with-muesli",
+          "canonicalName": "Yogurt with muesli"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "zQMxBljUJ-I",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "apple-slices-with-almonds",
+          "canonicalName": "Apple slices with almonds"
+        },
+        {
+          "id": "apple-with-almond-butter",
+          "canonicalName": "Apple with almond butter"
+        },
+        {
+          "id": "fresh-fruit",
+          "canonicalName": "Fresh fruit"
+        },
+        {
+          "id": "fruit-cup",
+          "canonicalName": "Fruit cup"
+        },
+        {
+          "id": "seasonal-fruit-bowl",
+          "canonicalName": "Seasonal fruit bowl"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "fbr4oagI7Ak",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "avocado-toast",
+          "canonicalName": "Avocado toast"
+        },
+        {
+          "id": "avocado-toast-with-egg",
+          "canonicalName": "Avocado toast with egg"
+        },
+        {
+          "id": "avocado-toast-with-poached-eggs",
+          "canonicalName": "Avocado toast with poached eggs"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "RKNogWbAivY",
+      "count": 15,
+      "dishes": [
+        {
+          "id": "baked-chicken-with-rice-beans",
+          "canonicalName": "Baked chicken with rice & beans"
+        },
+        {
+          "id": "butter-chicken-with-chapati",
+          "canonicalName": "Butter chicken with chapati"
+        },
+        {
+          "id": "butter-chicken-with-jeera-rice",
+          "canonicalName": "Butter chicken with jeera rice"
+        },
+        {
+          "id": "butter-chicken-with-naan",
+          "canonicalName": "Butter chicken with naan"
+        },
+        {
+          "id": "caesar-salad-with-grilled-chicken",
+          "canonicalName": "Caesar salad with grilled chicken"
+        },
+        {
+          "id": "greek-salad-with-grilled-chicken",
+          "canonicalName": "Greek salad with grilled chicken"
+        },
+        {
+          "id": "grilled-chicken-salad",
+          "canonicalName": "Grilled chicken salad"
+        },
+        {
+          "id": "grilled-chicken-with-greens",
+          "canonicalName": "Grilled chicken with greens"
+        },
+        {
+          "id": "grilled-chicken-with-mixed-salad",
+          "canonicalName": "Grilled chicken with mixed salad"
+        },
+        {
+          "id": "grilled-chicken-with-rice",
+          "canonicalName": "Grilled chicken with rice"
+        },
+        {
+          "id": "grilled-chicken-with-rice-salad",
+          "canonicalName": "Grilled chicken with rice & salad"
+        },
+        {
+          "id": "grilled-chicken-with-sweet-potato",
+          "canonicalName": "Grilled chicken with sweet potato"
+        },
+        {
+          "id": "grilled-chicken-wrap-in-roti",
+          "canonicalName": "Grilled chicken wrap in roti"
+        },
+        {
+          "id": "herb-roasted-chicken-with-rice",
+          "canonicalName": "Herb-roasted chicken with rice"
+        },
+        {
+          "id": "ratatouille-with-grilled-chicken",
+          "canonicalName": "Ratatouille with grilled chicken"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "o8tz2BOltTg",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "baked-chicken-with-roasted-carrots",
+          "canonicalName": "Baked chicken with roasted carrots"
+        },
+        {
+          "id": "bbq-chicken-with-coleslaw",
+          "canonicalName": "BBQ chicken with coleslaw"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "WlosNFMCnE4",
+      "count": 8,
+      "dishes": [
+        {
+          "id": "baked-cod-with-vegetables",
+          "canonicalName": "Baked cod with vegetables"
+        },
+        {
+          "id": "baked-salmon-with-broccoli",
+          "canonicalName": "Baked salmon with broccoli"
+        },
+        {
+          "id": "grilled-fish-tacos",
+          "canonicalName": "Grilled fish tacos (corn tortilla)"
+        },
+        {
+          "id": "grilled-salmon-with-dill-sauce",
+          "canonicalName": "Grilled salmon with dill sauce"
+        },
+        {
+          "id": "grilled-salmon-with-greens",
+          "canonicalName": "Grilled salmon with greens"
+        },
+        {
+          "id": "grilled-salmon-with-vegetables",
+          "canonicalName": "Grilled salmon with vegetables"
+        },
+        {
+          "id": "minestrone-with-grilled-fish",
+          "canonicalName": "Minestrone with grilled fish"
+        },
+        {
+          "id": "salmon-with-rice-vegetables",
+          "canonicalName": "Salmon with rice & vegetables"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "FXtCris37nE",
+      "count": 6,
+      "dishes": [
+        {
+          "id": "baked-fish-with-roasted-vegetables",
+          "canonicalName": "Baked fish with roasted vegetables"
+        },
+        {
+          "id": "fish-curry-with-rice",
+          "canonicalName": "Fish curry with rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-rice",
+          "canonicalName": "Fish curry with steamed rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-vegetables",
+          "canonicalName": "Fish curry with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-steamed-vegetables",
+          "canonicalName": "Grilled fish with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-vegetables",
+          "canonicalName": "Grilled fish with vegetables"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "N4EdUt0Ou48",
+      "count": 6,
+      "dishes": [
+        {
+          "id": "beef-burrito-bowl-with-rice-beans",
+          "canonicalName": "Beef burrito bowl with rice & beans"
+        },
+        {
+          "id": "burrito-bowl",
+          "canonicalName": "Burrito bowl (light rice)"
+        },
+        {
+          "id": "taco-plate-with-lean-beef",
+          "canonicalName": "Taco plate with lean beef"
+        },
+        {
+          "id": "turkey-sandwich-with-apple",
+          "canonicalName": "Turkey sandwich with apple"
+        },
+        {
+          "id": "turkey-sandwich-with-salad",
+          "canonicalName": "Turkey sandwich with salad"
+        },
+        {
+          "id": "turkey-sandwich-with-side-salad",
+          "canonicalName": "Turkey sandwich with side salad"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "AbJNVnkndS4",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "boiled-eggs-with-toast",
+          "canonicalName": "Boiled eggs with toast"
+        },
+        {
+          "id": "boiled-eggs-with-whole-wheat-roti",
+          "canonicalName": "Boiled eggs with whole-wheat roti"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "NZcWedPKysk",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "carrot-sticks-with-hummus",
+          "canonicalName": "Carrot sticks with hummus"
+        },
+        {
+          "id": "hummus-with-pita",
+          "canonicalName": "Hummus with pita"
+        },
+        {
+          "id": "hummus-with-veggies",
+          "canonicalName": "Hummus with veggies"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "EL9X-P98m2Q",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "chana-masala-with-1-chapati",
+          "canonicalName": "Chana masala with 1 chapati"
+        },
+        {
+          "id": "chana-masala-with-roti",
+          "canonicalName": "Chana masala with roti"
+        },
+        {
+          "id": "chana-masala-with-salad",
+          "canonicalName": "Chana masala with salad"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "UhQPwO4uymo",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "cheese-slice",
+          "canonicalName": "Cheese slice"
+        },
+        {
+          "id": "string-cheese",
+          "canonicalName": "String cheese"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "-gF8d-fitkU",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "chicken-alfredo-pasta",
+          "canonicalName": "Chicken alfredo pasta"
+        },
+        {
+          "id": "pasta-carbonara-with-garlic-bread",
+          "canonicalName": "Pasta carbonara with garlic bread"
+        },
+        {
+          "id": "pasta-primavera-with-chicken",
+          "canonicalName": "Pasta primavera with chicken"
+        },
+        {
+          "id": "pasta-with-meat-sauce-garlic-bread",
+          "canonicalName": "Pasta with meat sauce & garlic bread"
+        },
+        {
+          "id": "pasta-with-tomato-sauce-vegetables",
+          "canonicalName": "Pasta with tomato sauce & vegetables"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "iJUdcbCoIcA",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "chicken-biryani-with-raita",
+          "canonicalName": "Chicken biryani with raita"
+        },
+        {
+          "id": "chicken-biryani-with-seekh-kebab",
+          "canonicalName": "Chicken biryani with seekh kebab"
+        },
+        {
+          "id": "lamb-biryani-with-raita",
+          "canonicalName": "Lamb biryani with raita"
+        },
+        {
+          "id": "mutton-biryani-with-raita",
+          "canonicalName": "Mutton biryani with raita"
+        },
+        {
+          "id": "vegetable-biryani",
+          "canonicalName": "Vegetable biryani (light oil)"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "T4YB1996guA",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "chicken-caesar-salad",
+          "canonicalName": "Chicken Caesar salad (light dressing)"
+        },
+        {
+          "id": "mixed-vegetable-curry-with-chapati",
+          "canonicalName": "Mixed vegetable curry with chapati"
+        },
+        {
+          "id": "vegetable-curry-with-rice",
+          "canonicalName": "Vegetable curry with rice"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "IO0issT0Rmc",
+      "count": 4,
+      "dishes": [
+        {
+          "id": "chicken-karahi-with-roti",
+          "canonicalName": "Chicken karahi with roti"
+        },
+        {
+          "id": "chicken-karahi-with-salad",
+          "canonicalName": "Chicken karahi with salad (minimal oil)"
+        },
+        {
+          "id": "mutton-karahi-with-naan",
+          "canonicalName": "Mutton karahi with naan"
+        },
+        {
+          "id": "nihari-with-naan",
+          "canonicalName": "Nihari with naan"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "kkrRFWN4LG4",
+      "count": 13,
+      "dishes": [
+        {
+          "id": "chicken-quinoa-bowl",
+          "canonicalName": "Chicken quinoa bowl"
+        },
+        {
+          "id": "granola-bar-banana",
+          "canonicalName": "Granola bar & banana"
+        },
+        {
+          "id": "oatmeal-with-banana",
+          "canonicalName": "Oatmeal with banana"
+        },
+        {
+          "id": "oatmeal-with-berries",
+          "canonicalName": "Oatmeal with berries"
+        },
+        {
+          "id": "oats-porridge-with-cinnamon",
+          "canonicalName": "Oats porridge with cinnamon"
+        },
+        {
+          "id": "oats-with-cinnamon",
+          "canonicalName": "Oats with cinnamon"
+        },
+        {
+          "id": "oats-with-whole-milk-banana",
+          "canonicalName": "Oats with whole milk & banana"
+        },
+        {
+          "id": "overnight-oats",
+          "canonicalName": "Overnight oats"
+        },
+        {
+          "id": "poridge-with-honey",
+          "canonicalName": "Poridge with honey"
+        },
+        {
+          "id": "protein-oats-with-banana-peanut-butter",
+          "canonicalName": "Protein oats with banana & peanut butter"
+        },
+        {
+          "id": "protein-smoothie",
+          "canonicalName": "Protein smoothie"
+        },
+        {
+          "id": "quinoa-bowl-with-black-beans",
+          "canonicalName": "Quinoa bowl with black beans"
+        },
+        {
+          "id": "smoothie-bowl",
+          "canonicalName": "Smoothie bowl"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "-CKvt1KNU74",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "chicken-tikka-with-salad",
+          "canonicalName": "Chicken tikka with salad"
+        },
+        {
+          "id": "tandoori-chicken-with-raita",
+          "canonicalName": "Tandoori chicken with raita"
+        },
+        {
+          "id": "tandoori-chicken-with-salad",
+          "canonicalName": "Tandoori chicken with salad"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "1OeM2sdLOPk",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "coconut-water",
+          "canonicalName": "Coconut water"
+        },
+        {
+          "id": "coconut-water-handful-of-nuts",
+          "canonicalName": "Coconut water & handful of nuts"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "VAR10T9mfhU",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "croissant-with-coffee",
+          "canonicalName": "Croissant with coffee"
+        },
+        {
+          "id": "croissant-with-ham-cheese",
+          "canonicalName": "Croissant with ham & cheese"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "J4D855Q9-jg",
+      "count": 8,
+      "dishes": [
+        {
+          "id": "daal-chawal",
+          "canonicalName": "Daal chawal"
+        },
+        {
+          "id": "daal-chawal-with-cucumber-raita",
+          "canonicalName": "Daal chawal with cucumber raita"
+        },
+        {
+          "id": "dal-tadka-with-brown-rice",
+          "canonicalName": "Dal tadka with brown rice"
+        },
+        {
+          "id": "masala-dosa-with-chutney",
+          "canonicalName": "Masala dosa with chutney"
+        },
+        {
+          "id": "mixed-daal-with-steamed-rice",
+          "canonicalName": "Mixed daal with steamed rice (small portion)"
+        },
+        {
+          "id": "moong-daal-chilla",
+          "canonicalName": "Moong daal chilla"
+        },
+        {
+          "id": "palak-daal-with-1-chapati",
+          "canonicalName": "Palak daal with 1 chapati"
+        },
+        {
+          "id": "palak-paneer-with-roti",
+          "canonicalName": "Palak paneer with roti"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "dsJtgmAhFF4",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "dark-chocolate",
+          "canonicalName": "Dark chocolate (1 square)"
+        },
+        {
+          "id": "dark-chocolate-square",
+          "canonicalName": "Dark chocolate square"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "3zX4v3Yv_V8",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "dry-fruits-premium-lassi",
+          "canonicalName": "Dry fruits & premium lassi"
+        },
+        {
+          "id": "fruit-lassi",
+          "canonicalName": "Fruit lassi"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "xvPR2Tfw5k0",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (baked)"
+        },
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (regular)"
+        },
+        {
+          "id": "roast-chicken-with-potatoes",
+          "canonicalName": "Roast chicken with potatoes"
+        },
+        {
+          "id": "roast-chicken-with-stuffing-gravy",
+          "canonicalName": "Roast chicken with stuffing & gravy"
+        },
+        {
+          "id": "shepherd-pie-with-extra-mash",
+          "canonicalName": "Shepherd pie with extra mash"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "r1ZLSbQ0r0I",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "french-toast",
+          "canonicalName": "French toast"
+        },
+        {
+          "id": "french-toast-with-syrup",
+          "canonicalName": "French toast with syrup"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "akJIO6UhXtA",
+      "count": 3,
+      "dishes": [
+        {
+          "id": "kheer",
+          "canonicalName": "Kheer (small portion)"
+        },
+        {
+          "id": "kheer-with-pistachios",
+          "canonicalName": "Kheer with pistachios"
+        },
+        {
+          "id": "premium-lassi-dates",
+          "canonicalName": "Premium lassi & dates"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "3fK4zsa2AYM",
+      "count": 5,
+      "dishes": [
+        {
+          "id": "lasagne-with-garlic-bread",
+          "canonicalName": "Lasagne with garlic bread"
+        },
+        {
+          "id": "margherita-pizza",
+          "canonicalName": "Margherita pizza (2 slices)"
+        },
+        {
+          "id": "pizza-with-chicken-wings",
+          "canonicalName": "Pizza (2 slices) with chicken wings"
+        },
+        {
+          "id": "pizza-margherita-with-chicken",
+          "canonicalName": "Pizza margherita (2 slices) with chicken"
+        },
+        {
+          "id": "vegetable-lasagna",
+          "canonicalName": "Vegetable lasagna"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "qXPhVYpQLPA",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "omelette-with-toast",
+          "canonicalName": "Omelette with toast"
+        },
+        {
+          "id": "scrambled-eggs-with-toast",
+          "canonicalName": "Scrambled eggs with toast"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "LWuuCndtJr0",
+      "count": 4,
+      "dishes": [
+        {
+          "id": "pancakes-with-eggs-bacon",
+          "canonicalName": "Pancakes with eggs & bacon"
+        },
+        {
+          "id": "pancakes-with-fruit",
+          "canonicalName": "Pancakes with fruit"
+        },
+        {
+          "id": "pancakes-with-nutella-milk",
+          "canonicalName": "Pancakes with Nutella & milk"
+        },
+        {
+          "id": "protein-pancakes",
+          "canonicalName": "Protein pancakes"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "j1_05wNTUYY",
+      "count": 4,
+      "dishes": [
+        {
+          "id": "paneer-tikka-masala-with-naan",
+          "canonicalName": "Paneer tikka masala with naan"
+        },
+        {
+          "id": "paratha-with-omelette",
+          "canonicalName": "Paratha with omelette"
+        },
+        {
+          "id": "stuffed-paratha-with-curd",
+          "canonicalName": "Stuffed paratha with curd"
+        },
+        {
+          "id": "whole-wheat-paratha-with-curd",
+          "canonicalName": "Whole-wheat paratha with curd"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "e3aEI1xA4dQ",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "poha-with-peanuts",
+          "canonicalName": "Poha with peanuts"
+        },
+        {
+          "id": "poha-with-peanuts-lemon",
+          "canonicalName": "Poha with peanuts & lemon"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "YEGuTbpJckM",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "roasted-chana",
+          "canonicalName": "Roasted chana"
+        },
+        {
+          "id": "roasted-chana-green-tea",
+          "canonicalName": "Roasted chana & green tea"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "pKmqawK2Tqs",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "turkey-chili-with-cornbread",
+          "canonicalName": "Turkey chili with cornbread"
+        },
+        {
+          "id": "turkey-chili-with-vegetables",
+          "canonicalName": "Turkey chili with vegetables"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "ptkNY3lUvCM",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "vegetable-upma",
+          "canonicalName": "Vegetable upma"
+        },
+        {
+          "id": "vegetable-upma-with-peas",
+          "canonicalName": "Vegetable upma with peas"
+        }
+      ]
+    },
+    {
+      "youtubeVideoId": "QAVOTHkYXLc",
+      "count": 2,
+      "dishes": [
+        {
+          "id": "waffles-with-peanut-butter",
+          "canonicalName": "Waffles with peanut butter"
+        },
+        {
+          "id": "waffles-with-syrup-whipped-cream",
+          "canonicalName": "Waffles with syrup & whipped cream"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "JE8crtueXs8",
+      "affectedDishes": [
+        {
+          "id": "almonds",
+          "canonicalName": "Almonds"
+        },
+        {
+          "id": "apple-with-peanut-butter",
+          "canonicalName": "Apple with peanut butter"
+        },
+        {
+          "id": "bagel-with-cream-cheese-eggs",
+          "canonicalName": "Bagel with cream cheese & eggs"
+        },
+        {
+          "id": "baguette-with-butter-jam",
+          "canonicalName": "Baguette with butter & jam"
+        },
+        {
+          "id": "baked-white-fish-with-steamed-vegetables",
+          "canonicalName": "Baked white fish with steamed vegetables"
+        },
+        {
+          "id": "bbq-ribs-with-cornbread",
+          "canonicalName": "BBQ ribs with cornbread"
+        },
+        {
+          "id": "beef-goulash-with-dumplings",
+          "canonicalName": "Beef goulash with dumplings"
+        },
+        {
+          "id": "beef-stew-with-salad",
+          "canonicalName": "Beef stew (lean) with salad"
+        },
+        {
+          "id": "boiled-eggs-with-rye-bread",
+          "canonicalName": "Boiled eggs with rye bread"
+        },
+        {
+          "id": "buttermilk",
+          "canonicalName": "Buttermilk (chaas)"
+        },
+        {
+          "id": "cheese-crackers",
+          "canonicalName": "Cheese & crackers"
+        },
+        {
+          "id": "cheeseburger-with-sweet-potato-fries",
+          "canonicalName": "Cheeseburger with sweet potato fries"
+        },
+        {
+          "id": "cheesecake-slice",
+          "canonicalName": "Cheesecake slice"
+        },
+        {
+          "id": "chicken-piccata-with-vegetables",
+          "canonicalName": "Chicken piccata with vegetables"
+        },
+        {
+          "id": "chicken-schnitzel-with-rice",
+          "canonicalName": "Chicken schnitzel with rice"
+        },
+        {
+          "id": "chicken-soup-with-vegetables",
+          "canonicalName": "Chicken soup with vegetables"
+        },
+        {
+          "id": "cottage-cheese",
+          "canonicalName": "Cottage cheese"
+        },
+        {
+          "id": "double-chicken-sandwich-with-fries",
+          "canonicalName": "Double chicken sandwich with fries"
+        },
+        {
+          "id": "duck-confit-with-potatoes",
+          "canonicalName": "Duck confit with potatoes"
+        },
+        {
+          "id": "egg-scramble-with-whole-grain-toast",
+          "canonicalName": "Egg scramble with whole-grain toast"
+        },
+        {
+          "id": "eggs-benedict",
+          "canonicalName": "Eggs Benedict"
+        },
+        {
+          "id": "eggs-toast-fruit-smoothie",
+          "canonicalName": "Eggs, toast & fruit smoothie"
+        },
+        {
+          "id": "fresh-berries",
+          "canonicalName": "Fresh berries"
+        },
+        {
+          "id": "fruit-with-yogurt",
+          "canonicalName": "Fruit with yogurt"
+        },
+        {
+          "id": "full-breakfast-platter",
+          "canonicalName": "Full breakfast platter"
+        },
+        {
+          "id": "full-english-style-eggs-toast-beans",
+          "canonicalName": "Full English style eggs, toast & beans"
+        },
+        {
+          "id": "greek-yogurt",
+          "canonicalName": "Greek yogurt"
+        },
+        {
+          "id": "greek-yogurt-parfait",
+          "canonicalName": "Greek yogurt parfait"
+        },
+        {
+          "id": "greek-yogurt-with-honey",
+          "canonicalName": "Greek yogurt with honey"
+        },
+        {
+          "id": "greek-yogurt-with-honey-nuts",
+          "canonicalName": "Greek yogurt with honey & nuts"
+        },
+        {
+          "id": "grilled-halloumi-salad",
+          "canonicalName": "Grilled halloumi salad"
+        },
+        {
+          "id": "grilled-kebab-with-salad",
+          "canonicalName": "Grilled kebab with salad"
+        },
+        {
+          "id": "grilled-ribeye-with-mashed-potatoes",
+          "canonicalName": "Grilled ribeye with mashed potatoes"
+        },
+        {
+          "id": "grilled-shrimp-salad",
+          "canonicalName": "Grilled shrimp salad"
+        },
+        {
+          "id": "herbal-tea-almonds",
+          "canonicalName": "Herbal tea & almonds"
+        },
+        {
+          "id": "hot-chocolate",
+          "canonicalName": "Hot chocolate"
+        },
+        {
+          "id": "ice-cream-with-nuts",
+          "canonicalName": "Ice cream with nuts"
+        },
+        {
+          "id": "kefir",
+          "canonicalName": "Kefir"
+        },
+        {
+          "id": "lamb-stew-with-bread",
+          "canonicalName": "Lamb stew with bread"
+        },
+        {
+          "id": "lean-beef-with-sweet-potato",
+          "canonicalName": "Lean beef with sweet potato"
+        },
+        {
+          "id": "lentil-soup-with-whole-grain-bread",
+          "canonicalName": "Lentil soup with whole-grain bread"
+        },
+        {
+          "id": "loaded-nachos-with-ground-beef",
+          "canonicalName": "Loaded nachos with ground beef"
+        },
+        {
+          "id": "milkshake",
+          "canonicalName": "Milkshake"
+        },
+        {
+          "id": "mixed-berries",
+          "canonicalName": "Mixed berries"
+        },
+        {
+          "id": "olives",
+          "canonicalName": "Olives (small portion)"
+        },
+        {
+          "id": "paella-with-seafood-chicken",
+          "canonicalName": "Paella with seafood & chicken"
+        },
+        {
+          "id": "peanut-butter-sandwich",
+          "canonicalName": "Peanut butter sandwich"
+        },
+        {
+          "id": "pear",
+          "canonicalName": "Pear"
+        },
+        {
+          "id": "plain-yogurt-with-flax-seeds",
+          "canonicalName": "Plain yogurt with flax seeds"
+        },
+        {
+          "id": "poridge-with-berries",
+          "canonicalName": "Poridge with berries"
+        },
+        {
+          "id": "pork-roast-with-sauerkraut",
+          "canonicalName": "Pork roast with sauerkraut"
+        },
+        {
+          "id": "protein-bar",
+          "canonicalName": "Protein bar"
+        },
+        {
+          "id": "protein-shake",
+          "canonicalName": "Protein shake"
+        },
+        {
+          "id": "pulled-pork-with-coleslaw-bun",
+          "canonicalName": "Pulled pork with coleslaw & bun"
+        },
+        {
+          "id": "roast-beef-with-potatoes-gravy",
+          "canonicalName": "Roast beef with potatoes & gravy"
+        },
+        {
+          "id": "roasted-makhana",
+          "canonicalName": "Roasted makhana"
+        },
+        {
+          "id": "schnitzel-with-potato-salad",
+          "canonicalName": "Schnitzel with potato salad"
+        },
+        {
+          "id": "scrambled-eggs-with-spinach",
+          "canonicalName": "Scrambled eggs with spinach"
+        },
+        {
+          "id": "shrimp-salad-with-lemon-dressing",
+          "canonicalName": "Shrimp salad with lemon dressing"
+        },
+        {
+          "id": "sirloin-steak-with-sweet-potato",
+          "canonicalName": "Sirloin steak with sweet potato"
+        },
+        {
+          "id": "smoothie-with-protein-powder",
+          "canonicalName": "Smoothie with protein powder"
+        },
+        {
+          "id": "steak-bowl-with-rice-avocado",
+          "canonicalName": "Steak bowl with rice & avocado"
+        },
+        {
+          "id": "steak-frites",
+          "canonicalName": "Steak frites"
+        },
+        {
+          "id": "trail-mix",
+          "canonicalName": "Trail mix"
+        },
+        {
+          "id": "trail-mix-milk",
+          "canonicalName": "Trail mix & milk"
+        },
+        {
+          "id": "tuna-ni-oise-salad",
+          "canonicalName": "Tuna niçoise salad"
+        },
+        {
+          "id": "tuna-salad-plate",
+          "canonicalName": "Tuna salad plate"
+        },
+        {
+          "id": "turkey-breast-with-roasted-vegetables",
+          "canonicalName": "Turkey breast with roasted vegetables"
+        },
+        {
+          "id": "turkey-wrap-with-avocado",
+          "canonicalName": "Turkey wrap with avocado"
+        },
+        {
+          "id": "vegetable-soup-with-lean-beef",
+          "canonicalName": "Vegetable soup with lean beef"
+        },
+        {
+          "id": "whole-grain-toast-with-avocado",
+          "canonicalName": "Whole-grain toast with avocado"
+        },
+        {
+          "id": "whole-grain-toast-with-eggs",
+          "canonicalName": "Whole-grain toast with eggs"
+        },
+        {
+          "id": "yogurt",
+          "canonicalName": "Yogurt"
+        },
+        {
+          "id": "yogurt-with-granola",
+          "canonicalName": "Yogurt with granola"
+        },
+        {
+          "id": "yogurt-with-muesli",
+          "canonicalName": "Yogurt with muesli"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "zQMxBljUJ-I",
+      "affectedDishes": [
+        {
+          "id": "apple-slices-with-almonds",
+          "canonicalName": "Apple slices with almonds"
+        },
+        {
+          "id": "apple-with-almond-butter",
+          "canonicalName": "Apple with almond butter"
+        },
+        {
+          "id": "fresh-fruit",
+          "canonicalName": "Fresh fruit"
+        },
+        {
+          "id": "fruit-cup",
+          "canonicalName": "Fruit cup"
+        },
+        {
+          "id": "seasonal-fruit-bowl",
+          "canonicalName": "Seasonal fruit bowl"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "fbr4oagI7Ak",
+      "affectedDishes": [
+        {
+          "id": "avocado-toast",
+          "canonicalName": "Avocado toast"
+        },
+        {
+          "id": "avocado-toast-with-egg",
+          "canonicalName": "Avocado toast with egg"
+        },
+        {
+          "id": "avocado-toast-with-poached-eggs",
+          "canonicalName": "Avocado toast with poached eggs"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "RKNogWbAivY",
+      "affectedDishes": [
+        {
+          "id": "baked-chicken-with-rice-beans",
+          "canonicalName": "Baked chicken with rice & beans"
+        },
+        {
+          "id": "butter-chicken-with-chapati",
+          "canonicalName": "Butter chicken with chapati"
+        },
+        {
+          "id": "butter-chicken-with-jeera-rice",
+          "canonicalName": "Butter chicken with jeera rice"
+        },
+        {
+          "id": "butter-chicken-with-naan",
+          "canonicalName": "Butter chicken with naan"
+        },
+        {
+          "id": "caesar-salad-with-grilled-chicken",
+          "canonicalName": "Caesar salad with grilled chicken"
+        },
+        {
+          "id": "greek-salad-with-grilled-chicken",
+          "canonicalName": "Greek salad with grilled chicken"
+        },
+        {
+          "id": "grilled-chicken-salad",
+          "canonicalName": "Grilled chicken salad"
+        },
+        {
+          "id": "grilled-chicken-with-greens",
+          "canonicalName": "Grilled chicken with greens"
+        },
+        {
+          "id": "grilled-chicken-with-mixed-salad",
+          "canonicalName": "Grilled chicken with mixed salad"
+        },
+        {
+          "id": "grilled-chicken-with-rice",
+          "canonicalName": "Grilled chicken with rice"
+        },
+        {
+          "id": "grilled-chicken-with-rice-salad",
+          "canonicalName": "Grilled chicken with rice & salad"
+        },
+        {
+          "id": "grilled-chicken-with-sweet-potato",
+          "canonicalName": "Grilled chicken with sweet potato"
+        },
+        {
+          "id": "grilled-chicken-wrap-in-roti",
+          "canonicalName": "Grilled chicken wrap in roti"
+        },
+        {
+          "id": "herb-roasted-chicken-with-rice",
+          "canonicalName": "Herb-roasted chicken with rice"
+        },
+        {
+          "id": "ratatouille-with-grilled-chicken",
+          "canonicalName": "Ratatouille with grilled chicken"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "o8tz2BOltTg",
+      "affectedDishes": [
+        {
+          "id": "baked-chicken-with-roasted-carrots",
+          "canonicalName": "Baked chicken with roasted carrots"
+        },
+        {
+          "id": "bbq-chicken-with-coleslaw",
+          "canonicalName": "BBQ chicken with coleslaw"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "WlosNFMCnE4",
+      "affectedDishes": [
+        {
+          "id": "baked-cod-with-vegetables",
+          "canonicalName": "Baked cod with vegetables"
+        },
+        {
+          "id": "baked-salmon-with-broccoli",
+          "canonicalName": "Baked salmon with broccoli"
+        },
+        {
+          "id": "grilled-fish-tacos",
+          "canonicalName": "Grilled fish tacos (corn tortilla)"
+        },
+        {
+          "id": "grilled-salmon-with-dill-sauce",
+          "canonicalName": "Grilled salmon with dill sauce"
+        },
+        {
+          "id": "grilled-salmon-with-greens",
+          "canonicalName": "Grilled salmon with greens"
+        },
+        {
+          "id": "grilled-salmon-with-vegetables",
+          "canonicalName": "Grilled salmon with vegetables"
+        },
+        {
+          "id": "minestrone-with-grilled-fish",
+          "canonicalName": "Minestrone with grilled fish"
+        },
+        {
+          "id": "salmon-with-rice-vegetables",
+          "canonicalName": "Salmon with rice & vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "FXtCris37nE",
+      "affectedDishes": [
+        {
+          "id": "baked-fish-with-roasted-vegetables",
+          "canonicalName": "Baked fish with roasted vegetables"
+        },
+        {
+          "id": "fish-curry-with-rice",
+          "canonicalName": "Fish curry with rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-rice",
+          "canonicalName": "Fish curry with steamed rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-vegetables",
+          "canonicalName": "Fish curry with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-steamed-vegetables",
+          "canonicalName": "Grilled fish with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-vegetables",
+          "canonicalName": "Grilled fish with vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "N4EdUt0Ou48",
+      "affectedDishes": [
+        {
+          "id": "beef-burrito-bowl-with-rice-beans",
+          "canonicalName": "Beef burrito bowl with rice & beans"
+        },
+        {
+          "id": "burrito-bowl",
+          "canonicalName": "Burrito bowl (light rice)"
+        },
+        {
+          "id": "taco-plate-with-lean-beef",
+          "canonicalName": "Taco plate with lean beef"
+        },
+        {
+          "id": "turkey-sandwich-with-apple",
+          "canonicalName": "Turkey sandwich with apple"
+        },
+        {
+          "id": "turkey-sandwich-with-salad",
+          "canonicalName": "Turkey sandwich with salad"
+        },
+        {
+          "id": "turkey-sandwich-with-side-salad",
+          "canonicalName": "Turkey sandwich with side salad"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "AbJNVnkndS4",
+      "affectedDishes": [
+        {
+          "id": "boiled-eggs-with-toast",
+          "canonicalName": "Boiled eggs with toast"
+        },
+        {
+          "id": "boiled-eggs-with-whole-wheat-roti",
+          "canonicalName": "Boiled eggs with whole-wheat roti"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "NZcWedPKysk",
+      "affectedDishes": [
+        {
+          "id": "carrot-sticks-with-hummus",
+          "canonicalName": "Carrot sticks with hummus"
+        },
+        {
+          "id": "hummus-with-pita",
+          "canonicalName": "Hummus with pita"
+        },
+        {
+          "id": "hummus-with-veggies",
+          "canonicalName": "Hummus with veggies"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "EL9X-P98m2Q",
+      "affectedDishes": [
+        {
+          "id": "chana-masala-with-1-chapati",
+          "canonicalName": "Chana masala with 1 chapati"
+        },
+        {
+          "id": "chana-masala-with-roti",
+          "canonicalName": "Chana masala with roti"
+        },
+        {
+          "id": "chana-masala-with-salad",
+          "canonicalName": "Chana masala with salad"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "UhQPwO4uymo",
+      "affectedDishes": [
+        {
+          "id": "cheese-slice",
+          "canonicalName": "Cheese slice"
+        },
+        {
+          "id": "string-cheese",
+          "canonicalName": "String cheese"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "-gF8d-fitkU",
+      "affectedDishes": [
+        {
+          "id": "chicken-alfredo-pasta",
+          "canonicalName": "Chicken alfredo pasta"
+        },
+        {
+          "id": "pasta-carbonara-with-garlic-bread",
+          "canonicalName": "Pasta carbonara with garlic bread"
+        },
+        {
+          "id": "pasta-primavera-with-chicken",
+          "canonicalName": "Pasta primavera with chicken"
+        },
+        {
+          "id": "pasta-with-meat-sauce-garlic-bread",
+          "canonicalName": "Pasta with meat sauce & garlic bread"
+        },
+        {
+          "id": "pasta-with-tomato-sauce-vegetables",
+          "canonicalName": "Pasta with tomato sauce & vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "iJUdcbCoIcA",
+      "affectedDishes": [
+        {
+          "id": "chicken-biryani-with-raita",
+          "canonicalName": "Chicken biryani with raita"
+        },
+        {
+          "id": "chicken-biryani-with-seekh-kebab",
+          "canonicalName": "Chicken biryani with seekh kebab"
+        },
+        {
+          "id": "lamb-biryani-with-raita",
+          "canonicalName": "Lamb biryani with raita"
+        },
+        {
+          "id": "mutton-biryani-with-raita",
+          "canonicalName": "Mutton biryani with raita"
+        },
+        {
+          "id": "vegetable-biryani",
+          "canonicalName": "Vegetable biryani (light oil)"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "T4YB1996guA",
+      "affectedDishes": [
+        {
+          "id": "chicken-caesar-salad",
+          "canonicalName": "Chicken Caesar salad (light dressing)"
+        },
+        {
+          "id": "mixed-vegetable-curry-with-chapati",
+          "canonicalName": "Mixed vegetable curry with chapati"
+        },
+        {
+          "id": "vegetable-curry-with-rice",
+          "canonicalName": "Vegetable curry with rice"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "IO0issT0Rmc",
+      "affectedDishes": [
+        {
+          "id": "chicken-karahi-with-roti",
+          "canonicalName": "Chicken karahi with roti"
+        },
+        {
+          "id": "chicken-karahi-with-salad",
+          "canonicalName": "Chicken karahi with salad (minimal oil)"
+        },
+        {
+          "id": "mutton-karahi-with-naan",
+          "canonicalName": "Mutton karahi with naan"
+        },
+        {
+          "id": "nihari-with-naan",
+          "canonicalName": "Nihari with naan"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "kkrRFWN4LG4",
+      "affectedDishes": [
+        {
+          "id": "chicken-quinoa-bowl",
+          "canonicalName": "Chicken quinoa bowl"
+        },
+        {
+          "id": "granola-bar-banana",
+          "canonicalName": "Granola bar & banana"
+        },
+        {
+          "id": "oatmeal-with-banana",
+          "canonicalName": "Oatmeal with banana"
+        },
+        {
+          "id": "oatmeal-with-berries",
+          "canonicalName": "Oatmeal with berries"
+        },
+        {
+          "id": "oats-porridge-with-cinnamon",
+          "canonicalName": "Oats porridge with cinnamon"
+        },
+        {
+          "id": "oats-with-cinnamon",
+          "canonicalName": "Oats with cinnamon"
+        },
+        {
+          "id": "oats-with-whole-milk-banana",
+          "canonicalName": "Oats with whole milk & banana"
+        },
+        {
+          "id": "overnight-oats",
+          "canonicalName": "Overnight oats"
+        },
+        {
+          "id": "poridge-with-honey",
+          "canonicalName": "Poridge with honey"
+        },
+        {
+          "id": "protein-oats-with-banana-peanut-butter",
+          "canonicalName": "Protein oats with banana & peanut butter"
+        },
+        {
+          "id": "protein-smoothie",
+          "canonicalName": "Protein smoothie"
+        },
+        {
+          "id": "quinoa-bowl-with-black-beans",
+          "canonicalName": "Quinoa bowl with black beans"
+        },
+        {
+          "id": "smoothie-bowl",
+          "canonicalName": "Smoothie bowl"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "-CKvt1KNU74",
+      "affectedDishes": [
+        {
+          "id": "chicken-tikka-with-salad",
+          "canonicalName": "Chicken tikka with salad"
+        },
+        {
+          "id": "tandoori-chicken-with-raita",
+          "canonicalName": "Tandoori chicken with raita"
+        },
+        {
+          "id": "tandoori-chicken-with-salad",
+          "canonicalName": "Tandoori chicken with salad"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "1OeM2sdLOPk",
+      "affectedDishes": [
+        {
+          "id": "coconut-water",
+          "canonicalName": "Coconut water"
+        },
+        {
+          "id": "coconut-water-handful-of-nuts",
+          "canonicalName": "Coconut water & handful of nuts"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "VAR10T9mfhU",
+      "affectedDishes": [
+        {
+          "id": "croissant-with-coffee",
+          "canonicalName": "Croissant with coffee"
+        },
+        {
+          "id": "croissant-with-ham-cheese",
+          "canonicalName": "Croissant with ham & cheese"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "J4D855Q9-jg",
+      "affectedDishes": [
+        {
+          "id": "daal-chawal",
+          "canonicalName": "Daal chawal"
+        },
+        {
+          "id": "daal-chawal-with-cucumber-raita",
+          "canonicalName": "Daal chawal with cucumber raita"
+        },
+        {
+          "id": "dal-tadka-with-brown-rice",
+          "canonicalName": "Dal tadka with brown rice"
+        },
+        {
+          "id": "masala-dosa-with-chutney",
+          "canonicalName": "Masala dosa with chutney"
+        },
+        {
+          "id": "mixed-daal-with-steamed-rice",
+          "canonicalName": "Mixed daal with steamed rice (small portion)"
+        },
+        {
+          "id": "moong-daal-chilla",
+          "canonicalName": "Moong daal chilla"
+        },
+        {
+          "id": "palak-daal-with-1-chapati",
+          "canonicalName": "Palak daal with 1 chapati"
+        },
+        {
+          "id": "palak-paneer-with-roti",
+          "canonicalName": "Palak paneer with roti"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "dsJtgmAhFF4",
+      "affectedDishes": [
+        {
+          "id": "dark-chocolate",
+          "canonicalName": "Dark chocolate (1 square)"
+        },
+        {
+          "id": "dark-chocolate-square",
+          "canonicalName": "Dark chocolate square"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "3zX4v3Yv_V8",
+      "affectedDishes": [
+        {
+          "id": "dry-fruits-premium-lassi",
+          "canonicalName": "Dry fruits & premium lassi"
+        },
+        {
+          "id": "fruit-lassi",
+          "canonicalName": "Fruit lassi"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "xvPR2Tfw5k0",
+      "affectedDishes": [
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (baked)"
+        },
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (regular)"
+        },
+        {
+          "id": "roast-chicken-with-potatoes",
+          "canonicalName": "Roast chicken with potatoes"
+        },
+        {
+          "id": "roast-chicken-with-stuffing-gravy",
+          "canonicalName": "Roast chicken with stuffing & gravy"
+        },
+        {
+          "id": "shepherd-pie-with-extra-mash",
+          "canonicalName": "Shepherd pie with extra mash"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "r1ZLSbQ0r0I",
+      "affectedDishes": [
+        {
+          "id": "french-toast",
+          "canonicalName": "French toast"
+        },
+        {
+          "id": "french-toast-with-syrup",
+          "canonicalName": "French toast with syrup"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "akJIO6UhXtA",
+      "affectedDishes": [
+        {
+          "id": "kheer",
+          "canonicalName": "Kheer (small portion)"
+        },
+        {
+          "id": "kheer-with-pistachios",
+          "canonicalName": "Kheer with pistachios"
+        },
+        {
+          "id": "premium-lassi-dates",
+          "canonicalName": "Premium lassi & dates"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "3fK4zsa2AYM",
+      "affectedDishes": [
+        {
+          "id": "lasagne-with-garlic-bread",
+          "canonicalName": "Lasagne with garlic bread"
+        },
+        {
+          "id": "margherita-pizza",
+          "canonicalName": "Margherita pizza (2 slices)"
+        },
+        {
+          "id": "pizza-with-chicken-wings",
+          "canonicalName": "Pizza (2 slices) with chicken wings"
+        },
+        {
+          "id": "pizza-margherita-with-chicken",
+          "canonicalName": "Pizza margherita (2 slices) with chicken"
+        },
+        {
+          "id": "vegetable-lasagna",
+          "canonicalName": "Vegetable lasagna"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "qXPhVYpQLPA",
+      "affectedDishes": [
+        {
+          "id": "omelette-with-toast",
+          "canonicalName": "Omelette with toast"
+        },
+        {
+          "id": "scrambled-eggs-with-toast",
+          "canonicalName": "Scrambled eggs with toast"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "LWuuCndtJr0",
+      "affectedDishes": [
+        {
+          "id": "pancakes-with-eggs-bacon",
+          "canonicalName": "Pancakes with eggs & bacon"
+        },
+        {
+          "id": "pancakes-with-fruit",
+          "canonicalName": "Pancakes with fruit"
+        },
+        {
+          "id": "pancakes-with-nutella-milk",
+          "canonicalName": "Pancakes with Nutella & milk"
+        },
+        {
+          "id": "protein-pancakes",
+          "canonicalName": "Protein pancakes"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "j1_05wNTUYY",
+      "affectedDishes": [
+        {
+          "id": "paneer-tikka-masala-with-naan",
+          "canonicalName": "Paneer tikka masala with naan"
+        },
+        {
+          "id": "paratha-with-omelette",
+          "canonicalName": "Paratha with omelette"
+        },
+        {
+          "id": "stuffed-paratha-with-curd",
+          "canonicalName": "Stuffed paratha with curd"
+        },
+        {
+          "id": "whole-wheat-paratha-with-curd",
+          "canonicalName": "Whole-wheat paratha with curd"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "e3aEI1xA4dQ",
+      "affectedDishes": [
+        {
+          "id": "poha-with-peanuts",
+          "canonicalName": "Poha with peanuts"
+        },
+        {
+          "id": "poha-with-peanuts-lemon",
+          "canonicalName": "Poha with peanuts & lemon"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "YEGuTbpJckM",
+      "affectedDishes": [
+        {
+          "id": "roasted-chana",
+          "canonicalName": "Roasted chana"
+        },
+        {
+          "id": "roasted-chana-green-tea",
+          "canonicalName": "Roasted chana & green tea"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "pKmqawK2Tqs",
+      "affectedDishes": [
+        {
+          "id": "turkey-chili-with-cornbread",
+          "canonicalName": "Turkey chili with cornbread"
+        },
+        {
+          "id": "turkey-chili-with-vegetables",
+          "canonicalName": "Turkey chili with vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "ptkNY3lUvCM",
+      "affectedDishes": [
+        {
+          "id": "vegetable-upma",
+          "canonicalName": "Vegetable upma"
+        },
+        {
+          "id": "vegetable-upma-with-peas",
+          "canonicalName": "Vegetable upma with peas"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_youtubeVideoId",
+      "sharedId": "QAVOTHkYXLc",
+      "affectedDishes": [
+        {
+          "id": "waffles-with-peanut-butter",
+          "canonicalName": "Waffles with peanut butter"
+        },
+        {
+          "id": "waffles-with-syrup-whipped-cream",
+          "canonicalName": "Waffles with syrup & whipped cream"
+        }
+      ],
+      "recommendation": "Assign each dish a unique youtubeVideoId from verifiedDishMediaPool or meal-map alts"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/JE8crtueXs8/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "almonds",
+          "canonicalName": "Almonds"
+        },
+        {
+          "id": "apple-with-peanut-butter",
+          "canonicalName": "Apple with peanut butter"
+        },
+        {
+          "id": "bagel-with-cream-cheese-eggs",
+          "canonicalName": "Bagel with cream cheese & eggs"
+        },
+        {
+          "id": "baguette-with-butter-jam",
+          "canonicalName": "Baguette with butter & jam"
+        },
+        {
+          "id": "baked-white-fish-with-steamed-vegetables",
+          "canonicalName": "Baked white fish with steamed vegetables"
+        },
+        {
+          "id": "bbq-ribs-with-cornbread",
+          "canonicalName": "BBQ ribs with cornbread"
+        },
+        {
+          "id": "beef-goulash-with-dumplings",
+          "canonicalName": "Beef goulash with dumplings"
+        },
+        {
+          "id": "beef-stew-with-salad",
+          "canonicalName": "Beef stew (lean) with salad"
+        },
+        {
+          "id": "boiled-eggs-with-rye-bread",
+          "canonicalName": "Boiled eggs with rye bread"
+        },
+        {
+          "id": "buttermilk",
+          "canonicalName": "Buttermilk (chaas)"
+        },
+        {
+          "id": "cheese-crackers",
+          "canonicalName": "Cheese & crackers"
+        },
+        {
+          "id": "cheeseburger-with-sweet-potato-fries",
+          "canonicalName": "Cheeseburger with sweet potato fries"
+        },
+        {
+          "id": "cheesecake-slice",
+          "canonicalName": "Cheesecake slice"
+        },
+        {
+          "id": "chicken-piccata-with-vegetables",
+          "canonicalName": "Chicken piccata with vegetables"
+        },
+        {
+          "id": "chicken-schnitzel-with-rice",
+          "canonicalName": "Chicken schnitzel with rice"
+        },
+        {
+          "id": "chicken-soup-with-vegetables",
+          "canonicalName": "Chicken soup with vegetables"
+        },
+        {
+          "id": "cottage-cheese",
+          "canonicalName": "Cottage cheese"
+        },
+        {
+          "id": "double-chicken-sandwich-with-fries",
+          "canonicalName": "Double chicken sandwich with fries"
+        },
+        {
+          "id": "duck-confit-with-potatoes",
+          "canonicalName": "Duck confit with potatoes"
+        },
+        {
+          "id": "egg-scramble-with-whole-grain-toast",
+          "canonicalName": "Egg scramble with whole-grain toast"
+        },
+        {
+          "id": "eggs-benedict",
+          "canonicalName": "Eggs Benedict"
+        },
+        {
+          "id": "eggs-toast-fruit-smoothie",
+          "canonicalName": "Eggs, toast & fruit smoothie"
+        },
+        {
+          "id": "full-breakfast-platter",
+          "canonicalName": "Full breakfast platter"
+        },
+        {
+          "id": "full-english-style-eggs-toast-beans",
+          "canonicalName": "Full English style eggs, toast & beans"
+        },
+        {
+          "id": "grilled-halloumi-salad",
+          "canonicalName": "Grilled halloumi salad"
+        },
+        {
+          "id": "grilled-kebab-with-salad",
+          "canonicalName": "Grilled kebab with salad"
+        },
+        {
+          "id": "grilled-ribeye-with-mashed-potatoes",
+          "canonicalName": "Grilled ribeye with mashed potatoes"
+        },
+        {
+          "id": "grilled-shrimp-salad",
+          "canonicalName": "Grilled shrimp salad"
+        },
+        {
+          "id": "herbal-tea-almonds",
+          "canonicalName": "Herbal tea & almonds"
+        },
+        {
+          "id": "hot-chocolate",
+          "canonicalName": "Hot chocolate"
+        },
+        {
+          "id": "ice-cream-with-nuts",
+          "canonicalName": "Ice cream with nuts"
+        },
+        {
+          "id": "kefir",
+          "canonicalName": "Kefir"
+        },
+        {
+          "id": "lamb-stew-with-bread",
+          "canonicalName": "Lamb stew with bread"
+        },
+        {
+          "id": "lean-beef-with-sweet-potato",
+          "canonicalName": "Lean beef with sweet potato"
+        },
+        {
+          "id": "lentil-soup-with-whole-grain-bread",
+          "canonicalName": "Lentil soup with whole-grain bread"
+        },
+        {
+          "id": "loaded-nachos-with-ground-beef",
+          "canonicalName": "Loaded nachos with ground beef"
+        },
+        {
+          "id": "milkshake",
+          "canonicalName": "Milkshake"
+        },
+        {
+          "id": "olives",
+          "canonicalName": "Olives (small portion)"
+        },
+        {
+          "id": "paella-with-seafood-chicken",
+          "canonicalName": "Paella with seafood & chicken"
+        },
+        {
+          "id": "peanut-butter-sandwich",
+          "canonicalName": "Peanut butter sandwich"
+        },
+        {
+          "id": "pear",
+          "canonicalName": "Pear"
+        },
+        {
+          "id": "pork-roast-with-sauerkraut",
+          "canonicalName": "Pork roast with sauerkraut"
+        },
+        {
+          "id": "protein-bar",
+          "canonicalName": "Protein bar"
+        },
+        {
+          "id": "protein-shake",
+          "canonicalName": "Protein shake"
+        },
+        {
+          "id": "pulled-pork-with-coleslaw-bun",
+          "canonicalName": "Pulled pork with coleslaw & bun"
+        },
+        {
+          "id": "roast-beef-with-potatoes-gravy",
+          "canonicalName": "Roast beef with potatoes & gravy"
+        },
+        {
+          "id": "roasted-makhana",
+          "canonicalName": "Roasted makhana"
+        },
+        {
+          "id": "schnitzel-with-potato-salad",
+          "canonicalName": "Schnitzel with potato salad"
+        },
+        {
+          "id": "scrambled-eggs-with-spinach",
+          "canonicalName": "Scrambled eggs with spinach"
+        },
+        {
+          "id": "shrimp-salad-with-lemon-dressing",
+          "canonicalName": "Shrimp salad with lemon dressing"
+        },
+        {
+          "id": "sirloin-steak-with-sweet-potato",
+          "canonicalName": "Sirloin steak with sweet potato"
+        },
+        {
+          "id": "smoothie-with-protein-powder",
+          "canonicalName": "Smoothie with protein powder"
+        },
+        {
+          "id": "steak-bowl-with-rice-avocado",
+          "canonicalName": "Steak bowl with rice & avocado"
+        },
+        {
+          "id": "steak-frites",
+          "canonicalName": "Steak frites"
+        },
+        {
+          "id": "trail-mix",
+          "canonicalName": "Trail mix"
+        },
+        {
+          "id": "trail-mix-milk",
+          "canonicalName": "Trail mix & milk"
+        },
+        {
+          "id": "tuna-ni-oise-salad",
+          "canonicalName": "Tuna niçoise salad"
+        },
+        {
+          "id": "tuna-salad-plate",
+          "canonicalName": "Tuna salad plate"
+        },
+        {
+          "id": "turkey-breast-with-roasted-vegetables",
+          "canonicalName": "Turkey breast with roasted vegetables"
+        },
+        {
+          "id": "turkey-wrap-with-avocado",
+          "canonicalName": "Turkey wrap with avocado"
+        },
+        {
+          "id": "vegetable-soup-with-lean-beef",
+          "canonicalName": "Vegetable soup with lean beef"
+        },
+        {
+          "id": "whole-grain-toast-with-avocado",
+          "canonicalName": "Whole-grain toast with avocado"
+        },
+        {
+          "id": "whole-grain-toast-with-eggs",
+          "canonicalName": "Whole-grain toast with eggs"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/zQMxBljUJ-I/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "apple-slices-with-almonds",
+          "canonicalName": "Apple slices with almonds"
+        },
+        {
+          "id": "apple-with-almond-butter",
+          "canonicalName": "Apple with almond butter"
+        },
+        {
+          "id": "fresh-fruit",
+          "canonicalName": "Fresh fruit"
+        },
+        {
+          "id": "fruit-cup",
+          "canonicalName": "Fruit cup"
+        },
+        {
+          "id": "seasonal-fruit-bowl",
+          "canonicalName": "Seasonal fruit bowl"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/fbr4oagI7Ak/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "avocado-toast",
+          "canonicalName": "Avocado toast"
+        },
+        {
+          "id": "avocado-toast-with-egg",
+          "canonicalName": "Avocado toast with egg"
+        },
+        {
+          "id": "avocado-toast-with-poached-eggs",
+          "canonicalName": "Avocado toast with poached eggs"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+      "affectedDishes": [
+        {
+          "id": "baked-chicken-with-rice-beans",
+          "canonicalName": "Baked chicken with rice & beans"
+        },
+        {
+          "id": "baked-chicken-with-roasted-carrots",
+          "canonicalName": "Baked chicken with roasted carrots"
+        },
+        {
+          "id": "bbq-chicken-with-coleslaw",
+          "canonicalName": "BBQ chicken with coleslaw"
+        },
+        {
+          "id": "caesar-salad-with-grilled-chicken",
+          "canonicalName": "Caesar salad with grilled chicken"
+        },
+        {
+          "id": "chicken-tikka-with-salad",
+          "canonicalName": "Chicken tikka with salad"
+        },
+        {
+          "id": "greek-salad-with-grilled-chicken",
+          "canonicalName": "Greek salad with grilled chicken"
+        },
+        {
+          "id": "grilled-chicken-salad",
+          "canonicalName": "Grilled chicken salad"
+        },
+        {
+          "id": "grilled-chicken-with-greens",
+          "canonicalName": "Grilled chicken with greens"
+        },
+        {
+          "id": "grilled-chicken-with-mixed-salad",
+          "canonicalName": "Grilled chicken with mixed salad"
+        },
+        {
+          "id": "grilled-chicken-with-rice",
+          "canonicalName": "Grilled chicken with rice"
+        },
+        {
+          "id": "grilled-chicken-with-rice-salad",
+          "canonicalName": "Grilled chicken with rice & salad"
+        },
+        {
+          "id": "grilled-chicken-with-sweet-potato",
+          "canonicalName": "Grilled chicken with sweet potato"
+        },
+        {
+          "id": "grilled-chicken-wrap-in-roti",
+          "canonicalName": "Grilled chicken wrap in roti"
+        },
+        {
+          "id": "herb-roasted-chicken-with-rice",
+          "canonicalName": "Herb-roasted chicken with rice"
+        },
+        {
+          "id": "ratatouille-with-grilled-chicken",
+          "canonicalName": "Ratatouille with grilled chicken"
+        },
+        {
+          "id": "tandoori-chicken-with-raita",
+          "canonicalName": "Tandoori chicken with raita"
+        },
+        {
+          "id": "tandoori-chicken-with-salad",
+          "canonicalName": "Tandoori chicken with salad"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/1548773377.jpg",
+      "affectedDishes": [
+        {
+          "id": "baked-cod-with-vegetables",
+          "canonicalName": "Baked cod with vegetables"
+        },
+        {
+          "id": "baked-salmon-with-broccoli",
+          "canonicalName": "Baked salmon with broccoli"
+        },
+        {
+          "id": "grilled-fish-tacos",
+          "canonicalName": "Grilled fish tacos (corn tortilla)"
+        },
+        {
+          "id": "grilled-salmon-with-dill-sauce",
+          "canonicalName": "Grilled salmon with dill sauce"
+        },
+        {
+          "id": "grilled-salmon-with-greens",
+          "canonicalName": "Grilled salmon with greens"
+        },
+        {
+          "id": "grilled-salmon-with-vegetables",
+          "canonicalName": "Grilled salmon with vegetables"
+        },
+        {
+          "id": "minestrone-with-grilled-fish",
+          "canonicalName": "Minestrone with grilled fish"
+        },
+        {
+          "id": "salmon-with-rice-vegetables",
+          "canonicalName": "Salmon with rice & vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+      "affectedDishes": [
+        {
+          "id": "baked-fish-with-roasted-vegetables",
+          "canonicalName": "Baked fish with roasted vegetables"
+        },
+        {
+          "id": "fish-curry-with-rice",
+          "canonicalName": "Fish curry with rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-rice",
+          "canonicalName": "Fish curry with steamed rice"
+        },
+        {
+          "id": "fish-curry-with-steamed-vegetables",
+          "canonicalName": "Fish curry with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-steamed-vegetables",
+          "canonicalName": "Grilled fish with steamed vegetables"
+        },
+        {
+          "id": "grilled-fish-with-vegetables",
+          "canonicalName": "Grilled fish with vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/uwyvup1618347944.jpg",
+      "affectedDishes": [
+        {
+          "id": "beef-burrito-bowl-with-rice-beans",
+          "canonicalName": "Beef burrito bowl with rice & beans"
+        },
+        {
+          "id": "burrito-bowl",
+          "canonicalName": "Burrito bowl (light rice)"
+        },
+        {
+          "id": "taco-plate-with-lean-beef",
+          "canonicalName": "Taco plate with lean beef"
+        },
+        {
+          "id": "tuna-sandwich-with-salad",
+          "canonicalName": "Tuna sandwich with salad"
+        },
+        {
+          "id": "turkey-sandwich-with-apple",
+          "canonicalName": "Turkey sandwich with apple"
+        },
+        {
+          "id": "turkey-sandwich-with-salad",
+          "canonicalName": "Turkey sandwich with salad"
+        },
+        {
+          "id": "turkey-sandwich-with-side-salad",
+          "canonicalName": "Turkey sandwich with side salad"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/AbJNVnkndS4/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "boiled-eggs-with-toast",
+          "canonicalName": "Boiled eggs with toast"
+        },
+        {
+          "id": "boiled-eggs-with-whole-wheat-roti",
+          "canonicalName": "Boiled eggs with whole-wheat roti"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/wyxwsp1486976797.jpg",
+      "affectedDishes": [
+        {
+          "id": "butter-chicken-with-chapati",
+          "canonicalName": "Butter chicken with chapati"
+        },
+        {
+          "id": "butter-chicken-with-jeera-rice",
+          "canonicalName": "Butter chicken with jeera rice"
+        },
+        {
+          "id": "butter-chicken-with-naan",
+          "canonicalName": "Butter chicken with naan"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/np958p1510275802.jpg",
+      "affectedDishes": [
+        {
+          "id": "carrot-sticks-with-hummus",
+          "canonicalName": "Carrot sticks with hummus"
+        },
+        {
+          "id": "hummus-with-pita",
+          "canonicalName": "Hummus with pita"
+        },
+        {
+          "id": "hummus-with-veggies",
+          "canonicalName": "Hummus with veggies"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/vyjbop2585905011.jpg",
+      "affectedDishes": [
+        {
+          "id": "chana-masala-with-1-chapati",
+          "canonicalName": "Chana masala with 1 chapati"
+        },
+        {
+          "id": "chana-masala-with-roti",
+          "canonicalName": "Chana masala with roti"
+        },
+        {
+          "id": "chana-masala-with-salad",
+          "canonicalName": "Chana masala with salad"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/UhQPwO4uymo/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "cheese-slice",
+          "canonicalName": "Cheese slice"
+        },
+        {
+          "id": "string-cheese",
+          "canonicalName": "String cheese"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+      "affectedDishes": [
+        {
+          "id": "chicken-alfredo-pasta",
+          "canonicalName": "Chicken alfredo pasta"
+        },
+        {
+          "id": "pasta-carbonara-with-garlic-bread",
+          "canonicalName": "Pasta carbonara with garlic bread"
+        },
+        {
+          "id": "pasta-primavera-with-chicken",
+          "canonicalName": "Pasta primavera with chicken"
+        },
+        {
+          "id": "pasta-with-meat-sauce-garlic-bread",
+          "canonicalName": "Pasta with meat sauce & garlic bread"
+        },
+        {
+          "id": "pasta-with-tomato-sauce-vegetables",
+          "canonicalName": "Pasta with tomato sauce & vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+      "affectedDishes": [
+        {
+          "id": "chicken-biryani-with-raita",
+          "canonicalName": "Chicken biryani with raita"
+        },
+        {
+          "id": "chicken-biryani-with-seekh-kebab",
+          "canonicalName": "Chicken biryani with seekh kebab"
+        },
+        {
+          "id": "lamb-biryani-with-raita",
+          "canonicalName": "Lamb biryani with raita"
+        },
+        {
+          "id": "mutton-biryani-with-raita",
+          "canonicalName": "Mutton biryani with raita"
+        },
+        {
+          "id": "vegetable-biryani",
+          "canonicalName": "Vegetable biryani (light oil)"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/uuxwvq1483908761.jpg",
+      "affectedDishes": [
+        {
+          "id": "chicken-karahi-with-roti",
+          "canonicalName": "Chicken karahi with roti"
+        },
+        {
+          "id": "chicken-karahi-with-salad",
+          "canonicalName": "Chicken karahi with salad (minimal oil)"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/k76kng1675773824.jpg",
+      "affectedDishes": [
+        {
+          "id": "chicken-quinoa-bowl",
+          "canonicalName": "Chicken quinoa bowl"
+        },
+        {
+          "id": "quinoa-bowl-with-black-beans",
+          "canonicalName": "Quinoa bowl with black beans"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+      "affectedDishes": [
+        {
+          "id": "coconut-water",
+          "canonicalName": "Coconut water"
+        },
+        {
+          "id": "coconut-water-handful-of-nuts",
+          "canonicalName": "Coconut water & handful of nuts"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/VAR10T9mfhU/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "croissant-with-coffee",
+          "canonicalName": "Croissant with coffee"
+        },
+        {
+          "id": "croissant-with-ham-cheese",
+          "canonicalName": "Croissant with ham & cheese"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/qrtpyw1663908004.jpg",
+      "affectedDishes": [
+        {
+          "id": "daal-chawal",
+          "canonicalName": "Daal chawal"
+        },
+        {
+          "id": "daal-chawal-with-cucumber-raita",
+          "canonicalName": "Daal chawal with cucumber raita"
+        },
+        {
+          "id": "mixed-daal-with-steamed-rice",
+          "canonicalName": "Mixed daal with steamed rice (small portion)"
+        },
+        {
+          "id": "moong-daal-chilla",
+          "canonicalName": "Moong daal chilla"
+        },
+        {
+          "id": "palak-daal-with-1-chapati",
+          "canonicalName": "Palak daal with 1 chapati"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/J4D855Q9-jg/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "dal-tadka-with-brown-rice",
+          "canonicalName": "Dal tadka with brown rice"
+        },
+        {
+          "id": "masala-dosa-with-chutney",
+          "canonicalName": "Masala dosa with chutney"
+        },
+        {
+          "id": "palak-paneer-with-roti",
+          "canonicalName": "Palak paneer with roti"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/dsJtgmAhFF4/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "dark-chocolate",
+          "canonicalName": "Dark chocolate (1 square)"
+        },
+        {
+          "id": "dark-chocolate-square",
+          "canonicalName": "Dark chocolate square"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/3zX4v3Yv_V8/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "dry-fruits-premium-lassi",
+          "canonicalName": "Dry fruits & premium lassi"
+        },
+        {
+          "id": "fruit-lassi",
+          "canonicalName": "Fruit lassi"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/urspx51514836784.jpg",
+      "affectedDishes": [
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (baked)"
+        },
+        {
+          "id": "fish-and-chips",
+          "canonicalName": "Fish and chips (regular)"
+        },
+        {
+          "id": "roast-chicken-with-potatoes",
+          "canonicalName": "Roast chicken with potatoes"
+        },
+        {
+          "id": "roast-chicken-with-stuffing-gravy",
+          "canonicalName": "Roast chicken with stuffing & gravy"
+        },
+        {
+          "id": "shepherd-pie-with-extra-mash",
+          "canonicalName": "Shepherd pie with extra mash"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/r1ZLSbQ0r0I/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "french-toast",
+          "canonicalName": "French toast"
+        },
+        {
+          "id": "french-toast-with-syrup",
+          "canonicalName": "French toast with syrup"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/advant4081683107558.jpg",
+      "affectedDishes": [
+        {
+          "id": "fresh-berries",
+          "canonicalName": "Fresh berries"
+        },
+        {
+          "id": "fruit-with-yogurt",
+          "canonicalName": "Fruit with yogurt"
+        },
+        {
+          "id": "greek-yogurt",
+          "canonicalName": "Greek yogurt"
+        },
+        {
+          "id": "greek-yogurt-parfait",
+          "canonicalName": "Greek yogurt parfait"
+        },
+        {
+          "id": "greek-yogurt-with-honey",
+          "canonicalName": "Greek yogurt with honey"
+        },
+        {
+          "id": "greek-yogurt-with-honey-nuts",
+          "canonicalName": "Greek yogurt with honey & nuts"
+        },
+        {
+          "id": "mixed-berries",
+          "canonicalName": "Mixed berries"
+        },
+        {
+          "id": "plain-yogurt-with-flax-seeds",
+          "canonicalName": "Plain yogurt with flax seeds"
+        },
+        {
+          "id": "poridge-with-berries",
+          "canonicalName": "Poridge with berries"
+        },
+        {
+          "id": "yogurt",
+          "canonicalName": "Yogurt"
+        },
+        {
+          "id": "yogurt-with-granola",
+          "canonicalName": "Yogurt with granola"
+        },
+        {
+          "id": "yogurt-with-muesli",
+          "canonicalName": "Yogurt with muesli"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "affectedDishes": [
+        {
+          "id": "granola-bar-banana",
+          "canonicalName": "Granola bar & banana"
+        },
+        {
+          "id": "oatmeal-with-banana",
+          "canonicalName": "Oatmeal with banana"
+        },
+        {
+          "id": "oatmeal-with-berries",
+          "canonicalName": "Oatmeal with berries"
+        },
+        {
+          "id": "oats-porridge-with-cinnamon",
+          "canonicalName": "Oats porridge with cinnamon"
+        },
+        {
+          "id": "oats-with-cinnamon",
+          "canonicalName": "Oats with cinnamon"
+        },
+        {
+          "id": "oats-with-whole-milk-banana",
+          "canonicalName": "Oats with whole milk & banana"
+        },
+        {
+          "id": "protein-oats-with-banana-peanut-butter",
+          "canonicalName": "Protein oats with banana & peanut butter"
+        },
+        {
+          "id": "protein-smoothie",
+          "canonicalName": "Protein smoothie"
+        },
+        {
+          "id": "smoothie-bowl",
+          "canonicalName": "Smoothie bowl"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/qspkkf1639026812.jpg",
+      "affectedDishes": [
+        {
+          "id": "kheer",
+          "canonicalName": "Kheer (small portion)"
+        },
+        {
+          "id": "kheer-with-pistachios",
+          "canonicalName": "Kheer with pistachios"
+        },
+        {
+          "id": "premium-lassi-dates",
+          "canonicalName": "Premium lassi & dates"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/x0lk4c1597722475.jpg",
+      "affectedDishes": [
+        {
+          "id": "lasagne-with-garlic-bread",
+          "canonicalName": "Lasagne with garlic bread"
+        },
+        {
+          "id": "margherita-pizza",
+          "canonicalName": "Margherita pizza (2 slices)"
+        },
+        {
+          "id": "pizza-with-chicken-wings",
+          "canonicalName": "Pizza (2 slices) with chicken wings"
+        },
+        {
+          "id": "pizza-margherita-with-chicken",
+          "canonicalName": "Pizza margherita (2 slices) with chicken"
+        },
+        {
+          "id": "vegetable-lasagna",
+          "canonicalName": "Vegetable lasagna"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/T4YB1996guA/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "mixed-vegetable-curry-with-chapati",
+          "canonicalName": "Mixed vegetable curry with chapati"
+        },
+        {
+          "id": "vegetable-curry-with-rice",
+          "canonicalName": "Vegetable curry with rice"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/ssrrrs1503664277.jpg",
+      "affectedDishes": [
+        {
+          "id": "mutton-karahi-with-naan",
+          "canonicalName": "Mutton karahi with naan"
+        },
+        {
+          "id": "nihari-with-naan",
+          "canonicalName": "Nihari with naan"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
+      "affectedDishes": [
+        {
+          "id": "omelette-with-toast",
+          "canonicalName": "Omelette with toast"
+        },
+        {
+          "id": "scrambled-eggs-with-toast",
+          "canonicalName": "Scrambled eggs with toast"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/kkrRFWN4LG4/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "overnight-oats",
+          "canonicalName": "Overnight oats"
+        },
+        {
+          "id": "poridge-with-honey",
+          "canonicalName": "Poridge with honey"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+      "affectedDishes": [
+        {
+          "id": "pancakes-with-eggs-bacon",
+          "canonicalName": "Pancakes with eggs & bacon"
+        },
+        {
+          "id": "pancakes-with-fruit",
+          "canonicalName": "Pancakes with fruit"
+        },
+        {
+          "id": "pancakes-with-nutella-milk",
+          "canonicalName": "Pancakes with Nutella & milk"
+        },
+        {
+          "id": "protein-pancakes",
+          "canonicalName": "Protein pancakes"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/j1_05wNTUYY/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "paneer-tikka-masala-with-naan",
+          "canonicalName": "Paneer tikka masala with naan"
+        },
+        {
+          "id": "paratha-with-omelette",
+          "canonicalName": "Paratha with omelette"
+        },
+        {
+          "id": "stuffed-paratha-with-curd",
+          "canonicalName": "Stuffed paratha with curd"
+        },
+        {
+          "id": "whole-wheat-paratha-with-curd",
+          "canonicalName": "Whole-wheat paratha with curd"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/e3aEI1xA4dQ/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "poha-with-peanuts",
+          "canonicalName": "Poha with peanuts"
+        },
+        {
+          "id": "poha-with-peanuts-lemon",
+          "canonicalName": "Poha with peanuts & lemon"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "roasted-chana",
+          "canonicalName": "Roasted chana"
+        },
+        {
+          "id": "roasted-chana-green-tea",
+          "canonicalName": "Roasted chana & green tea"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/pKmqawK2Tqs/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "turkey-chili-with-cornbread",
+          "canonicalName": "Turkey chili with cornbread"
+        },
+        {
+          "id": "turkey-chili-with-vegetables",
+          "canonicalName": "Turkey chili with vegetables"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://img.youtube.com/vi/ptkNY3lUvCM/hqdefault.jpg",
+      "affectedDishes": [
+        {
+          "id": "vegetable-upma",
+          "canonicalName": "Vegetable upma"
+        },
+        {
+          "id": "vegetable-upma-with-peas",
+          "canonicalName": "Vegetable upma with peas"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    },
+    {
+      "type": "duplicate_imageUrl",
+      "sharedUrl": "https://www.themealdb.com/images/media/meals/h7zrys1779736460.jpg",
+      "affectedDishes": [
+        {
+          "id": "waffles-with-peanut-butter",
+          "canonicalName": "Waffles with peanut butter"
+        },
+        {
+          "id": "waffles-with-syrup-whipped-cream",
+          "canonicalName": "Waffles with syrup & whipped cream"
+        }
+      ],
+      "recommendation": "Assign each dish a unique imageUrl (TheMealDB thumb or unique YouTube poster)"
+    }
+  ],
+  "strictUniquenessPass": false
+}

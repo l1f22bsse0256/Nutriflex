@@ -1,0 +1,1122 @@
+{
+  "label": "before",
+  "generatedAt": "2026-06-14T20:28:08.929Z",
+  "exercises": {
+    "total": 11,
+    "video": 100,
+    "image": 100,
+    "thumbnail": 100,
+    "instructions": 100,
+    "muscles": 100,
+    "complete": 100,
+    "gaps": []
+  },
+  "meals": {
+    "total": 147,
+    "image": 20.41,
+    "video": 20.41,
+    "instructions": 100,
+    "complete": 20.41,
+    "gaps": [
+      {
+        "name": "Adobo",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Arabic breads",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Ashak",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Banh Mi",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Basil Chicken",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Bolani",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Bratwurst",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Carbonnade Flamande",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Chicken Fajitas",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Com Tam",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Coq au Vin",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Croissant",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Dim Sum",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Egusi Soup",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Enchiladas",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "English Breakfast",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Falafel",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Fattoush",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Feijoada",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Fish and Chips",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "French Onion Soup",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Fried Rice",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Ful Medames",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Gazpacho",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Green Curry",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Grilled Lamb",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Grilled Picanha",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Guacamole",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Hachee",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Hot and Sour Soup",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Hummus",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Hutsepot",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Jollof Rice",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Kabsa",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Kabuli Pulao",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Kebab",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Kebab Tikka",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Kibbeling",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Koshari",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Kung Pao Chicken",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Lahmacun",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Lamb Kabsa",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Lasagne",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Machboos",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Mantu",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Margherita Pizza",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Menemen",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Miso Soup",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Moqueca",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Moules Frites",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Moussaka",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Pad Thai",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Paella",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Palak Paneer",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Pancit",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Patatas Bravas",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Pho",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Pide",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Poffertjes",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Pounded Yam",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Qorma",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Ramen",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Ratatouille",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Regional Asian staples: rice or flatbread",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Rice",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Rice and Beans",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Risotto",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Roast Chicken",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Sauerkraut",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Schnitzel",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Shawarma",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Shepherd Pie",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Sinigang",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Souvlaki",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Spring Rolls",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Stoemp",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Sushi",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Suya",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Tabbouleh",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Tandoori Chicken",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Teriyaki Chicken",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Tom Yum Soup",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Tortilla",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Turkey Sandwich",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Tzatziki",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "Waterzooi",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "buckwheat",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "chickpeas",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "controlled coconut milk",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "corn tortillas",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "fresh produce",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "ful medames",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "grilled kebab",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "grilled kebabs",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "grilled meats",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "grilled protein",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "grilled seafood",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "idli/dosa or North Indian plates",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "light spices",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "miso soup",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "natto/tofu",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "olive oil",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "pap or rice alternatives",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "portion-aware",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "portion-controlled",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "rendang-portion controlled",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "rice noodles",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "rice/beans/corn",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "sambal-light",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "sauerkraut",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "steamed rice",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "sukuma wiki",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "tabbouleh",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "tofu stew",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "ugali portion-controlled",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "vegetable banchan",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      },
+      {
+        "name": "vegetable sabzi",
+        "mapped": null,
+        "hasImage": false,
+        "hasVideo": false,
+        "hasInstructions": true,
+        "complete": false
+      }
+    ]
+  },
+  "sampleExerciseGaps": [],
+  "sampleMealGaps": [
+    {
+      "name": "Adobo",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Arabic breads",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Ashak",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Banh Mi",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Basil Chicken",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Bolani",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Bratwurst",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Carbonnade Flamande",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Chicken Fajitas",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Com Tam",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Coq au Vin",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Croissant",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Dim Sum",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Egusi Soup",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Enchiladas",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "English Breakfast",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Falafel",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Fattoush",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Feijoada",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    },
+    {
+      "name": "Fish and Chips",
+      "mapped": null,
+      "hasImage": false,
+      "hasVideo": false,
+      "hasInstructions": true,
+      "complete": false
+    }
+  ]
+}

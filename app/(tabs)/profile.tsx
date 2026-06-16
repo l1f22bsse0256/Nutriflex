@@ -2,25 +2,36 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useRouter } from 'expo-router';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
+import { PremiumBadge } from '../../src/components/PremiumGate';
 import { ScreenBackground } from '../../src/components/ScreenBackground';
 import { ScreenScroll } from '../../src/components/ScreenScroll';
 import { PremiumCard } from '../../src/components/ui/PremiumCard';
+import { SectionHeader } from '../../src/components/ui/SectionHeader';
+import { usePremium } from '../../src/context/PremiumContext';
 import { useUser } from '../../src/context/UserContext';
-import { logout } from '../../src/services/api';
+import { logout, getToken } from '../../src/services/api';
 import { theme } from '../../src/theme';
 import { RF, RS } from '../../src/theme/responsive';
 
 const menu = [
   { label: 'Edit profile', icon: 'person-circle-outline', color: theme.colors.primary, route: '/edit-profile' },
+  { label: 'Premium features', icon: 'list-outline', color: '#8B5CF6', route: '/premium-features' },
+  { label: 'Upgrade plan', icon: 'diamond-outline', color: '#8B5CF6', route: '/subscription' },
   { label: 'Notifications', icon: 'notifications-outline', color: theme.colors.accent, route: '/notifications' },
   { label: 'Privacy', icon: 'shield-checkmark-outline', color: theme.colors.secondary, route: '/privacy' },
   { label: 'Password', icon: 'key-outline', color: theme.colors.primaryDark, route: '/change-password' },
-  { label: 'Premium', icon: 'diamond-outline', color: '#8B5CF6', route: '/subscription' },
 ];
 
 export default function ProfileScreen() {
   const router = useRouter();
   const { profile } = useUser();
+  const { isPremium, subscription, transactions } = usePremium();
+
+  const subtitle = getToken()
+    ? profile.email
+      ? profile.email
+      : 'Signed in'
+    : 'Guest mode · Sign in to sync your data';
 
   return (
     <ScreenBackground>
@@ -30,15 +41,64 @@ export default function ProfileScreen() {
             <Text style={styles.avatar}>{profile.name.charAt(0)}</Text>
           </LinearGradient>
           <Text style={styles.name}>{profile.name}</Text>
-          <Text style={styles.email}>Premium member · Free trial</Text>
+          <Text style={styles.email}>{subtitle}</Text>
+          <View style={styles.badgeRow}>
+            <PremiumBadge />
+            <View style={[styles.planPill, isPremium && styles.planPillPremium]}>
+              <Text style={styles.planPillText}>{isPremium ? 'Premium' : 'Free plan'}</Text>
+            </View>
+          </View>
         </PremiumCard>
+
+        <PremiumCard variant="elevated" style={styles.subCard}>
+          <SectionHeader title="Subscription" icon="card-outline" />
+          <Text style={styles.subLine}>Current plan: {subscription?.planName || 'Free Plan'}</Text>
+          <Text style={styles.subLine}>Status: {isPremium ? 'Active Premium' : subscription?.status || 'Free'}</Text>
+          {subscription?.purchaseDate ? (
+            <Text style={styles.subLine}>
+              Purchase date: {new Date(subscription.purchaseDate).toLocaleDateString()}
+            </Text>
+          ) : null}
+          {subscription?.expiresAt && isPremium ? (
+            <Text style={styles.subLine}>
+              Valid until: {new Date(subscription.expiresAt).toLocaleDateString()}
+            </Text>
+          ) : null}
+          {subscription?.transactionId ? (
+            <Text style={styles.subLine}>Latest transaction: {subscription.transactionId}</Text>
+          ) : null}
+          {!isPremium ? (
+            <Pressable style={styles.upgradeBtn} onPress={() => router.push('/subscription')}>
+              <Text style={styles.upgradeBtnText}>Upgrade to Premium</Text>
+            </Pressable>
+          ) : null}
+        </PremiumCard>
+
+        {transactions.length ? (
+          <PremiumCard variant="elevated" style={styles.subCard}>
+            <SectionHeader title="Transaction history" icon="receipt-outline" />
+            {transactions.slice(0, 5).map((tx) => (
+              <View key={tx.id} style={styles.txRow}>
+                <View style={{ flex: 1 }}>
+                  <Text style={styles.txTitle}>
+                    {tx.plan} · {tx.paymentProvider}
+                  </Text>
+                  <Text style={styles.txMeta}>{new Date(tx.purchaseDate).toLocaleString()}</Text>
+                </View>
+                <Text style={styles.txAmount}>
+                  {tx.currency} {tx.amount}
+                </Text>
+              </View>
+            ))}
+          </PremiumCard>
+        ) : null}
 
         <View style={styles.stats}>
           {[
-            { l: 'Age', v: profile.age },
-            { l: 'Height', v: `${profile.height}cm` },
-            { l: 'Weight', v: `${profile.weight}kg` },
-            { l: 'BMI', v: String(profile.bmi) },
+            { l: 'Age', v: profile.age || '—' },
+            { l: 'Height', v: profile.height ? `${profile.height}cm` : '—' },
+            { l: 'Weight', v: profile.weight ? `${profile.weight}kg` : '—' },
+            { l: 'BMI', v: profile.bmi ? String(profile.bmi) : '—' },
           ].map((s) => (
             <PremiumCard key={s.l} style={styles.stat} padding={theme.spacing.md}>
               <Text style={styles.statV}>{s.v}</Text>
@@ -99,7 +159,36 @@ const styles = StyleSheet.create({
   },
   avatar: { fontSize: RF(40), fontWeight: '800', color: '#fff' },
   name: { fontSize: RF(24), fontWeight: '800', color: '#fff' },
-  email: { fontSize: RF(14), color: 'rgba(255,255,255,0.9)', marginTop: RS(4) },
+  email: { fontSize: RF(14), color: 'rgba(255,255,255,0.9)', marginTop: RS(4), textAlign: 'center' },
+  badgeRow: { flexDirection: 'row', gap: 8, marginTop: RS(12), alignItems: 'center' },
+  planPill: {
+    backgroundColor: 'rgba(255,255,255,0.2)',
+    paddingHorizontal: 12,
+    paddingVertical: 4,
+    borderRadius: theme.radius.full,
+  },
+  planPillPremium: { backgroundColor: '#8B5CF6' },
+  planPillText: { color: '#fff', fontWeight: '700', fontSize: RF(12) },
+  subCard: { marginBottom: theme.spacing.md },
+  subLine: { fontSize: RF(13), color: theme.colors.textSecondary, marginBottom: RS(6) },
+  upgradeBtn: {
+    marginTop: RS(8),
+    backgroundColor: theme.colors.primary,
+    borderRadius: theme.radius.md,
+    paddingVertical: RS(10),
+    alignItems: 'center',
+  },
+  upgradeBtnText: { color: '#fff', fontWeight: '700', fontSize: RF(14) },
+  txRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: RS(8),
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: theme.colors.borderLight,
+  },
+  txTitle: { fontSize: RF(13), fontWeight: '700', color: theme.colors.text },
+  txMeta: { fontSize: RF(11), color: theme.colors.textMuted, marginTop: 2 },
+  txAmount: { fontWeight: '800', color: theme.colors.primary, fontSize: RF(13) },
   stats: { flexDirection: 'row', gap: 8, marginBottom: theme.spacing.md },
   stat: { flex: 1, alignItems: 'center' },
   statV: { fontSize: RF(16), fontWeight: '800', color: theme.colors.primary },

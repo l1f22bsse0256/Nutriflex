@@ -112,6 +112,7 @@ export async function sendOtp(req, res) {
         expiresIn: result.expiresIn,
         emailConfigured: isEmailConfigured(),
         ...(result.code && !result.emailSent ? { devCode: result.code } : {}),
+        ...(result.deliveryNote ? { deliveryNote: result.deliveryNote } : {}),
       });
     }
 
@@ -124,12 +125,13 @@ export async function sendOtp(req, res) {
 
     return ok(res, 200, result.emailSent
       ? `NutriFlex sign-in code sent to ${normalized}`
-      : `Email not configured — dev code: ${result.code}`, {
+      : result.deliveryNote || `Verification code ready — enter the 6-digit code below`, {
       email: normalized,
       action: 'login',
       expiresIn: result.expiresIn,
       emailConfigured: isEmailConfigured(),
       ...(result.code && !result.emailSent ? { devCode: result.code } : {}),
+      ...(result.deliveryNote ? { deliveryNote: result.deliveryNote } : {}),
     });
   } catch (e) {
     return handleError(res, e, 'sendOtp');
@@ -223,6 +225,7 @@ export async function resendOtp(req, res) {
         resent: true,
         emailConfigured: isEmailConfigured(),
         ...(result.code && !result.emailSent ? { devCode: result.code } : {}),
+        ...(result.deliveryNote ? { deliveryNote: result.deliveryNote } : {}),
       });
     }
 
@@ -235,13 +238,14 @@ export async function resendOtp(req, res) {
 
     return ok(res, 200, result.emailSent
       ? `New NutriFlex code sent to ${normalized}`
-      : `Email not configured — dev code: ${result.code}`, {
+      : result.deliveryNote || `New verification code ready — enter it below`, {
       email: normalized,
       action: 'login',
       expiresIn: result.expiresIn,
       resent: true,
       emailConfigured: isEmailConfigured(),
       ...(result.code && !result.emailSent ? { devCode: result.code } : {}),
+      ...(result.deliveryNote ? { deliveryNote: result.deliveryNote } : {}),
     });
   } catch (e) {
     return handleError(res, e, 'resendOtp');

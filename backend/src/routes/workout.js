@@ -3,12 +3,18 @@ import { authOptional } from '../middleware/auth.js';
 import { recommendWorkout } from '../services/workoutRecommender.js';
 import { enrichWorkoutPlan, flattenWorkoutExercises, warmExerciseMediaCache } from '../services/exerciseMediaService.js';
 import { saveEnrichedWorkout } from '../services/exerciseMediaRepo.js';
+import { validateProductionWorkoutPlan } from '../services/planAlignmentService.js';
+import {
+  PLAN_VALIDATION_FAILED,
+  formatProductionError,
+} from '../services/planProductionService.js';
+import { buildValidationReport } from '../services/planProductionGate.js';
 
 const router = Router();
 
 router.post('/recommend', authOptional, async (req, res) => {
   try {
-    const result = recommendWorkout(req.body);
+    const result = await recommendWorkout(req.body);
     if (result.error) {
       return res.status(404).json(result);
     }
@@ -18,6 +24,26 @@ router.post('/recommend', authOptional, async (req, res) => {
     const rows = flattenWorkoutExercises(enriched);
     const matched = rows.filter((r) => r.source === 'wger' || r.source === 'youtube').length;
     const fallback = rows.filter((r) => r.source === 'fallback').length;
+
+    const workoutValidation = validateProductionWorkoutPlan(enriched);
+    if (!workoutValidation.pass) {
+      return res.status(422).json(
+        formatProductionError({
+          code: PLAN_VALIDATION_FAILED,
+          stage: 'workout_media',
+          message: 'Workout plan failed production media validation',
+          validation: buildValidationReport({ mediaIntegrity: false }, 'strict'),
+          audit: {
+            failedStage: 'workout_media',
+            productionReady: false,
+            mode: 'strict',
+            pipelineTrace: [{ stage: 'workout_media', status: 'failed', at: new Date().toISOString() }],
+            repairAttempts: [],
+          },
+          details: { workout: workoutValidation.issues },
+        }),
+      );
+    }
 
     if (req.userId) {
       await saveEnrichedWorkout(req.userId, enriched, {
@@ -32,6 +58,7 @@ router.post('/recommend', authOptional, async (req, res) => {
 
     res.json({
       ...enriched,
+      validation: { workoutMediaIntegrity: true },
       enrichment: { totalExercises: rows.length, matched, fallback },
     });
   } catch (e) {
@@ -53,6 +80,26 @@ router.post('/enrich-plan', authOptional, async (req, res) => {
     const matched = rows.filter((r) => r.source === 'wger' || r.source === 'youtube').length;
     const fallback = rows.filter((r) => r.source === 'fallback').length;
 
+    const workoutValidation = validateProductionWorkoutPlan(enriched);
+    if (!workoutValidation.pass) {
+      return res.status(422).json(
+        formatProductionError({
+          code: PLAN_VALIDATION_FAILED,
+          stage: 'workout_media',
+          message: 'Workout plan failed production media validation',
+          validation: buildValidationReport({ mediaIntegrity: false }, 'strict'),
+          audit: {
+            failedStage: 'workout_media',
+            productionReady: false,
+            mode: 'strict',
+            pipelineTrace: [{ stage: 'workout_media', status: 'failed', at: new Date().toISOString() }],
+            repairAttempts: [],
+          },
+          details: { workout: workoutValidation.issues },
+        }),
+      );
+    }
+
     if (req.userId) {
       await saveEnrichedWorkout(req.userId, enriched, {
         matchQuality: enriched.matchQuality,
@@ -62,6 +109,7 @@ router.post('/enrich-plan', authOptional, async (req, res) => {
 
     res.json({
       ...enriched,
+      validation: { workoutMediaIntegrity: true },
       enrichment: { totalExercises: rows.length, matched, fallback },
     });
   } catch (e) {

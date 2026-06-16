@@ -32,7 +32,7 @@ export function NutriFlexLogo({
         </Text>
       ) : null}
       {showTagline ? (
-        <Text style={[styles.tagline, onDark && styles.onDarkTagline]}>Your AI Fitness Companion</Text>
+        <Text style={[styles.tagline, onDark && styles.onDarkTagline]}>Your fitness companion</Text>
       ) : null}
     </View>
   );

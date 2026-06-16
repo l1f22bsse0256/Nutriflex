@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useFocusEffect, useRouter } from 'expo-router';
+import { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { WeekDayPicker } from '../src/components/WeekDayPicker';
 import { ScreenBackground } from '../src/components/ScreenBackground';
@@ -19,7 +19,7 @@ import { RF, RS } from '../src/theme/responsive';
 
 export default function WorkoutPlanScreen() {
   const router = useRouter();
-  const { profile, plan, setPlan, setActiveWorkoutDay } = useUser();
+  const { profile, plan, setPlan, setActiveWorkoutDay, syncFromBackend } = useUser();
   const week = plan?.workoutWeek;
   const dayIndex = plan?.workout.dayIndex ?? 0;
   const exercises = plan?.workout.exercises ?? [];
@@ -27,14 +27,13 @@ export default function WorkoutPlanScreen() {
   const [refreshing, setRefreshing] = useState(false);
 
   const country = getCountryByCode(profile.countryCode);
-  const goalLabel =
-    profile.goal === 'lose' ? 'Weight loss' : profile.goal === 'gain' ? 'Muscle gain' : 'Maintain weight';
-  const fitnessLabel =
-    profile.fitnessTypePreference === 'cardio'
-      ? 'Cardio focus'
-      : profile.fitnessTypePreference === 'muscular'
-        ? 'Strength focus'
-        : 'Auto (goal-based)';
+  const mlStructure = plan?.ml?.structure;
+
+  useFocusEffect(
+    useCallback(() => {
+      void syncFromBackend();
+    }, [syncFromBackend]),
+  );
 
   const loadPlan = async (forceRegen = false) => {
     if (plan && !forceRegen && !isWorkoutPlanMediaStale(plan)) {
@@ -133,10 +132,14 @@ export default function WorkoutPlanScreen() {
           <Text style={styles.profileFlag}>{country?.flag ?? '🌍'}</Text>
           <View style={styles.profileBody}>
             <Text style={styles.profileTitle}>
-              {goalLabel} · {fitnessLabel}
+              {mlStructure
+                ? `${mlStructure.workoutType} · ${mlStructure.focus.replace(/_/g, ' ')}`
+                : 'Your workout plan'}
             </Text>
             <Text style={styles.profileSub}>
-              {country?.name ?? profile.countryName} · each exercise has its own demo photo & YouTube video
+              {mlStructure
+                ? `${mlStructure.split} · ${mlStructure.intensity} · ${mlStructure.daysPerWeek} days/week`
+                : `${country?.name ?? profile.countryName}`}
             </Text>
           </View>
           <Ionicons name="fitness" size={22} color={theme.colors.primary} />
@@ -150,11 +153,8 @@ export default function WorkoutPlanScreen() {
             </View>
             <Text style={styles.heroTitle}>{week?.title ?? workout.title}</Text>
             <Text style={styles.heroSub}>
-              {plan?.matchQuality ?? '—'} match · {workout.dayName} — {workout.theme}
+              {workout.dayName} — {workout.theme}
             </Text>
-            {week?.days?.[dayIndex]?.dietTheme ? (
-              <Text style={styles.dietLink}>🍽 Pairs with meals: {week.days[dayIndex].dietTheme}</Text>
-            ) : null}
             <View style={styles.chips}>
               {[
                 { icon: 'time', text: `${workout.durationMin} min` },
@@ -188,7 +188,7 @@ export default function WorkoutPlanScreen() {
         <SectionHeader
           icon="videocam-outline"
           title={`${workout.dayName} exercises`}
-          subtitle="Tap any exercise for in-app video + step-by-step form"
+          subtitle="Tap any exercise for form tips and video"
         />
 
         <Pressable

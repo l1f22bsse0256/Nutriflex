@@ -13,16 +13,16 @@ type Variant = 'diet' | 'workout' | 'general';
 
 const STEPS: Record<Variant, string[]> = {
   diet: [
-    'Analyzing your macros…',
-    'Matching country cuisine…',
-    'Fetching meal photos…',
+    'Calculating your macros…',
+    'Matching meals to your cuisine…',
+    'Adding photos and recipes…',
     'Building your 7-day plan…',
   ],
   workout: [
     'Reading your body metrics…',
-    'Scanning ML exercise dataset…',
-    'Fetching exercise demos…',
-    'Assembling weekly program…',
+    'Selecting exercises for your goals…',
+    'Adding form guides and videos…',
+    'Building your weekly program…',
   ],
   general: ['Loading NutriFlex…', 'Syncing your profile…', 'Almost ready…'],
 };
@@ -65,7 +65,7 @@ export function GenerationLoader({
         <LinearGradient colors={[...theme.colors.gradientHero]} style={styles.badge}>
           <Ionicons name={variant === 'workout' ? 'barbell' : 'restaurant'} size={theme.layout.iconLg} color="#fff" />
         </LinearGradient>
-        <Text style={styles.title}>{title ?? 'NutriFlex AI'}</Text>
+        <Text style={styles.title}>{title ?? 'Preparing your plan'}</Text>
         <MotiView
           key={step}
           from={{ opacity: 0, translateY: 8 }}

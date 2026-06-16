@@ -22,11 +22,12 @@ export function guessFoodishTag(food: string): string {
 }
 
 /** Per-dish Foodish variant (hash 1–9) — avoids duplicate images for different dishes. */
-export function foodishImageUrl(food: string): string {
+export function foodishImageUrl(food: string, countryCode = ''): string {
   const n = String(food || '').toLowerCase();
   const tag = guessFoodishTag(n);
+  const seed = `${countryCode}:${n}`;
   let hash = 0;
-  for (let i = 0; i < n.length; i++) hash = (hash + n.charCodeAt(i)) % 9;
+  for (let i = 0; i < seed.length; i++) hash = (hash + seed.charCodeAt(i)) % 9;
   return `https://foodish-api.com/images/${tag}/${tag}${hash + 1}.jpg`;
 }
 

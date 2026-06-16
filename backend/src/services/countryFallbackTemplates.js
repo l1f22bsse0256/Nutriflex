@@ -2,6 +2,8 @@
  * Country + goal + health-aware 7-day fallback when Groq/AI is unavailable.
  */
 
+import { buildCountryLibraryWeekDiet } from '../data/countryMealLibrary.js';
+
 const DAY_NAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 const CODE_TO_REGION = {
@@ -296,8 +298,34 @@ function scaleMeals(meals, targetKcal) {
   }));
 }
 
+const LOW_BUDGET_FOOD_SWAPS = [
+  [/grilled salmon|baked salmon|smoked salmon|miso salmon|teriyaki salmon|salmon with|lox/i, 'Grilled fish with vegetables'],
+  [/sirloin steak|filet mignon|grilled steak|côte de boeuf|cote de boeuf|beef wellington/i, 'Grilled chicken with rice'],
+  [/lobster/i, 'Grilled fish with lemon'],
+];
+
+function applyBudgetFoodSwaps(meals, budget) {
+  if (String(budget || 'medium').toLowerCase() !== 'low') return meals;
+  return meals.map((meal) => ({
+    ...meal,
+    items: meal.items.map((entry) => {
+      let food = entry.food;
+      for (const [re, replacement] of LOW_BUDGET_FOOD_SWAPS) {
+        if (re.test(food)) {
+          food = replacement;
+          break;
+        }
+      }
+      return { ...entry, food };
+    }),
+  }));
+}
+
 /** Build 7-day country-aware fallback diet */
 export function buildCountryWeekDiet(profile) {
+  const libraryDiet = buildCountryLibraryWeekDiet(profile);
+  if (libraryDiet) return libraryDiet;
+
   const goal = profile.fitnessGoal === 'lose' || profile.fitnessGoal === 'gain'
     ? profile.fitnessGoal
     : 'maintain';
@@ -305,10 +333,12 @@ export function buildCountryWeekDiet(profile) {
   const weekDays = REGION_WEEKS[region]?.[goal] || REGION_WEEKS.southAsian[goal];
   const target = profile.calorieTarget || 2200;
   const countryName = profile.countryName || 'your country';
+  const budget = profile.dietBudget || 'medium';
 
   const days = DAY_NAMES.map((dayName, i) => {
     const tpl = weekDays[i] || weekDays[0];
-    const meals = scaleMeals(applyHealthModifiers(tpl.meals, profile.hypertension, profile.diabetes), target);
+    const baseMeals = applyHealthModifiers(tpl.meals, profile.hypertension, profile.diabetes);
+    const meals = scaleMeals(applyBudgetFoodSwaps(baseMeals, budget), target);
     return {
       day: i + 1,
       dayName,

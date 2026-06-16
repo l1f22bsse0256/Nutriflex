@@ -1,6 +1,12 @@
 import type { RecommendResponse } from '../services/api';
 import { isGenericExerciseImage } from './exerciseMediaHelpers';
 
+/** Legacy wger direct MP4 links — not YouTube embeds. */
+function isLegacyWgerVideoUrl(url: string | null | undefined): boolean {
+  if (!url) return false;
+  return /wger\.de|\/videos\/\d+\//i.test(url);
+}
+
 /** True when exercises lack real per-exercise media from the enrichment pipeline. */
 export function isWorkoutPlanMediaStale(plan: RecommendResponse | null | undefined): boolean {
   if (!plan?.workout?.exercises?.length) return true;
@@ -8,7 +14,9 @@ export function isWorkoutPlanMediaStale(plan: RecommendResponse | null | undefin
     (ex) =>
       isGenericExerciseImage(ex.imageUrl) ||
       isGenericExerciseImage(ex.thumbnailUrl) ||
-      !!ex.videoUrl ||
+      ex.imageUrl?.includes('picsum.photos') ||
+      ex.thumbnailUrl?.includes('picsum.photos') ||
+      isLegacyWgerVideoUrl(ex.videoUrl) ||
       !ex.youtubeVideoId ||
       !ex.youtubeUrl ||
       !ex.instructions?.length,

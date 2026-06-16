@@ -19,6 +19,7 @@ export function profileToDietPayload(profile: UserProfile) {
     countryCode: profile.countryCode,
     country: profile.countryName,
     countryName: profile.countryName,
+    dietBudget: profile.dietBudget,
   };
 }
 
@@ -34,5 +35,6 @@ export function dietCacheKeyFromProfile(
   const diab = p.diabetes === 'Yes' ? 'Y' : 'N';
   const target = p.targetWeight ?? p.weight ?? '';
   const fitness = p.fitnessTypePreference || 'auto';
-  return `${uid}-${country}-${p.goal}-${p.age}-${p.weight}-${p.height}-${p.gender}-${p.activityLevel || 'moderate'}-t${target}-h${hyper}-d${diab}-f${fitness}`;
+  const budget = p.dietBudget || 'medium';
+  return `${uid}-${country}-${p.goal}-${p.age}-${p.weight}-${p.height}-${p.gender}-${p.activityLevel || 'moderate'}-t${target}-h${hyper}-d${diab}-f${fitness}-b${budget}`;
 }

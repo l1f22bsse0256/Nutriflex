@@ -12,11 +12,14 @@ import Animated, {
   withSequence,
   withTiming,
 } from 'react-native-reanimated';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaShell } from '../src/components/SafeAreaShell';
 import { NutriFlexLogo } from '../src/components/NutriFlexLogo';
 import { PremiumImage } from '../src/components/premium';
 import { useResponsiveLayout } from '../src/hooks/useResponsiveLayout';
 import { PREMIUM_IMAGES } from '../src/data/premiumImages';
+import { getProfile, isNetworkError, resolveApiBase } from '../src/services/api';
+import { getToken, loadToken, setToken } from '../src/services/authStorage';
+import { runDevFreshInstallIfNeeded } from '../src/utils/devFreshInstall';
 import { RF, RS } from '../src/theme/responsive';
 import { theme } from '../src/theme';
 
@@ -40,8 +43,43 @@ export default function LoadingScreen() {
     logoScale.value = withTiming(1, { duration: 900, easing: Easing.out(Easing.back(1.4)) });
     titleOpacity.value = withDelay(500, withTiming(1, { duration: 700 }));
     titleY.value = withDelay(500, withTiming(0, { duration: 700 }));
-    const t = setTimeout(() => router.replace('/splash'), 2800);
-    return () => clearTimeout(t);
+
+    let cancelled = false;
+    (async () => {
+      await Promise.all([
+        new Promise<void>((resolve) => setTimeout(resolve, 2800)),
+        (async () => {
+          await runDevFreshInstallIfNeeded();
+          await loadToken();
+          await resolveApiBase().catch(() => {});
+        })(),
+      ]);
+      if (cancelled) return;
+
+      if (getToken()) {
+        try {
+          const data = await getProfile();
+          const p = data.profile as Record<string, unknown> | null | undefined;
+          const profileComplete = Boolean(p?.height && p?.weight && data.plan);
+          router.replace(profileComplete ? '/(tabs)' : '/input-metrics');
+          return;
+        } catch (e) {
+          if (isNetworkError(e)) {
+            router.replace('/(tabs)');
+            return;
+          }
+          await setToken(null);
+          router.replace('/sign-in');
+          return;
+        }
+      }
+
+      router.replace('/splash');
+    })();
+
+    return () => {
+      cancelled = true;
+    };
   }, [logoScale, router, titleOpacity, titleY, zoom]);
 
   const bgStyle = useAnimatedStyle(() => ({
@@ -76,7 +114,7 @@ export default function LoadingScreen() {
         colors={['rgba(15,118,110,0.55)', 'rgba(13,148,136,0.82)', 'rgba(15,23,42,0.92)']}
         style={StyleSheet.absoluteFill}
       />
-      <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
+      <SafeAreaShell style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
         <View style={styles.center}>
           <Animated.View style={logoStyle}>
             <NutriFlexLogo size={Math.min(wp(26), RS(100))} showBrand={false} showTagline={false} />
@@ -86,7 +124,7 @@ export default function LoadingScreen() {
             <Text style={styles.tagline}>Eat smart · Train strong · Live premium</Text>
           </Animated.View>
         </View>
-      </SafeAreaView>
+      </SafeAreaShell>
     </View>
   );
 }

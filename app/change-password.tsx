@@ -43,7 +43,7 @@ export default function ChangePasswordScreen() {
         <LinearGradient colors={[...theme.colors.gradientHero]} style={styles.hero}>
           <Ionicons name="shield-checkmark" size={theme.layout.iconLg * 1.5} color="#fff" />
           <Text style={styles.heroTitle}>Change password</Text>
-          <Text style={styles.heroSub}>UC-12 · Secure reset flow</Text>
+          <Text style={styles.heroSub}>Choose a new password for your account</Text>
         </LinearGradient>
         <InputField icon="lock-closed-outline" placeholder="Current password" value={current} onChangeText={setCurrent} secureTextEntry />
         <InputField icon="key-outline" placeholder="New password" value={newPass} onChangeText={setNewPass} secureTextEntry />

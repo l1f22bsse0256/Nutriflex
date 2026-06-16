@@ -1,21 +1,31 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useRouter } from 'expo-router';
+import { useFocusEffect, useRouter } from 'expo-router';
+import { useCallback } from 'react';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { ScreenBackground } from '../../src/components/ScreenBackground';
 import { ScreenScroll } from '../../src/components/ScreenScroll';
 import { PremiumCard } from '../../src/components/ui/PremiumCard';
 import { useUser } from '../../src/context/UserContext';
+import { useTodayProgress } from '../../src/hooks/useTodayProgress';
 import { getCountryByCode } from '../../src/data/countries';
 import { theme } from '../../src/theme';
 import { RF, RS } from '../../src/theme/responsive';
 
 export default function PlansScreen() {
   const router = useRouter();
-  const { plan, aiDietMeta, profile } = useUser();
+  const { plan, aiDietMeta, profile, syncFromBackend } = useUser();
+  const { caloriesConsumed, calorieTarget, todayProgress } = useTodayProgress();
   const country = getCountryByCode(profile.countryCode);
-  const kcalTarget = aiDietMeta?.calorieTarget ?? plan?.health.calorieTarget ?? 2200;
-  const eaten = Math.round(kcalTarget * 0.56);
+  const eaten = caloriesConsumed;
+  const kcalTarget = calorieTarget;
+  const mealProgress = { completed: todayProgress.mealsDone, total: todayProgress.totalMeals };
+
+  useFocusEffect(
+    useCallback(() => {
+      void syncFromBackend();
+    }, [syncFromBackend]),
+  );
 
   const openFoodDiary = () => {
     if (!plan) {
@@ -39,11 +49,14 @@ export default function PlansScreen() {
         <PremiumCard variant="gradient" style={styles.summary}>
           <Text style={styles.summaryLabel}>TODAY&apos;S NUTRITION</Text>
           <Text style={styles.summaryVal}>
-            {eaten.toLocaleString()} / {kcalTarget.toLocaleString()} kcal
+            {eaten.toLocaleString()} / {kcalTarget.toLocaleString()} kcal eaten
           </Text>
           <View style={styles.summaryBar}>
-            <View style={[styles.summaryFill, { width: `${Math.min(100, (eaten / kcalTarget) * 100)}%` }]} />
+            <View style={[styles.summaryFill, { width: `${Math.min(100, (eaten / Math.max(1, kcalTarget)) * 100)}%` }]} />
           </View>
+          <Text style={styles.summaryMeals}>
+            {mealProgress.completed}/{mealProgress.total} meals marked done · live from food diary
+          </Text>
           {country ? (
             <Text style={styles.summaryCountry}>
               {country.flag} Meals tuned for {country.name}
@@ -60,9 +73,9 @@ export default function PlansScreen() {
               <Text style={styles.planTitle}>Food diary</Text>
               <Text style={styles.planSub}>
                 {aiDietMeta?.countryName
-                  ? `${aiDietMeta.countryName} AI meals · ${aiDietMeta.calorieTarget} kcal`
+                  ? `${aiDietMeta.countryName} meals · ${calorieTarget} kcal/day`
                   : plan
-                    ? 'Tap for country-specific AI meals'
+                    ? 'Tap for country-specific meals'
                     : 'Complete body metrics first'}
               </Text>
             </View>
@@ -79,7 +92,7 @@ export default function PlansScreen() {
             </View>
             <View style={styles.planInfo}>
               <Text style={styles.planTitle}>Exercise log</Text>
-              <Text style={styles.planSub}>ML workout · {plan?.workout.exercises.length ?? 6} exercises</Text>
+              <Text style={styles.planSub}>Workout · {plan?.workout.exercises.length ?? 6} exercises</Text>
             </View>
             <View style={styles.chevronBox}>
               <Ionicons name="chevron-forward" size={20} color={theme.colors.primary} />
@@ -113,6 +126,7 @@ const styles = StyleSheet.create({
   },
   summaryFill: { height: '100%', backgroundColor: '#fff', borderRadius: 5 },
   summaryCountry: { color: 'rgba(255,255,255,0.9)', fontSize: RF(13), marginTop: RS(12), fontWeight: '600' },
+  summaryMeals: { color: 'rgba(255,255,255,0.85)', fontSize: RF(12), marginTop: RS(8), fontWeight: '600' },
   planCard: {
     flexDirection: 'row',
     alignItems: 'center',

@@ -3,7 +3,6 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import {
-  ActivityIndicator,
   Alert,
   Pressable,
   StyleSheet,
@@ -18,20 +17,22 @@ import { CountryPicker } from '../src/components/ui/CountryPicker';
 import { PremiumCard } from '../src/components/ui/PremiumCard';
 import { ProgressRing } from '../src/components/ui/ProgressRing';
 import { SectionHeader } from '../src/components/ui/SectionHeader';
-import { useUser, FitnessGoal, YesNo } from '../src/context/UserContext';
+import { useUser, FitnessGoal, YesNo, type DietBudget } from '../src/context/UserContext';
 import { DEFAULT_COUNTRY_CODE, getCountryByCode } from '../src/data/countries';
 import {
   fetchWorkoutRecommendation,
   generateDiet,
+  isNetworkError,
   updateProfile as saveProfileApi,
   ActivityLevel,
   FitnessTypePreference,
   getToken,
 } from '../src/services/api';
 import { profileToDietPayload, dietCacheKeyFromProfile } from '../src/services/dietMetrics';
+import { AI_DIET_UNAVAILABLE_MESSAGE, isAiGeneratedDietSource } from '../src/utils/dietAi';
 import { GenerationLoader } from '../src/components/premium';
 import { AppHeader } from '../src/components/ui/AppHeader';
-import { normalizeGeneratedDiet } from '../src/utils/dietHelpers';
+import type { GeneratedDiet } from '../src/services/api';
 import { theme } from '../src/theme';
 import { RF, RS } from '../src/theme/responsive';
 
@@ -81,6 +82,12 @@ function ToggleRow({
   );
 }
 
+const budgetLevels: { key: DietBudget; label: string; sub: string }[] = [
+  { key: 'low', label: 'Low', sub: 'Economical meals' },
+  { key: 'medium', label: 'Medium', sub: 'Balanced cost' },
+  { key: 'high', label: 'High', sub: 'Premium choices' },
+];
+
 export default function InputMetricsScreen() {
   const router = useRouter();
   const { profile, updateProfile, setPlan, setAiDiet } = useUser();
@@ -96,7 +103,9 @@ export default function InputMetricsScreen() {
   const [activityLevel, setActivityLevel] = useState<ActivityLevel>(profile.activityLevel);
   const [fitnessPref, setFitnessPref] = useState<FitnessTypePreference>(profile.fitnessTypePreference);
   const [countryCode, setCountryCode] = useState(profile.countryCode || DEFAULT_COUNTRY_CODE);
+  const [dietBudget, setDietBudget] = useState<DietBudget>(profile.dietBudget || 'medium');
   const [loading, setLoading] = useState(false);
+  const [loadingStage, setLoadingStage] = useState<'workout' | 'diet' | 'saving' | null>(null);
 
   const country = getCountryByCode(countryCode);
   const bmi =
@@ -107,12 +116,20 @@ export default function InputMetricsScreen() {
 
   const submit = async () => {
     if (!country) {
-      Alert.alert('Select country', 'Choose your country so AI can suggest local meals.');
+      Alert.alert('Select country', 'Choose your country for localized meal suggestions.');
       return;
     }
+    const ageNum = parseInt(age, 10);
+    const heightNum = parseFloat(height);
+    const weightNum = parseFloat(weight);
+    if (!name.trim() || !ageNum || !heightNum || !weightNum) {
+      Alert.alert('Missing metrics', 'Enter your name, age, height (cm), and weight (kg).');
+      return;
+    }
+
     const nextProfile = {
       ...profile,
-      name,
+      name: name.trim(),
       age,
       height,
       weight,
@@ -125,28 +142,30 @@ export default function InputMetricsScreen() {
       fitnessTypePreference: fitnessPref,
       countryCode: country.code,
       countryName: country.name,
+      dietBudget,
       bmi,
       bmiLevel,
     };
     updateProfile(nextProfile);
 
     setLoading(true);
+    setLoadingStage('workout');
     try {
       const result = await fetchWorkoutRecommendation({
         sex: gender,
-        age: parseInt(age, 10),
-        height: parseFloat(height),
-        weight: parseFloat(weight),
+        age: ageNum,
+        height: heightNum,
+        weight: weightNum,
         goal,
         hypertension,
         diabetes,
         activityLevel,
         fitnessTypePreference: fitnessPref,
-        targetWeight: parseFloat(targetWeight) || parseFloat(weight),
+        targetWeight: parseFloat(targetWeight) || weightNum,
       });
       setPlan(result);
 
-      let savedDiet: ReturnType<typeof normalizeGeneratedDiet> = null;
+      let savedDiet: GeneratedDiet | null = null;
       let savedDietMeta: {
         source: string;
         goal: string;
@@ -155,10 +174,17 @@ export default function InputMetricsScreen() {
         cacheKey: string;
       } | null = null;
 
+      setLoadingStage('diet');
       try {
-        const dietRes = await generateDiet(true, profileToDietPayload(nextProfile));
-        const diet = normalizeGeneratedDiet(dietRes.diet) ?? dietRes.diet;
-        savedDiet = diet;
+        const dietRes = await generateDiet(
+          false,
+          profileToDietPayload(nextProfile),
+          result.workoutWeek ?? null,
+        );
+        savedDiet = dietRes.diet;
+        if (!isAiGeneratedDietSource(dietRes.source)) {
+          throw new Error(AI_DIET_UNAVAILABLE_MESSAGE);
+        }
         savedDietMeta = {
           source: dietRes.source,
           goal: dietRes.goal || goal,
@@ -166,29 +192,51 @@ export default function InputMetricsScreen() {
           countryName: country.name,
           cacheKey: dietCacheKeyFromProfile(nextProfile),
         };
-        setAiDiet(diet, savedDietMeta);
+        await setAiDiet(savedDiet, savedDietMeta);
       } catch (dietErr) {
-        Alert.alert(
-          'Workout plan ready',
-          `AI meals for ${country.name} will load in Food diary.\n\n${(dietErr as Error).message}`,
-        );
+        Alert.alert('Diet unavailable', AI_DIET_UNAVAILABLE_MESSAGE);
       }
 
+      setLoadingStage('saving');
       if (getToken()) {
-        await saveProfileApi({
-          profile: profileToDietPayload(nextProfile),
-          plan: result,
-          ...(savedDiet ? { aiDiet: savedDiet, aiDietMeta: savedDietMeta } : {}),
-        });
+        try {
+          await saveProfileApi({
+            profile: profileToDietPayload(nextProfile),
+            plan: result,
+            ...(savedDiet ? { aiDiet: savedDiet, aiDietMeta: savedDietMeta } : {}),
+          });
+        } catch (saveErr) {
+          console.warn('[input-metrics] profile save failed:', (saveErr as Error).message);
+        }
       }
+
       router.replace('/(tabs)');
     } catch (e) {
-      Alert.alert(
-        'Could not reach server',
-        (e as Error).message + '\n\nStart backend: cd backend && npm run restart',
-      );
+      const err = e as Error & {
+        friendlyMessage?: string;
+        fixSuggestion?: string;
+        status?: number;
+        code?: string;
+        offline?: boolean;
+      };
+      if (err.status === 422 || err.code === 'PLAN_VALIDATION_FAILED') {
+        Alert.alert(
+          'Could not generate plan',
+          [err.friendlyMessage || err.message, err.fixSuggestion].filter(Boolean).join('\n\n'),
+        );
+        return;
+      }
+      if (err.offline || isNetworkError(e)) {
+        Alert.alert(
+          'Connection problem',
+          'Unable to reach NutriFlex right now. Check your internet and try again.',
+        );
+        return;
+      }
+      Alert.alert('Could not generate plan', err.message);
     } finally {
       setLoading(false);
+      setLoadingStage(null);
     }
   };
 
@@ -208,7 +256,7 @@ export default function InputMetricsScreen() {
           </View>
           <Text style={styles.heroTitle}>Build your profile</Text>
           <Text style={styles.heroSub}>
-            Industrial-grade personalization — ML workouts + AI meals for your country
+            Personalized workouts and meals tailored to your country and goals
           </Text>
           <View style={styles.stepRow}>
             {['Metrics', 'Country', 'Goals'].map((s, i) => (
@@ -226,13 +274,40 @@ export default function InputMetricsScreen() {
           <SectionHeader
             icon="globe-outline"
             title="Country & cuisine"
-            subtitle="AI Food diary uses local dishes from your region"
+            subtitle="Meal plans use dishes from your region"
             color={theme.colors.accent}
           />
           <CountryPicker
             value={countryCode}
             onChange={(c) => setCountryCode(c.code)}
           />
+        </PremiumCard>
+
+        <PremiumCard variant="elevated" style={styles.card}>
+          <SectionHeader
+            icon="wallet-outline"
+            title="Diet budget"
+            subtitle="Meals matched to your spending level"
+            color={theme.colors.secondary}
+          />
+          <View style={styles.chipRow}>
+            {budgetLevels.map((b) => (
+              <Pressable
+                key={b.key}
+                style={[styles.chip, dietBudget === b.key && styles.chipOn]}
+                onPress={() => setDietBudget(b.key)}
+              >
+                <Text style={[styles.chipText, dietBudget === b.key && styles.chipTextOn]}>{b.label}</Text>
+              </Pressable>
+            ))}
+          </View>
+          <Text style={styles.budgetHint}>
+            {dietBudget === 'low'
+              ? 'Economical local ingredients and street-food style meals'
+              : dietBudget === 'high'
+                ? 'Premium proteins and restaurant-quality dishes'
+                : 'Balanced home-cooked meals at moderate cost'}
+          </Text>
         </PremiumCard>
 
         <PremiumCard variant="elevated" style={styles.card}>
@@ -371,8 +446,16 @@ export default function InputMetricsScreen() {
 
         {loading ? (
           <GenerationLoader
-            variant="diet"
-            title={`Building ${country?.flag ?? ''} ${country?.name ?? ''} plan`}
+            variant={loadingStage === 'workout' ? 'workout' : 'diet'}
+            title={
+              loadingStage === 'workout'
+                ? 'Building your workout plan…'
+                : loadingStage === 'diet'
+                  ? `Building ${country?.flag ?? ''} ${country?.name ?? ''} meals…`
+                  : loadingStage === 'saving'
+                    ? 'Saving your profile…'
+                    : `Building ${country?.flag ?? ''} ${country?.name ?? ''} plan`
+            }
           />
         ) : (
           <GradientButton title="Generate my plan" icon="flash" onPress={submit} />
@@ -468,6 +551,7 @@ const styles = StyleSheet.create({
   chipOn: { backgroundColor: theme.colors.primary, borderColor: theme.colors.primary },
   chipText: { fontSize: 13, fontWeight: '600', color: theme.colors.textSecondary },
   chipTextOn: { color: '#fff' },
+  budgetHint: { fontSize: RF(12), color: theme.colors.textMuted, marginTop: RS(10), lineHeight: RF(18) },
   goalRow: { flexDirection: 'row', gap: 10 },
   goalBtn: {
     flex: 1,

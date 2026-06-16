@@ -20,6 +20,7 @@ import { GradientButton } from '../../src/components/GradientButton';
 import { PremiumCard } from '../../src/components/ui/PremiumCard';
 import { SectionHeader } from '../../src/components/ui/SectionHeader';
 import { GenerationLoader, PremiumImage, WeightTrendChart, WorkoutWeekProgressChart } from '../../src/components/premium';
+import { PremiumGate } from '../../src/components/PremiumGate';
 import { PREMIUM_IMAGES } from '../../src/data/premiumImages';
 import { useUser } from '../../src/context/UserContext';
 import { getProgressSummary, saveProgressEntry, getToken } from '../../src/services/api';
@@ -92,23 +93,28 @@ export default function TrackProgressScreen() {
   );
 
   const weightEntries = useMemo(
-    () => allEntries.filter((e) => e.type !== 'workout').sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime()),
+    () => allEntries.filter((e) => e.type !== 'workout' && e.type !== 'water').sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime()),
     [allEntries],
   );
 
   const displayWeight = useMemo(() => {
-    if (weightEntries.length) return weightEntries[weightEntries.length - 1].weight;
+    if (weightEntries.length) {
+      const latest = weightEntries[weightEntries.length - 1]?.weight;
+      if (latest != null) return latest;
+    }
     return parseFloat(profile.weight) || 0;
   }, [weightEntries, profile.weight]);
 
   const change = useMemo(() => {
     if (weightEntries.length > 1) {
-      const first = weightEntries[0]?.weight ?? displayWeight;
-      const last = weightEntries[weightEntries.length - 1]?.weight ?? displayWeight;
-      return Math.round((last - first) * 10) / 10;
+      const first = weightEntries[0]?.weight;
+      const last = weightEntries[weightEntries.length - 1]?.weight;
+      if (first != null && last != null) {
+        return Math.round((last - first) * 10) / 10;
+      }
     }
     return summary?.changeKg ?? 0;
-  }, [weightEntries, displayWeight, summary?.changeKg]);
+  }, [weightEntries, summary?.changeKg]);
 
   const weekDays = useMemo(() => getWorkoutWeekProgress(plan), [plan]);
   const weekSummary = useMemo(() => getWeekCompletionSummary(weekDays), [weekDays]);
@@ -196,13 +202,15 @@ export default function TrackProgressScreen() {
           title="Weekly workout progress"
           subtitle="Mon–Sun · animated as you complete each day"
         />
-        <PremiumCard style={styles.chart}>
-          <WorkoutWeekProgressChart
-            days={weekDays}
-            weekPercent={weekSummary.weekPercent}
-            daysFullyDone={weekSummary.daysFullyDone}
-          />
-        </PremiumCard>
+        <PremiumGate featureId="detailed_analytics" title="Detailed analytics & insights">
+          <PremiumCard style={styles.chart}>
+            <WorkoutWeekProgressChart
+              days={weekDays}
+              weekPercent={weekSummary.weekPercent}
+              daysFullyDone={weekSummary.daysFullyDone}
+            />
+          </PremiumCard>
+        </PremiumGate>
 
         {weekDays.some((d) => d.completed > 0) ? (
           <>
@@ -239,20 +247,25 @@ export default function TrackProgressScreen() {
         ) : null}
 
         <SectionHeader icon="analytics-outline" title="Weight chart" subtitle="Recent weigh-ins" />
-        <PremiumCard style={styles.chart}>
-          <WeightTrendChart
-            points={(weightEntries.length
-              ? weightEntries.slice(-7).map((e, i) => ({
-                  label: ['M', 'T', 'W', 'T', 'F', 'S', 'S'][i] ?? `${i + 1}`,
-                  value: e.weight,
-                }))
-              : [displayWeight].map((v, i) => ({
-                  label: ['M', 'T', 'W', 'T', 'F', 'S', 'S'][i] ?? `${i + 1}`,
-                  value: v,
-                })))}
-            goal={parseFloat(profile.targetWeight) || undefined}
-          />
-        </PremiumCard>
+        <PremiumGate featureId="detailed_analytics" title="Detailed analytics & insights">
+          <PremiumCard style={styles.chart}>
+            <WeightTrendChart
+              points={(weightEntries.length
+                ? weightEntries
+                    .filter((e) => e.weight != null)
+                    .slice(-7)
+                    .map((e, i) => ({
+                      label: ['M', 'T', 'W', 'T', 'F', 'S', 'S'][i] ?? `${i + 1}`,
+                      value: e.weight as number,
+                    }))
+                : [displayWeight].map((v, i) => ({
+                    label: ['M', 'T', 'W', 'T', 'F', 'S', 'S'][i] ?? `${i + 1}`,
+                    value: v,
+                  })))}
+              goal={parseFloat(profile.targetWeight) || undefined}
+            />
+          </PremiumCard>
+        </PremiumGate>
 
         <SectionHeader icon="time-outline" title="Activity history" subtitle="Workouts & weigh-ins" />
 

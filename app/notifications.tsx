@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
-  Pressable,
   StyleSheet,
   Switch,
   Text,
@@ -16,8 +15,6 @@ import { AppHeader } from '../src/components/ui/AppHeader';
 import { PremiumCard } from '../src/components/ui/PremiumCard';
 import {
   getNotificationPrefs,
-  getNotificationPushStatus,
-  sendTestCloudPush,
   updateNotificationPrefs,
   getToken,
 } from '../src/services/api';
@@ -31,37 +28,35 @@ const items = [
   { key: 'workout' as const, label: 'Workout reminders', icon: 'barbell', color: theme.colors.primary },
   { key: 'meal' as const, label: 'Meal reminders', icon: 'restaurant', color: theme.colors.accent },
   { key: 'progress' as const, label: 'Weekly progress', icon: 'trending-up', color: theme.colors.secondary },
-  { key: 'ai' as const, label: 'AI fitness tips', icon: 'sparkles', color: '#8B5CF6' },
+  { key: 'ai' as const, label: 'Fitness tips', icon: 'sparkles', color: '#8B5CF6' },
 ];
 
 export default function NotificationsScreen() {
   const [toggles, setToggles] = useState<NotificationPrefs>({ workout: true, meal: true, progress: true, ai: false });
   const [loading, setLoading] = useState(true);
-  const [cloudStatus, setCloudStatus] = useState<string>('');
-  const [testing, setTesting] = useState(false);
+  const [pushStatus, setPushStatus] = useState('');
 
   useEffect(() => {
     if (!getToken()) {
       setLoading(false);
-      setCloudStatus('Sign in to enable Firebase cloud push');
+      setPushStatus('Sign in to enable push notifications on this device.');
       return;
     }
     (async () => {
       try {
-        const [prefsRes, statusRes, reg] = await Promise.all([
+        const [prefsRes, reg] = await Promise.all([
           getNotificationPrefs(),
-          getNotificationPushStatus().catch(() => null),
           registerCloudPushToken(),
         ]);
         setToggles(prefsRes.prefs);
         await applyNotificationPrefs(prefsRes.prefs);
-        const fcm = statusRes?.fcmConfigured ? 'FCM server ready' : 'FCM key pending on backend';
-        const tok = reg.provider
-          ? `${reg.provider.toUpperCase()} token registered`
-          : 'Allow notifications to register token';
-        setCloudStatus(`${fcm} · ${tok}`);
+        setPushStatus(
+          reg.provider
+            ? 'Push notifications are enabled on this device.'
+            : 'Allow notifications in your device settings to receive reminders.',
+        );
       } catch {
-        setCloudStatus('Could not sync cloud push');
+        setPushStatus('Could not update notification settings.');
       } finally {
         setLoading(false);
       }
@@ -102,34 +97,18 @@ export default function NotificationsScreen() {
           ))}
         </PremiumCard>
         <PremiumCard style={styles.timeCard}>
-          <Text style={styles.timeTitle}>Default reminder</Text>
+          <Text style={styles.timeTitle}>Default reminder times</Text>
           <Text style={styles.timeVal}>
             {toggles.morningTime || '07:00'} · {toggles.eveningTime || '18:00'}
           </Text>
         </PremiumCard>
 
-        <PremiumCard style={styles.cloudCard}>
-          <Text style={styles.cloudTitle}>Firebase cloud push</Text>
-          <Text style={styles.cloudSub}>{cloudStatus || 'Checking…'}</Text>
-          <Pressable
-            style={styles.testBtn}
-            disabled={testing || !getToken()}
-            onPress={async () => {
-              setTesting(true);
-              try {
-                await registerCloudPushToken();
-                const res = await sendTestCloudPush();
-                Alert.alert('Cloud push sent', `Delivered to ${res.sent} device(s) from your backend.`);
-              } catch (e) {
-                Alert.alert('Cloud push failed', (e as Error).message);
-              } finally {
-                setTesting(false);
-              }
-            }}
-          >
-            <Text style={styles.testBtnText}>{testing ? 'Sending…' : 'Send test cloud push'}</Text>
-          </Pressable>
-        </PremiumCard>
+        {pushStatus ? (
+          <PremiumCard style={styles.statusCard}>
+            <Text style={styles.statusTitle}>Device status</Text>
+            <Text style={styles.statusSub}>{pushStatus}</Text>
+          </PremiumCard>
+        ) : null}
       </ScreenScroll>
       <BottomTabBar />
     </ScreenBackground>
@@ -150,15 +129,7 @@ const styles = StyleSheet.create({
   timeCard: { marginTop: theme.spacing.md },
   timeTitle: { fontSize: RF(14), color: theme.colors.textSecondary },
   timeVal: { fontSize: RF(22), fontWeight: '800', color: theme.colors.primary, marginTop: RS(8) },
-  cloudCard: { marginTop: theme.spacing.md },
-  cloudTitle: { fontSize: RF(16), fontWeight: '800', color: theme.colors.text },
-  cloudSub: { fontSize: RF(12), color: theme.colors.textMuted, marginTop: RS(6), lineHeight: RF(18) },
-  testBtn: {
-    marginTop: RS(12),
-    backgroundColor: theme.colors.primary,
-    paddingVertical: RS(12),
-    borderRadius: theme.radius.md,
-    alignItems: 'center',
-  },
-  testBtnText: { color: '#fff', fontWeight: '800', fontSize: RF(14) },
+  statusCard: { marginTop: theme.spacing.md },
+  statusTitle: { fontSize: RF(16), fontWeight: '800', color: theme.colors.text },
+  statusSub: { fontSize: RF(13), color: theme.colors.textMuted, marginTop: RS(6), lineHeight: RF(20) },
 });

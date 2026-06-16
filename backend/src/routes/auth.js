@@ -6,7 +6,6 @@ import { comparePassword, hashPassword, isValidEmail } from '../services/otpServ
 import {
   sendOtp,
   verifyOtpHandler,
-  registerDirect,
   forgotPassword,
   resetPasswordHandler,
   resendResetOtp,
@@ -31,7 +30,18 @@ async function runController(handler, body) {
 
 router.use(requireMongo);
 
-router.post('/register', registerDirect);
+router.post('/register', async (req, res) => {
+  const { code, body } = await runController(sendOtp, { ...req.body, action: 'signup' });
+  if (!body.success) return res.status(code).json({ error: body.error });
+  return res.json({
+    requiresVerification: true,
+    message: body.message,
+    email: body.data.email,
+    emailConfigured: body.data.emailConfigured,
+    ...(body.data.devCode ? { devCode: body.data.devCode } : {}),
+    ...(body.data.deliveryNote ? { deliveryNote: body.data.deliveryNote } : {}),
+  });
+});
 
 router.post('/register/verify', async (req, res) => {
   const { code, body } = await runController(verifyOtpHandler, {
@@ -44,6 +54,7 @@ router.post('/register/verify', async (req, res) => {
     token: body.data.token,
     user: body.data.user,
     message: body.message,
+    ...(body.data.devCode ? { devCode: body.data.devCode } : {}),
   });
 });
 
@@ -55,6 +66,8 @@ router.post('/login', async (req, res) => {
     message: body.message,
     email: body.data.email,
     emailConfigured: body.data.emailConfigured,
+    ...(body.data.devCode ? { devCode: body.data.devCode } : {}),
+    ...(body.data.deliveryNote ? { deliveryNote: body.data.deliveryNote } : {}),
   });
 });
 

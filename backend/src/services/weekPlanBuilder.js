@@ -1,4 +1,12 @@
+import { cleanExerciseName } from '../utils/exerciseMediaLookup.js';
+
 const DAY_NAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+
+function formatExerciseName(name) {
+  const cleaned = cleanExerciseName(name);
+  if (!cleaned) return 'Exercise';
+  return cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+}
 
 function parseExercises(exerciseStr, fitnessType) {
   const raw = exerciseStr
@@ -10,7 +18,7 @@ function parseExercises(exerciseStr, fitnessType) {
   const isCardio = fitnessType === 'Cardio Fitness';
   return raw.map((name, i) => ({
     id: i + 1,
-    name: name.charAt(0).toUpperCase() + name.slice(1),
+    name: formatExerciseName(name),
     sets: isCardio ? '1 session' : '4 sets',
     reps: isCardio ? '20-30 min' : '8-12',
     level: 'Beginner',

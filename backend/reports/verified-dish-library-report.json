@@ -1,0 +1,4752 @@
+{
+  "generatedAt": "2026-06-15T00:18:05.093Z",
+  "totalVerifiedDishes": 235,
+  "totalGeneratedDishes": 235,
+  "dishesWithMedia": 235,
+  "coveragePercent": 100,
+  "strictUniqueness": {
+    "pass": true,
+    "uniqueImageUrls": 235,
+    "uniqueYoutubeIds": 235,
+    "duplicateImageGroups": 0,
+    "duplicateYoutubeGroups": 0
+  },
+  "beforeFix": {
+    "duplicateImageGroupCount": 39,
+    "duplicateYoutubeGroupCount": 35,
+    "dishesWithDuplicateImage": 214,
+    "dishesWithDuplicateYoutube": 214
+  },
+  "mediaPoolSize": 556,
+  "countries": [
+    "PK",
+    "IN",
+    "US",
+    "GB",
+    "CA",
+    "AU",
+    "BE"
+  ],
+  "budgets": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "assignments": [
+    {
+      "id": "almonds",
+      "canonicalName": "Almonds",
+      "youtubeVideoId": "5qeQLGGeYBQ",
+      "imageUrl": "https://img.youtube.com/vi/5qeQLGGeYBQ/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    },
+    {
+      "id": "apple-slices-with-almonds",
+      "canonicalName": "Apple slices with almonds",
+      "youtubeVideoId": "zQMxBljUJ-I",
+      "imageUrl": "https://img.youtube.com/vi/zQMxBljUJ-I/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "apple-strudel",
+      "canonicalName": "Apple strudel (small)",
+      "youtubeVideoId": "uzc2xfnk6wo",
+      "imageUrl": "https://img.youtube.com/vi/uzc2xfnk6wo/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.85
+    },
+    {
+      "id": "apple-with-almond-butter",
+      "canonicalName": "Apple with almond butter",
+      "youtubeVideoId": "j1_05wNTUYY",
+      "imageUrl": "https://img.youtube.com/vi/j1_05wNTUYY/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "apple-with-peanut-butter",
+      "canonicalName": "Apple with peanut butter",
+      "youtubeVideoId": "qXPhVYpQLPA",
+      "imageUrl": "https://img.youtube.com/vi/qXPhVYpQLPA/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "artisan-cheese-plate",
+      "canonicalName": "Artisan cheese plate",
+      "youtubeVideoId": "UphcO5hC9rU",
+      "imageUrl": "https://img.youtube.com/vi/UphcO5hC9rU/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.85
+    },
+    {
+      "id": "avocado-toast",
+      "canonicalName": "Avocado toast",
+      "youtubeVideoId": "fbr4oagI7Ak",
+      "imageUrl": "https://img.youtube.com/vi/fbr4oagI7Ak/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.85
+    },
+    {
+      "id": "avocado-toast-with-egg",
+      "canonicalName": "Avocado toast with egg",
+      "youtubeVideoId": "EhEM2AQSaLU",
+      "imageUrl": "https://img.youtube.com/vi/EhEM2AQSaLU/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "avocado-toast-with-poached-eggs",
+      "canonicalName": "Avocado toast with poached eggs",
+      "youtubeVideoId": "cl4YH8wblRs",
+      "imageUrl": "https://img.youtube.com/vi/cl4YH8wblRs/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "bagel-with-cream-cheese-eggs",
+      "canonicalName": "Bagel with cream cheese & eggs",
+      "youtubeVideoId": "AbJNVnkndS4",
+      "imageUrl": "https://img.youtube.com/vi/AbJNVnkndS4/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "bagel-with-lox-cream-cheese",
+      "canonicalName": "Bagel with lox & cream cheese",
+      "youtubeVideoId": "LxDInxt9164",
+      "imageUrl": "https://img.youtube.com/vi/LxDInxt9164/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.45
+    },
+    {
+      "id": "baguette-with-butter-jam",
+      "canonicalName": "Baguette with butter & jam",
+      "youtubeVideoId": "PfAjfn5dYHE",
+      "imageUrl": "https://img.youtube.com/vi/PfAjfn5dYHE/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "baked-chicken-with-rice-beans",
+      "canonicalName": "Baked chicken with rice & beans",
+      "youtubeVideoId": "RKNogWbAivY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wyxwsp1486976797.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.05
+    },
+    {
+      "id": "baked-chicken-with-roasted-carrots",
+      "canonicalName": "Baked chicken with roasted carrots",
+      "youtubeVideoId": "o8tz2BOltTg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.25
+    },
+    {
+      "id": "baked-cod-with-vegetables",
+      "canonicalName": "Baked cod with vegetables",
+      "youtubeVideoId": "WlosNFMCnE4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1548773377.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "baked-fish-with-roasted-vegetables",
+      "canonicalName": "Baked fish with roasted vegetables",
+      "youtubeVideoId": "5znyXc_D_gk",
+      "imageUrl": "https://img.youtube.com/vi/5znyXc_D_gk/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "baked-salmon-with-broccoli",
+      "canonicalName": "Baked salmon with broccoli",
+      "youtubeVideoId": "RhUxdkYIHPY",
+      "imageUrl": "https://img.youtube.com/vi/RhUxdkYIHPY/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "baked-white-fish-with-steamed-vegetables",
+      "canonicalName": "Baked white fish with steamed vegetables",
+      "youtubeVideoId": "FXtCris37nE",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.517
+    },
+    {
+      "id": "bbq-chicken-with-coleslaw",
+      "canonicalName": "BBQ chicken with coleslaw",
+      "youtubeVideoId": "IO0issT0Rmc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uuxwvq1483908761.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "bbq-ribs-with-cornbread",
+      "canonicalName": "BBQ ribs with cornbread",
+      "youtubeVideoId": "3duuGV-D3Wo",
+      "imageUrl": "https://img.youtube.com/vi/3duuGV-D3Wo/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "beef-burrito-bowl-with-rice-beans",
+      "canonicalName": "Beef burrito bowl with rice & beans",
+      "youtubeVideoId": "N4EdUt0Ou48",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uwyvup1618347944.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "beef-goulash-with-dumplings",
+      "canonicalName": "Beef goulash with dumplings",
+      "youtubeVideoId": "pbut8MlmjGk",
+      "imageUrl": "https://img.youtube.com/vi/pbut8MlmjGk/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "beef-stew-with-salad",
+      "canonicalName": "Beef stew (lean) with salad",
+      "youtubeVideoId": "6NgheY-r5t0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "beef-stew-with-bread",
+      "canonicalName": "Beef stew with bread",
+      "youtubeVideoId": "kYH2qJXnSMo",
+      "imageUrl": "https://img.youtube.com/vi/kYH2qJXnSMo/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "beef-stir-fry-with-noodles",
+      "canonicalName": "Beef stir-fry with noodles",
+      "youtubeVideoId": "BBABeZjlRM8",
+      "imageUrl": "https://img.youtube.com/vi/BBABeZjlRM8/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.45
+    },
+    {
+      "id": "besan-cheela-with-mint-chutney",
+      "canonicalName": "Besan cheela with mint chutney",
+      "youtubeVideoId": "NZcWedPKysk",
+      "imageUrl": "https://img.youtube.com/vi/NZcWedPKysk/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "boiled-eggs-with-rye-bread",
+      "canonicalName": "Boiled eggs with rye bread",
+      "youtubeVideoId": "yIwrVipTwmM",
+      "imageUrl": "https://img.youtube.com/vi/yIwrVipTwmM/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.55
+    },
+    {
+      "id": "boiled-eggs-with-toast",
+      "canonicalName": "Boiled eggs with toast",
+      "youtubeVideoId": "G1GrYLiiFF4",
+      "imageUrl": "https://img.youtube.com/vi/G1GrYLiiFF4/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "boiled-eggs-with-whole-wheat-roti",
+      "canonicalName": "Boiled eggs with whole-wheat roti",
+      "youtubeVideoId": "ZjByqaFM2yI",
+      "imageUrl": "https://img.youtube.com/vi/ZjByqaFM2yI/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.517
+    },
+    {
+      "id": "burrito-bowl",
+      "canonicalName": "Burrito bowl (light rice)",
+      "youtubeVideoId": "ptkNY3lUvCM",
+      "imageUrl": "https://img.youtube.com/vi/ptkNY3lUvCM/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    },
+    {
+      "id": "butter-chicken-with-chapati",
+      "canonicalName": "Butter chicken with chapati",
+      "youtubeVideoId": "iJUdcbCoIcA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "butter-chicken-with-jeera-rice",
+      "canonicalName": "Butter chicken with jeera rice",
+      "youtubeVideoId": "qfchrS2D_v4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
+      "source": "themealdb",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "butter-chicken-with-naan",
+      "canonicalName": "Butter chicken with naan",
+      "youtubeVideoId": "4MpYuaJsvRw",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wuwqxu1468825763.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "buttermilk",
+      "canonicalName": "Buttermilk (chaas)",
+      "youtubeVideoId": "J4D855Q9-jg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qrtpyw1663908004.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    },
+    {
+      "id": "caesar-salad-with-grilled-chicken",
+      "canonicalName": "Caesar salad with grilled chicken",
+      "youtubeVideoId": "9j2qftITN-Y",
+      "imageUrl": "https://img.youtube.com/vi/9j2qftITN-Y/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.55
+    },
+    {
+      "id": "carrot-sticks-with-hummus",
+      "canonicalName": "Carrot sticks with hummus",
+      "youtubeVideoId": "ZOZ2qkcfWe0",
+      "imageUrl": "https://img.youtube.com/vi/ZOZ2qkcfWe0/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "chana-masala-with-1-chapati",
+      "canonicalName": "Chana masala with 1 chapati",
+      "youtubeVideoId": "EL9X-P98m2Q",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vyjbop2585905011.jpg",
+      "source": "meal-map",
+      "relevanceScore": 1.35
+    },
+    {
+      "id": "chana-masala-with-roti",
+      "canonicalName": "Chana masala with roti",
+      "youtubeVideoId": "YEGuTbpJckM",
+      "imageUrl": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "chana-masala-with-salad",
+      "canonicalName": "Chana masala with salad",
+      "youtubeVideoId": "TcEqD0c_Qfo",
+      "imageUrl": "https://img.youtube.com/vi/TcEqD0c_Qfo/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "cheese-crackers",
+      "canonicalName": "Cheese & crackers",
+      "youtubeVideoId": "UhQPwO4uymo",
+      "imageUrl": "https://img.youtube.com/vi/UhQPwO4uymo/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.683
+    },
+    {
+      "id": "cheese-slice",
+      "canonicalName": "Cheese slice",
+      "youtubeVideoId": "JE8crtueXs8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/advant4081683107558.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    },
+    {
+      "id": "cheeseburger-with-sweet-potato-fries",
+      "canonicalName": "Cheeseburger with sweet potato fries",
+      "youtubeVideoId": "bvrUPtEs_Uk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/de0sns1779555283.jpg",
+      "source": "themealdb",
+      "relevanceScore": 0.4
+    },
+    {
+      "id": "cheesecake-slice",
+      "canonicalName": "Cheesecake slice",
+      "youtubeVideoId": "T4YB1996guA",
+      "imageUrl": "https://img.youtube.com/vi/T4YB1996guA/hqdefault.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    },
+    {
+      "id": "chicken-alfredo-pasta",
+      "canonicalName": "Chicken alfredo pasta",
+      "youtubeVideoId": "-gF8d-fitkU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "chicken-biryani-with-raita",
+      "canonicalName": "Chicken biryani with raita",
+      "youtubeVideoId": "r7SYVSG5nxo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "chicken-biryani-with-seekh-kebab",
+      "canonicalName": "Chicken biryani with seekh kebab",
+      "youtubeVideoId": "p3u8eiy3yHI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg",
+      "source": "themealdb",
+      "relevanceScore": 0.4
+    },
+    {
+      "id": "chicken-caesar-salad",
+      "canonicalName": "Chicken Caesar salad (light dressing)",
+      "youtubeVideoId": "behSkhzKpHI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/pk8wtn1763758591.jpg",
+      "source": "themealdb",
+      "relevanceScore": 0.667
+    },
+    {
+      "id": "chicken-karahi-with-roti",
+      "canonicalName": "Chicken karahi with roti",
+      "youtubeVideoId": "kkrRFWN4LG4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    },
+    {
+      "id": "chicken-karahi-with-salad",
+      "canonicalName": "Chicken karahi with salad (minimal oil)",
+      "youtubeVideoId": "akcrkXYr61M",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/k29viq1585565980.jpg",
+      "source": "themealdb",
+      "relevanceScore": 0.5
+    },
+    {
+      "id": "chicken-piccata-with-vegetables",
+      "canonicalName": "Chicken piccata with vegetables",
+      "youtubeVideoId": "xvPR2Tfw5k0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/urspx51514836784.jpg",
+      "source": "meal-map",
+      "relevanceScore": 0.35
+    }
+  ],
+  "entries": [
+    {
+      "id": "almonds",
+      "canonicalName": "Almonds",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "5qeQLGGeYBQ",
+      "imageUrl": "https://img.youtube.com/vi/5qeQLGGeYBQ/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "apple-slices-with-almonds",
+      "canonicalName": "Apple slices with almonds",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "zQMxBljUJ-I",
+      "imageUrl": "https://img.youtube.com/vi/zQMxBljUJ-I/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "apple-strudel",
+      "canonicalName": "Apple strudel (small)",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "uzc2xfnk6wo",
+      "imageUrl": "https://img.youtube.com/vi/uzc2xfnk6wo/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "apple-with-almond-butter",
+      "canonicalName": "Apple with almond butter",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "j1_05wNTUYY",
+      "imageUrl": "https://img.youtube.com/vi/j1_05wNTUYY/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "apple-with-peanut-butter",
+      "canonicalName": "Apple with peanut butter",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "qXPhVYpQLPA",
+      "imageUrl": "https://img.youtube.com/vi/qXPhVYpQLPA/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "artisan-cheese-plate",
+      "canonicalName": "Artisan cheese plate",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "UphcO5hC9rU",
+      "imageUrl": "https://img.youtube.com/vi/UphcO5hC9rU/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "avocado-toast",
+      "canonicalName": "Avocado toast",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "fbr4oagI7Ak",
+      "imageUrl": "https://img.youtube.com/vi/fbr4oagI7Ak/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "avocado-toast-with-egg",
+      "canonicalName": "Avocado toast with egg",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "EhEM2AQSaLU",
+      "imageUrl": "https://img.youtube.com/vi/EhEM2AQSaLU/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "avocado-toast-with-poached-eggs",
+      "canonicalName": "Avocado toast with poached eggs",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "cl4YH8wblRs",
+      "imageUrl": "https://img.youtube.com/vi/cl4YH8wblRs/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "bagel-with-cream-cheese-eggs",
+      "canonicalName": "Bagel with cream cheese & eggs",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "AbJNVnkndS4",
+      "imageUrl": "https://img.youtube.com/vi/AbJNVnkndS4/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "bagel-with-lox-cream-cheese",
+      "canonicalName": "Bagel with lox & cream cheese",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "LxDInxt9164",
+      "imageUrl": "https://img.youtube.com/vi/LxDInxt9164/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baguette-with-butter-jam",
+      "canonicalName": "Baguette with butter & jam",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "PfAjfn5dYHE",
+      "imageUrl": "https://img.youtube.com/vi/PfAjfn5dYHE/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baked-chicken-with-rice-beans",
+      "canonicalName": "Baked chicken with rice & beans",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "RKNogWbAivY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wyxwsp1486976797.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baked-chicken-with-roasted-carrots",
+      "canonicalName": "Baked chicken with roasted carrots",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "o8tz2BOltTg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baked-cod-with-vegetables",
+      "canonicalName": "Baked cod with vegetables",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "WlosNFMCnE4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1548773377.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baked-fish-with-roasted-vegetables",
+      "canonicalName": "Baked fish with roasted vegetables",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "5znyXc_D_gk",
+      "imageUrl": "https://img.youtube.com/vi/5znyXc_D_gk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baked-salmon-with-broccoli",
+      "canonicalName": "Baked salmon with broccoli",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "RhUxdkYIHPY",
+      "imageUrl": "https://img.youtube.com/vi/RhUxdkYIHPY/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "baked-white-fish-with-steamed-vegetables",
+      "canonicalName": "Baked white fish with steamed vegetables",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "FXtCris37nE",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "bbq-chicken-with-coleslaw",
+      "canonicalName": "BBQ chicken with coleslaw",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "IO0issT0Rmc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uuxwvq1483908761.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "bbq-ribs-with-cornbread",
+      "canonicalName": "BBQ ribs with cornbread",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "3duuGV-D3Wo",
+      "imageUrl": "https://img.youtube.com/vi/3duuGV-D3Wo/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "beef-burrito-bowl-with-rice-beans",
+      "canonicalName": "Beef burrito bowl with rice & beans",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "N4EdUt0Ou48",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uwyvup1618347944.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "beef-goulash-with-dumplings",
+      "canonicalName": "Beef goulash with dumplings",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "pbut8MlmjGk",
+      "imageUrl": "https://img.youtube.com/vi/pbut8MlmjGk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "beef-stew-with-salad",
+      "canonicalName": "Beef stew (lean) with salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "6NgheY-r5t0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "beef-stew-with-bread",
+      "canonicalName": "Beef stew with bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "kYH2qJXnSMo",
+      "imageUrl": "https://img.youtube.com/vi/kYH2qJXnSMo/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "beef-stir-fry-with-noodles",
+      "canonicalName": "Beef stir-fry with noodles",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "BBABeZjlRM8",
+      "imageUrl": "https://img.youtube.com/vi/BBABeZjlRM8/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "besan-cheela-with-mint-chutney",
+      "canonicalName": "Besan cheela with mint chutney",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "NZcWedPKysk",
+      "imageUrl": "https://img.youtube.com/vi/NZcWedPKysk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "boiled-eggs-with-rye-bread",
+      "canonicalName": "Boiled eggs with rye bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "yIwrVipTwmM",
+      "imageUrl": "https://img.youtube.com/vi/yIwrVipTwmM/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "boiled-eggs-with-toast",
+      "canonicalName": "Boiled eggs with toast",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "G1GrYLiiFF4",
+      "imageUrl": "https://img.youtube.com/vi/G1GrYLiiFF4/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "boiled-eggs-with-whole-wheat-roti",
+      "canonicalName": "Boiled eggs with whole-wheat roti",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "ZjByqaFM2yI",
+      "imageUrl": "https://img.youtube.com/vi/ZjByqaFM2yI/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "burrito-bowl",
+      "canonicalName": "Burrito bowl (light rice)",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "ptkNY3lUvCM",
+      "imageUrl": "https://img.youtube.com/vi/ptkNY3lUvCM/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "butter-chicken-with-chapati",
+      "canonicalName": "Butter chicken with chapati",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "iJUdcbCoIcA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "butter-chicken-with-jeera-rice",
+      "canonicalName": "Butter chicken with jeera rice",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "qfchrS2D_v4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "butter-chicken-with-naan",
+      "canonicalName": "Butter chicken with naan",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "4MpYuaJsvRw",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wuwqxu1468825763.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "buttermilk",
+      "canonicalName": "Buttermilk (chaas)",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "J4D855Q9-jg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qrtpyw1663908004.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "caesar-salad-with-grilled-chicken",
+      "canonicalName": "Caesar salad with grilled chicken",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "9j2qftITN-Y",
+      "imageUrl": "https://img.youtube.com/vi/9j2qftITN-Y/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "carrot-sticks-with-hummus",
+      "canonicalName": "Carrot sticks with hummus",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "ZOZ2qkcfWe0",
+      "imageUrl": "https://img.youtube.com/vi/ZOZ2qkcfWe0/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chana-masala-with-1-chapati",
+      "canonicalName": "Chana masala with 1 chapati",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "EL9X-P98m2Q",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vyjbop2585905011.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chana-masala-with-roti",
+      "canonicalName": "Chana masala with roti",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "YEGuTbpJckM",
+      "imageUrl": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chana-masala-with-salad",
+      "canonicalName": "Chana masala with salad",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "TcEqD0c_Qfo",
+      "imageUrl": "https://img.youtube.com/vi/TcEqD0c_Qfo/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "cheese-crackers",
+      "canonicalName": "Cheese & crackers",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "UhQPwO4uymo",
+      "imageUrl": "https://img.youtube.com/vi/UhQPwO4uymo/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "cheese-slice",
+      "canonicalName": "Cheese slice",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "JE8crtueXs8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/advant4081683107558.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "cheeseburger-with-sweet-potato-fries",
+      "canonicalName": "Cheeseburger with sweet potato fries",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "bvrUPtEs_Uk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/de0sns1779555283.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "cheesecake-slice",
+      "canonicalName": "Cheesecake slice",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "T4YB1996guA",
+      "imageUrl": "https://img.youtube.com/vi/T4YB1996guA/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-alfredo-pasta",
+      "canonicalName": "Chicken alfredo pasta",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "-gF8d-fitkU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-biryani-with-raita",
+      "canonicalName": "Chicken biryani with raita",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "r7SYVSG5nxo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-biryani-with-seekh-kebab",
+      "canonicalName": "Chicken biryani with seekh kebab",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "p3u8eiy3yHI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-caesar-salad",
+      "canonicalName": "Chicken Caesar salad (light dressing)",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "behSkhzKpHI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/pk8wtn1763758591.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-karahi-with-roti",
+      "canonicalName": "Chicken karahi with roti",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "kkrRFWN4LG4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-karahi-with-salad",
+      "canonicalName": "Chicken karahi with salad (minimal oil)",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "akcrkXYr61M",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/k29viq1585565980.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-piccata-with-vegetables",
+      "canonicalName": "Chicken piccata with vegetables",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "xvPR2Tfw5k0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/urspx51514836784.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-quinoa-bowl",
+      "canonicalName": "Chicken quinoa bowl",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "akJIO6UhXtA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qspkkf1639026812.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-schnitzel-with-rice",
+      "canonicalName": "Chicken schnitzel with rice",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "0VLhM8hdrBY",
+      "imageUrl": "https://img.youtube.com/vi/0VLhM8hdrBY/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-soup-with-vegetables",
+      "canonicalName": "Chicken soup with vegetables",
+      "countries": [
+        "AU",
+        "BE",
+        "CA",
+        "GB",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner",
+        "Lunch"
+      ],
+      "youtubeVideoId": "cS3Yn-y5uVg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/7n8su11699025958.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-stir-fry-with-rice",
+      "canonicalName": "Chicken stir-fry with rice",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "N3OI_7zu5sA",
+      "imageUrl": "https://img.youtube.com/vi/N3OI_7zu5sA/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-tikka-with-salad",
+      "canonicalName": "Chicken tikka with salad",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "BwIJHI4KdIE",
+      "imageUrl": "https://img.youtube.com/vi/BwIJHI4KdIE/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "chicken-wrap-with-vegetables",
+      "canonicalName": "Chicken wrap with vegetables",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "e3aEI1xA4dQ",
+      "imageUrl": "https://img.youtube.com/vi/e3aEI1xA4dQ/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "coconut-water",
+      "canonicalName": "Coconut water",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "1OeM2sdLOPk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "coconut-water-handful-of-nuts",
+      "canonicalName": "Coconut water & handful of nuts",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "0JF8RfBSFRk",
+      "imageUrl": "https://img.youtube.com/vi/0JF8RfBSFRk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "cottage-cheese",
+      "canonicalName": "Cottage cheese",
+      "countries": [
+        "AU",
+        "BE",
+        "CA",
+        "GB",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "e9XFHjdw3Cg",
+      "imageUrl": "https://img.youtube.com/vi/e9XFHjdw3Cg/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "croissant-with-coffee",
+      "canonicalName": "Croissant with coffee",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "VAR10T9mfhU",
+      "imageUrl": "https://img.youtube.com/vi/VAR10T9mfhU/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "croissant-with-ham-cheese",
+      "canonicalName": "Croissant with ham & cheese",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "syNyW7Q0k-g",
+      "imageUrl": "https://img.youtube.com/vi/syNyW7Q0k-g/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "daal-chawal",
+      "canonicalName": "Daal chawal",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "ca51e7nMI2g",
+      "imageUrl": "https://img.youtube.com/vi/ca51e7nMI2g/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "daal-chawal-with-cucumber-raita",
+      "canonicalName": "Daal chawal with cucumber raita",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "ZjWo8AyCnu0",
+      "imageUrl": "https://img.youtube.com/vi/ZjWo8AyCnu0/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "dal-tadka-with-brown-rice",
+      "canonicalName": "Dal tadka with brown rice",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "3zX4v3Yv_V8",
+      "imageUrl": "https://img.youtube.com/vi/3zX4v3Yv_V8/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "dark-chocolate",
+      "canonicalName": "Dark chocolate (1 square)",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "dsJtgmAhFF4",
+      "imageUrl": "https://img.youtube.com/vi/dsJtgmAhFF4/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "dark-chocolate-square",
+      "canonicalName": "Dark chocolate square",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "oJvbsVSblfk",
+      "imageUrl": "https://img.youtube.com/vi/oJvbsVSblfk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "double-chicken-sandwich-with-fries",
+      "canonicalName": "Double chicken sandwich with fries",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "Szfb-6hleiU",
+      "imageUrl": "https://img.youtube.com/vi/Szfb-6hleiU/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "dry-fruits-premium-lassi",
+      "canonicalName": "Dry fruits & premium lassi",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "SQnr4Z-7rok",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "duck-confit-with-potatoes",
+      "canonicalName": "Duck confit with potatoes",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "MHhLJqghY-o",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wvpvsu1511786158.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "egg-muffins-with-vegetables",
+      "canonicalName": "Egg muffins with vegetables",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "9XpzHm9QpZg",
+      "imageUrl": "https://img.youtube.com/vi/9XpzHm9QpZg/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "egg-scramble-with-whole-grain-toast",
+      "canonicalName": "Egg scramble with whole-grain toast",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "r1ZLSbQ0r0I",
+      "imageUrl": "https://img.youtube.com/vi/r1ZLSbQ0r0I/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "eggs-benedict",
+      "canonicalName": "Eggs Benedict",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "Woiiet4vQ58",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1550440197.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "eggs-toast-fruit-smoothie",
+      "canonicalName": "Eggs, toast & fruit smoothie",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "Km7KRbKVu88",
+      "imageUrl": "https://img.youtube.com/vi/Km7KRbKVu88/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "espresso-biscuit",
+      "canonicalName": "Espresso & biscuit",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "1nAVbfQVWRQ",
+      "imageUrl": "https://img.youtube.com/vi/1nAVbfQVWRQ/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "filet-mignon-with-asparagus",
+      "canonicalName": "Filet mignon with asparagus",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "9rWZNHkrsNg",
+      "imageUrl": "https://img.youtube.com/vi/9rWZNHkrsNg/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fish-and-chips",
+      "canonicalName": "Fish and chips (baked)",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "BoD0TIO9nE4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fish-and-chips",
+      "canonicalName": "Fish and chips (regular)",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "LWuuCndtJr0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fish-curry-with-rice",
+      "canonicalName": "Fish curry with rice",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "fp9Lqx2EUco",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vptqpw1511798500.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fish-curry-with-steamed-rice",
+      "canonicalName": "Fish curry with steamed rice",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "KQ-dl8fuBlQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/yx8j1i1763484612.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fish-curry-with-steamed-vegetables",
+      "canonicalName": "Fish curry with steamed vegetables",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "QAVOTHkYXLc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/h7zrys1779736460.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fish-soup-with-bread",
+      "canonicalName": "Fish soup with bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "M1ok7mG9-Qc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1ngcbf1628770793.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "french-toast",
+      "canonicalName": "French toast",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "PUK077XrnTk",
+      "imageUrl": "https://img.youtube.com/vi/PUK077XrnTk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "french-toast-with-syrup",
+      "canonicalName": "French toast with syrup",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "zOJEc_3_Ng8",
+      "imageUrl": "https://img.youtube.com/vi/zOJEc_3_Ng8/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fresh-berries",
+      "canonicalName": "Fresh berries",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "DDaZoXP1Mdc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/nv5lf31628771380.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fresh-fruit",
+      "canonicalName": "Fresh fruit",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "8dh7HmkBLCI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sktequ1764447186.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fruit-cup",
+      "canonicalName": "Fruit cup",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "F86GfZIph8o",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uwywpt1511302929.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fruit-lassi",
+      "canonicalName": "Fruit lassi",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "3fK4zsa2AYM",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x0lk4c1597722475.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "fruit-with-yogurt",
+      "canonicalName": "Fruit with yogurt",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "i0_C3eRTbgg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/n7lyl51598708822.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "full-breakfast-platter",
+      "canonicalName": "Full breakfast platter",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "9aVL7IOe9qk",
+      "imageUrl": "https://img.youtube.com/vi/9aVL7IOe9qk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "full-english-style-eggs-toast-beans",
+      "canonicalName": "Full English style eggs, toast & beans",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "tuAhD6AbDCs",
+      "imageUrl": "https://img.youtube.com/vi/tuAhD6AbDCs/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "granola-bar-banana",
+      "canonicalName": "Granola bar & banana",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "oqL0mLDBzS4",
+      "imageUrl": "https://img.youtube.com/vi/oqL0mLDBzS4/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "greek-salad-with-grilled-chicken",
+      "canonicalName": "Greek salad with grilled chicken",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "ourC5IhljB4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/bopa2i1683209167.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "greek-yogurt",
+      "canonicalName": "Greek yogurt",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "mTvlmY4vCug",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wymbju1582487007.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "greek-yogurt-parfait",
+      "canonicalName": "Greek yogurt parfait",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "byqaZhMTwAs",
+      "imageUrl": "https://img.youtube.com/vi/byqaZhMTwAs/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "greek-yogurt-with-honey",
+      "canonicalName": "Greek yogurt with honey",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "DSaj99CYVBw",
+      "imageUrl": "https://img.youtube.com/vi/DSaj99CYVBw/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "greek-yogurt-with-honey-nuts",
+      "canonicalName": "Greek yogurt with honey & nuts",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "mLwqkLZ4ygk",
+      "imageUrl": "https://img.youtube.com/vi/mLwqkLZ4ygk/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-salad",
+      "canonicalName": "Grilled chicken salad",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "pKmqawK2Tqs",
+      "imageUrl": "https://img.youtube.com/vi/pKmqawK2Tqs/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-with-greens",
+      "canonicalName": "Grilled chicken with greens",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "FWqfkUEWOTg",
+      "imageUrl": "https://img.youtube.com/vi/FWqfkUEWOTg/hqdefault.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-with-mixed-salad",
+      "canonicalName": "Grilled chicken with mixed salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "hmJPOVzMvK4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/4hzyvq1763792564.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-with-rice",
+      "canonicalName": "Grilled chicken with rice",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "CiY6ZOYRMI4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-with-rice-salad",
+      "canonicalName": "Grilled chicken with rice & salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "mUr-7wjhHuU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-with-sweet-potato",
+      "canonicalName": "Grilled chicken with sweet potato",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "pT0WoqUZXw0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/6s3i3p1763488540.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-chicken-wrap-in-roti",
+      "canonicalName": "Grilled chicken wrap in roti",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "_gFB1fkNhXs",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-fish-tacos",
+      "canonicalName": "Grilled fish tacos (corn tortilla)",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "nF6DOtGE6k8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1520084413.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-fish-with-steamed-vegetables",
+      "canonicalName": "Grilled fish with steamed vegetables",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "rRwnwCd5om8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/a2ec961763587756.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-fish-with-vegetables",
+      "canonicalName": "Grilled fish with vegetables",
+      "countries": [
+        "AU",
+        "BE",
+        "CA",
+        "GB",
+        "US"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast",
+        "Dinner"
+      ],
+      "youtubeVideoId": "ftn_4mc-65o",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/7vpsfp1608588991.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-halloumi-salad",
+      "canonicalName": "Grilled halloumi salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "Na-6-lzs2wU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/4xcfai1763765676.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-kebab-with-salad",
+      "canonicalName": "Grilled kebab with salad",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "Wj7sXu9B_ME",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-ribeye-with-mashed-potatoes",
+      "canonicalName": "Grilled ribeye with mashed potatoes",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "gcXPruv1Mjg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qywups1511796761.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-salmon-with-dill-sauce",
+      "canonicalName": "Grilled salmon with dill sauce",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "miqfHkE6rJY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/u03xhi1763308917.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-salmon-with-greens",
+      "canonicalName": "Grilled salmon with greens",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "2hf2xltFbxQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/u2lhqb1763331899.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-salmon-with-vegetables",
+      "canonicalName": "Grilled salmon with vegetables",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "JYtMjKa6cdY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/lpd4wy1614347943.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "grilled-shrimp-salad",
+      "canonicalName": "Grilled shrimp salad",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "RFlENguMJNA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/6cskio1763338156.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "herb-roasted-chicken-with-rice",
+      "canonicalName": "Herb-roasted chicken with rice",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "e8Bn3V3kmpM",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "herbal-tea-almonds",
+      "canonicalName": "Herbal tea & almonds",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "XnA-wcVb4l0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "hot-chocolate",
+      "canonicalName": "Hot chocolate",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "ucBoYab5tXY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/k9o0xr1764373018.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "hummus-with-pita",
+      "canonicalName": "Hummus with pita",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "P5LD03XptB8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "hummus-with-veggies",
+      "canonicalName": "Hummus with veggies",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "EsZFJEjANiA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "ice-cream-with-nuts",
+      "canonicalName": "Ice cream with nuts",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "ZxKA2bGkIa8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1xscby1764790242.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "idli-with-sambar",
+      "canonicalName": "Idli with sambar",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "RGUp1N5KAGY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/f3ee3y1763309332.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "kefir",
+      "canonicalName": "Kefir",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "kzLaw6PG2UY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "kheer",
+      "canonicalName": "Kheer (small portion)",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "AS2mSRtWyW0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "kheer-with-pistachios",
+      "canonicalName": "Kheer with pistachios",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "HDWgGMJqvgw",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/0bpjb11763075817.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "lamb-biryani-with-raita",
+      "canonicalName": "Lamb biryani with raita",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "k8ZMZtdu6Ac",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ampz9v1763787134.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "lamb-stew-with-bread",
+      "canonicalName": "Lamb stew with bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "OG9zuXJht7I",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/hsp1fo1763327867.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "lasagne-with-garlic-bread",
+      "canonicalName": "Lasagne with garlic bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "CrlTS1mJQMA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vwwspt1487394060.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "lean-beef-with-sweet-potato",
+      "canonicalName": "Lean beef with sweet potato",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "8W8hZeGuiOc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xj9sa81764788866.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "lentil-soup-with-whole-grain-bread",
+      "canonicalName": "Lentil soup with whole-grain bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "FJer_Cutb2I",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "loaded-nachos-with-ground-beef",
+      "canonicalName": "Loaded nachos with ground beef",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "nMyBC9staMU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sytuqu1511553755.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "lobster-roll-with-greens",
+      "canonicalName": "Lobster roll with greens",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "DIhxk-98Hz8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1520083578.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "margherita-pizza",
+      "canonicalName": "Margherita pizza (2 slices)",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "Mt5lgUZRoUg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "masala-chai-with-roasted-chana",
+      "canonicalName": "Masala chai with roasted chana",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "HkywCtna9t0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ysqrus1487425681.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "masala-dosa-with-chutney",
+      "canonicalName": "Masala dosa with chutney",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "RmbTaEqabN4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "meatloaf-with-mashed-potatoes",
+      "canonicalName": "Meatloaf with mashed potatoes",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "DiFUyPAGoug",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "milk-with-cookies",
+      "canonicalName": "Milk with cookies",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "BukrisTBv00",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vpcqn01763335688.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "milkshake",
+      "canonicalName": "Milkshake",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "9WR40GHpsyo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "minestrone-with-grilled-fish",
+      "canonicalName": "Minestrone with grilled fish",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "V0G3ODvMg0k",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/9q1ci41779735714.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "mixed-berries",
+      "canonicalName": "Mixed berries",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "mF2ND56szUQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/o2cd4r1764113576.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "mixed-daal-with-steamed-rice",
+      "canonicalName": "Mixed daal with steamed rice (small portion)",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "9wZAYbPcF-I",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "mixed-nuts",
+      "canonicalName": "Mixed nuts",
+      "countries": [
+        "AU",
+        "BE",
+        "CA",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "yK_sSFDvsT0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ytme8t1764111401.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "mixed-vegetable-curry-with-chapati",
+      "canonicalName": "Mixed vegetable curry with chapati",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "332VIeW67VM",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/yoj48r1763817100.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "moong-daal-chilla",
+      "canonicalName": "Moong daal chilla",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "JXrS1doDnNg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/tbj1bs1764118062.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "mutton-biryani-with-raita",
+      "canonicalName": "Mutton biryani with raita",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "Fj0JALB4_5k",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "mutton-karahi-with-naan",
+      "canonicalName": "Mutton karahi with naan",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "FbIKfcDEPLA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ewcikl1614348364.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "nihari-with-naan",
+      "canonicalName": "Nihari with naan",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "45dpOfESxr8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qtqvys1468573168.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "oatmeal-with-banana",
+      "canonicalName": "Oatmeal with banana",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "kSKtb2Sv-_U",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sywswr1511383814.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "oatmeal-with-berries",
+      "canonicalName": "Oatmeal with berries",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "fvLcZg9gNnE",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/l50vz41763422681.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "oats-porridge-with-cinnamon",
+      "canonicalName": "Oats porridge with cinnamon",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "4_mbvxabtJc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/gr4lo51763791826.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "oats-with-cinnamon",
+      "canonicalName": "Oats with cinnamon",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "wNiyp89pTi0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "oats-with-whole-milk-banana",
+      "canonicalName": "Oats with whole milk & banana",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "JbcrpAHmk3s",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/5pmn0g1779813285.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "olives",
+      "canonicalName": "Olives (small portion)",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "IRadJQNLvPs",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "omelette-with-toast",
+      "canonicalName": "Omelette with toast",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "B7isFo2uP2k",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qwtrtp1511799242.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "overnight-oats",
+      "canonicalName": "Overnight oats",
+      "countries": [
+        "AU",
+        "BE",
+        "CA",
+        "GB",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "6R8ffRRJcrg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "paella-with-seafood-chicken",
+      "canonicalName": "Paella with seafood & chicken",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "uKWjI2DNq0Q",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/4mhr3u1763481087.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "palak-daal-with-1-chapati",
+      "canonicalName": "Palak daal with 1 chapati",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "J45Y5olZCuo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/erzs951763296201.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "palak-paneer-with-roti",
+      "canonicalName": "Palak paneer with roti",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "wlseYNqwLNs",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pancakes-with-eggs-bacon",
+      "canonicalName": "Pancakes with eggs & bacon",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "HzQT0rHKCWM",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xlqqhw1764369924.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pancakes-with-fruit",
+      "canonicalName": "Pancakes with fruit",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "GsB8ZI5vREA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/0206h11699013358.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pancakes-with-nutella-milk",
+      "canonicalName": "Pancakes with Nutella & milk",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "wt8nApxP5fE",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ae6clc1760524712.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "paneer-tikka-masala-with-naan",
+      "canonicalName": "Paneer tikka masala with naan",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "fF4GpyiZL8Q",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/el64dy1763483009.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "paratha-with-omelette",
+      "canonicalName": "Paratha with omelette",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "K2Ba5BWYXUU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/0y6uvc1763258983.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pasta-carbonara-with-garlic-bread",
+      "canonicalName": "Pasta carbonara with garlic bread",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "TROZvPHqP1g",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/hcg6l91763596970.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pasta-primavera-with-chicken",
+      "canonicalName": "Pasta primavera with chicken",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "qCIbq8HywpQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pasta-with-meat-sauce-garlic-bread",
+      "canonicalName": "Pasta with meat sauce & garlic bread",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "_LsP1TP4P9Q",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wympxc1779734808.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pasta-with-tomato-sauce-vegetables",
+      "canonicalName": "Pasta with tomato sauce & vegetables",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "Wn8ox93Qhus",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "peanut-butter-sandwich",
+      "canonicalName": "Peanut butter sandwich",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "QSTsturcyL0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qtuuys1511387068.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pear",
+      "canonicalName": "Pear",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "8U1tKWKDeWA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rxvxrr1511797671.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pizza-with-chicken-wings",
+      "canonicalName": "Pizza (2 slices) with chicken wings",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "bXKWu4GojNI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pizza-margherita-with-chicken",
+      "canonicalName": "Pizza margherita (2 slices) with chicken",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "emfm6TwsVhg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wruvqv1511880994.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "plain-yogurt-with-flax-seeds",
+      "canonicalName": "Plain yogurt with flax seeds",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "uYB-1xJp4lg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/yqwtvu1487426027.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "poha-with-peanuts",
+      "canonicalName": "Poha with peanuts",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "xzDYKZl50FQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/tqd7s21763780609.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "poha-with-peanuts-lemon",
+      "canonicalName": "Poha with peanuts & lemon",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "7tq5JvO88E0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/e756bf1761848342.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "popcorn",
+      "canonicalName": "Popcorn",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "4vhcOwVBDO4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "poridge-with-berries",
+      "canonicalName": "Poridge with berries",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "vZy-7UyPdjM",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/c0gmo31766594751.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "poridge-with-honey",
+      "canonicalName": "Poridge with honey",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "ivR-YRcQk08",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/towo9c1763814590.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pork-roast-with-sauerkraut",
+      "canonicalName": "Pork roast with sauerkraut",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "91FM8lHEGbQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/cyuhwp1764362103.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "premium-lassi-dates",
+      "canonicalName": "Premium lassi & dates",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "rp8Slv4INLk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "protein-bar",
+      "canonicalName": "Protein bar",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "bSWoRyWI6Fo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/jgl9qq1764437635.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "protein-oats-with-banana-peanut-butter",
+      "canonicalName": "Protein oats with banana & peanut butter",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "Vz5W1-BmOE4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xqwwpy1483908697.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "protein-pancakes",
+      "canonicalName": "Protein pancakes",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "AFJm15R4YYw",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/y4t9zg1777628842.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "protein-shake",
+      "canonicalName": "Protein shake",
+      "countries": [
+        "AU",
+        "BE",
+        "CA",
+        "GB",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "f-waAIrn2iA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "protein-smoothie",
+      "canonicalName": "Protein smoothie",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "nFFp0ebOlOo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "pulled-pork-with-coleslaw-bun",
+      "canonicalName": "Pulled pork with coleslaw & bun",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "T3mBULRIcY8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/tzsy461763769901.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "quinoa-bowl-with-black-beans",
+      "canonicalName": "Quinoa bowl with black beans",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "60tmFXd4uoI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/9tddhg1764443699.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "ratatouille-with-grilled-chicken",
+      "canonicalName": "Ratatouille with grilled chicken",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "kqEfk801E94",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "roast-beef-with-potatoes-gravy",
+      "canonicalName": "Roast beef with potatoes & gravy",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "gh48wM6bPWQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ursuup1487348423.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "roast-chicken-with-potatoes",
+      "canonicalName": "Roast chicken with potatoes",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "2l3-dBdNehY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ssrrrs1503664277.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "roast-chicken-with-stuffing-gravy",
+      "canonicalName": "Roast chicken with stuffing & gravy",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "GZQGy9oscVk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "roasted-chana",
+      "canonicalName": "Roasted chana",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "q5f6Z6i1hQ8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "roasted-chana-green-tea",
+      "canonicalName": "Roasted chana & green tea",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "3s4Yitd546w",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/7kb44y1763589084.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "roasted-makhana",
+      "canonicalName": "Roasted makhana",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "pSupybydA_U",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "salmon-with-rice-vegetables",
+      "canonicalName": "Salmon with rice & vegetables",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "swVY-6tUK5g",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/pkyvrn1764878267.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "schnitzel-with-potato-salad",
+      "canonicalName": "Schnitzel with potato salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "RnsWwHcpKiY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "schnitzel-with-salad",
+      "canonicalName": "Schnitzel with salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "gfNjne0AMb0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ei21r61764365935.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "scrambled-eggs-with-spinach",
+      "canonicalName": "Scrambled eggs with spinach",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "nI2Sm4B3gWU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "scrambled-eggs-with-toast",
+      "canonicalName": "Scrambled eggs with toast",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "fE85ioKQ7ew",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/yk78uc1763075719.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "seasonal-fruit-bowl",
+      "canonicalName": "Seasonal fruit bowl",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "7EAdKeikJ9o",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/zry07j1763779321.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "shepherd-pie-with-extra-mash",
+      "canonicalName": "Shepherd pie with extra mash",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "ONX74yP6JnI",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wrssvt1511556563.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "shrimp-salad-with-lemon-dressing",
+      "canonicalName": "Shrimp salad with lemon dressing",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "Lnaj4duQ7hs",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/n7h5zs1765318909.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "sirloin-steak-with-sweet-potato",
+      "canonicalName": "Sirloin steak with sweet potato",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "RkiKSO0IuVQ",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/z458v91763817681.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "smoothie-bowl",
+      "canonicalName": "Smoothie bowl",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "9ytR28QK6I8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "smoothie-with-protein-powder",
+      "canonicalName": "Smoothie with protein powder",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "-84Zz2EP4h4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/urtpqw1487341253.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "steak-bowl-with-rice-avocado",
+      "canonicalName": "Steak bowl with rice & avocado",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "wuZffe60q4M",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uttuxy1511382180.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "steak-frites",
+      "canonicalName": "Steak frites",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "Lo4_GdyetEU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/st9shl1763755808.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "string-cheese",
+      "canonicalName": "String cheese",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "xaBo3BxKzp8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wpkfin1763597958.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "stuffed-paratha-with-curd",
+      "canonicalName": "Stuffed paratha with curd",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "high"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "RNrZpQaj5us",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/z267f71764364072.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "taco-plate-with-lean-beef",
+      "canonicalName": "Taco plate with lean beef",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "lNlK8DVhXXA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/pkopc31683207947.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "tandoori-chicken-with-raita",
+      "canonicalName": "Tandoori chicken with raita",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "EtVkwVKLc_M",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qtuwxu1468233098.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "tandoori-chicken-with-salad",
+      "canonicalName": "Tandoori chicken with salad",
+      "countries": [
+        "IN"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "XivddFddthc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "trail-mix",
+      "canonicalName": "Trail mix",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "1ahpSTf_Pvk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "trail-mix-milk",
+      "canonicalName": "Trail mix & milk",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "aB41Q7kDZQ0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ywwrsp1511720277.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "tuna-ni-oise-salad",
+      "canonicalName": "Tuna niçoise salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "e52IL8zYmaE",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "tuna-salad-plate",
+      "canonicalName": "Tuna salad plate",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "wTqashUAid8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/fqpqml1764359125.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "tuna-sandwich-with-salad",
+      "canonicalName": "Tuna sandwich with salad",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "1WDesu7bUDM",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sbx7n71587673021.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-breast-with-roasted-vegetables",
+      "canonicalName": "Turkey breast with roasted vegetables",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "L-ItzFfVgos",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1wj8w31763781990.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-chili-with-cornbread",
+      "canonicalName": "Turkey chili with cornbread",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "B0YX0yPX4Wo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vxuyrx1511302687.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-chili-with-vegetables",
+      "canonicalName": "Turkey chili with vegetables",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "2G07UOqU2e8",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ryppsv1511815505.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-sandwich-with-apple",
+      "canonicalName": "Turkey sandwich with apple",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "5dAW9HQgtCk",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/qtqwwu1511792650.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-sandwich-with-salad",
+      "canonicalName": "Turkey sandwich with salad",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "tX3fN9AG_ik",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/j80gmw1764372176.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-sandwich-with-side-salad",
+      "canonicalName": "Turkey sandwich with side salad",
+      "countries": [
+        "US"
+      ],
+      "budgets": [
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "PYq31xLj-DY",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xutquv1505330523.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "turkey-wrap-with-avocado",
+      "canonicalName": "Turkey wrap with avocado",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Lunch"
+      ],
+      "youtubeVideoId": "FJiu2S0Xap0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1549542994.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "vegetable-biryani",
+      "canonicalName": "Vegetable biryani (light oil)",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "yI7hTz0ft5k",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/41cxjh1683207682.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "vegetable-curry-with-rice",
+      "canonicalName": "Vegetable curry with rice",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "SrX2KMsWbF4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/uc9qp11764796575.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "vegetable-lasagna",
+      "canonicalName": "Vegetable lasagna",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "VU8cXvlGbvc",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rvxxuy1468312893.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "vegetable-soup-with-lean-beef",
+      "canonicalName": "Vegetable soup with lean beef",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Dinner"
+      ],
+      "youtubeVideoId": "RRNVLC6IAv4",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/dxpc7j1764370714.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "vegetable-upma",
+      "canonicalName": "Vegetable upma",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "ZT9LSsNXXe0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "vegetable-upma-with-peas",
+      "canonicalName": "Vegetable upma with peas",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "1ogCfDXotMw",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/sqpqtp1515365614.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "waffles-with-peanut-butter",
+      "canonicalName": "Waffles with peanut butter",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "WUpaOGghOdo",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "waffles-with-syrup-whipped-cream",
+      "canonicalName": "Waffles with syrup & whipped cream",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "6WpzVZrOwIs",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/s9qyzd1764790772.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "whole-grain-toast-with-avocado",
+      "canonicalName": "Whole-grain toast with avocado",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "3oWgjFhQQW0",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/t2b8bn1779737789.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "whole-grain-toast-with-eggs",
+      "canonicalName": "Whole-grain toast with eggs",
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "jxW3Lj8VjyE",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/cgl60b1683206581.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "whole-wheat-paratha-with-curd",
+      "canonicalName": "Whole-wheat paratha with curd",
+      "countries": [
+        "PK"
+      ],
+      "budgets": [
+        "low"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "Ot-dmfBaZrA",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/bc8v651619789840.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "yogurt",
+      "canonicalName": "Yogurt",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "sinI-D-vhKU",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/a1mi7t1779643816.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "yogurt-with-granola",
+      "canonicalName": "Yogurt with granola",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Snack"
+      ],
+      "youtubeVideoId": "FS8u1RBdf6I",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vvpprx1487325699.jpg",
+      "hasInstructions": true
+    },
+    {
+      "id": "yogurt-with-muesli",
+      "canonicalName": "Yogurt with muesli",
+      "countries": [
+        "BE",
+        "GB"
+      ],
+      "budgets": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "mealTypes": [
+        "Breakfast"
+      ],
+      "youtubeVideoId": "ly1UeAjydEg",
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ra2k8a1764365055.jpg",
+      "hasInstructions": true
+    }
+  ]
+}

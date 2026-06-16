@@ -1,9 +1,15 @@
 import jwt from 'jsonwebtoken';
 
-const SECRET = process.env.JWT_SECRET || 'nutriflex-fyp-secret-2026';
+function getSecret() {
+  const secret = process.env.JWT_SECRET?.trim();
+  if (!secret) {
+    throw new Error('JWT_SECRET is required — set it in backend/.env before starting the server');
+  }
+  return secret;
+}
 
 export function signToken(userId) {
-  return jwt.sign({ sub: userId }, SECRET, { expiresIn: '7d' });
+  return jwt.sign({ sub: userId }, getSecret(), { expiresIn: '7d' });
 }
 
 export function authRequired(req, res, next) {
@@ -12,7 +18,7 @@ export function authRequired(req, res, next) {
     return res.status(401).json({ error: 'Authentication required' });
   }
   try {
-    const payload = jwt.verify(header.slice(7), SECRET);
+    const payload = jwt.verify(header.slice(7), getSecret());
     req.userId = payload.sub;
     next();
   } catch {
@@ -25,7 +31,7 @@ export function authOptional(req, _res, next) {
   const header = req.headers.authorization;
   if (header?.startsWith('Bearer ')) {
     try {
-      const payload = jwt.verify(header.slice(7), SECRET);
+      const payload = jwt.verify(header.slice(7), getSecret());
       req.userId = payload.sub;
     } catch {
       /* ignore invalid token — metrics-only diet still allowed */

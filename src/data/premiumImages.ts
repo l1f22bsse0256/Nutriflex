@@ -13,12 +13,12 @@ export const PREMIUM_IMAGES = {
     {
       uri: U('photo-1504674900247-0877df9cc836'),
       title: 'Fuel your goals',
-      subtitle: 'AI meals matched to your country & macros',
+      subtitle: 'Meals matched to your country and macros',
     },
     {
       uri: U('photo-1534438327276-14e5300c3a48'),
       title: 'Train smarter',
-      subtitle: 'ML workouts from 14,000+ exercise records',
+      subtitle: 'Workouts tailored to your body and goals',
     },
     {
       uri: U('photo-1490645935967-10de6ba17061'),

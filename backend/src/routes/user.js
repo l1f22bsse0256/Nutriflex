@@ -5,6 +5,7 @@ import { clearDietCacheForUser } from '../services/openaiService.js';
 import { buildDietProfile } from '../services/dietProfile.js';
 import { findUserById, publicUser, updateUser } from '../services/usersRepo.js';
 import { getSubscription } from '../services/subscriptionsRepo.js';
+import { getDailyState, patchDailyState } from '../services/dailyStateService.js';
 import {
   calculateBMI,
   calculateBMR,
@@ -14,6 +15,25 @@ import {
 
 const router = Router();
 router.use(requireMongo);
+
+router.get('/daily-state', authRequired, async (req, res) => {
+  try {
+    const state = await getDailyState(req.userId);
+    if (!state) return res.status(404).json({ error: 'User not found' });
+    res.json(state);
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
+router.put('/daily-state', authRequired, async (req, res) => {
+  try {
+    const state = await patchDailyState(req.userId, req.body);
+    res.json(state);
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
 
 router.get('/profile', authRequired, async (req, res) => {
   try {
@@ -71,7 +91,7 @@ router.put('/profile', authRequired, async (req, res) => {
         patch.plan = refreshPlanHealth(existing.plan, profile);
       }
       const dietMeta = buildDietProfile(profile);
-      patch.profile = { ...profile, bmi: dietMeta.bmi };
+      patch.profile = { ...profile, bmi: dietMeta.bmi, bmiLevel: dietMeta.bmiLevel };
     }
 
     const user = await updateUser(req.userId, patch);

@@ -1,0 +1,1637 @@
+{
+  "generatedAt": "2026-06-14T22:41:12.225Z",
+  "entries": [
+    {
+      "profile": "cardio-lose-male",
+      "day": "Monday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Monday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Monday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Monday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Monday",
+      "exercise": "Dancing",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Tuesday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Tuesday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Tuesday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Tuesday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Tuesday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Wednesday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Wednesday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Wednesday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Wednesday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Wednesday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Thursday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Thursday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Thursday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Thursday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Thursday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Friday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Friday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Friday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Friday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Friday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Saturday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Saturday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Saturday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Saturday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Saturday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Sunday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Sunday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Sunday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Sunday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "cardio-lose-male",
+      "day": "Sunday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Monday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Monday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Monday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Monday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Tuesday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Tuesday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Tuesday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Tuesday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Wednesday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Wednesday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Wednesday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Wednesday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Thursday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Thursday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Thursday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Thursday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Friday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Friday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Friday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Friday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Saturday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Saturday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Saturday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Saturday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Sunday",
+      "exercise": "Bench presses",
+      "imageUrl": "https://img.youtube.com/vi/rT7DgCr-3pg/hqdefault.jpg",
+      "youtubeVideoId": "rT7DgCr-3pg",
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Sunday",
+      "exercise": "Overhead presses",
+      "imageUrl": "https://img.youtube.com/vi/F3QY5vMz_6I/hqdefault.jpg",
+      "youtubeVideoId": "F3QY5vMz_6I",
+      "videoUrl": "https://www.youtube.com/watch?v=F3QY5vMz_6I",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Sunday",
+      "exercise": "Squats",
+      "imageUrl": "https://img.youtube.com/vi/gcNh17Ckjgg/hqdefault.jpg",
+      "youtubeVideoId": "gcNh17Ckjgg",
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "strength-gain-female",
+      "day": "Sunday",
+      "exercise": "Deadlifts",
+      "imageUrl": "https://img.youtube.com/vi/lJ3QwaXNJfw/hqdefault.jpg",
+      "youtubeVideoId": "lJ3QwaXNJfw",
+      "videoUrl": "https://www.youtube.com/watch?v=lJ3QwaXNJfw",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Monday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Monday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Monday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Monday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Monday",
+      "exercise": "Dancing",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Tuesday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Tuesday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Tuesday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Tuesday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Tuesday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Wednesday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Wednesday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Wednesday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Wednesday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Wednesday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Thursday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Thursday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Thursday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Thursday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Thursday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Friday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Friday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Friday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Friday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Friday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Saturday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Saturday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Saturday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Saturday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Saturday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Sunday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Sunday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Sunday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Sunday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "hypertension-maintain",
+      "day": "Sunday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Monday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Monday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Monday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Monday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Monday",
+      "exercise": "Dancing",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Tuesday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Tuesday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Tuesday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Tuesday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Tuesday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Wednesday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Wednesday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Wednesday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Wednesday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Wednesday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Thursday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Thursday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Thursday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Thursday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Thursday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Friday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Friday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Friday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Friday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Friday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Saturday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Saturday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Saturday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Saturday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Saturday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Sunday",
+      "exercise": "Cycling",
+      "imageUrl": "https://img.youtube.com/vi/rEqRmKAQ5xM/hqdefault.jpg",
+      "youtubeVideoId": "rEqRmKAQ5xM",
+      "videoUrl": "https://www.youtube.com/watch?v=rEqRmKAQ5xM",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Sunday",
+      "exercise": "Swimming",
+      "imageUrl": "https://img.youtube.com/vi/G-Gy76-tGLE/hqdefault.jpg",
+      "youtubeVideoId": "G-Gy76-tGLE",
+      "videoUrl": "https://www.youtube.com/watch?v=G-Gy76-tGLE",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Sunday",
+      "exercise": "Running",
+      "imageUrl": "https://img.youtube.com/vi/m3v3PN5bvZo/hqdefault.jpg",
+      "youtubeVideoId": "m3v3PN5bvZo",
+      "videoUrl": "https://www.youtube.com/watch?v=m3v3PN5bvZo",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Sunday",
+      "exercise": "Dancing.",
+      "imageUrl": "https://img.youtube.com/vi/Q3dotZHzxbk/hqdefault.jpg",
+      "youtubeVideoId": "Q3dotZHzxbk",
+      "videoUrl": "https://www.youtube.com/watch?v=Q3dotZHzxbk",
+      "validationResult": {
+        "ok": false,
+        "issues": [
+          "malformed_name"
+        ]
+      }
+    },
+    {
+      "profile": "diabetes-cardio",
+      "day": "Sunday",
+      "exercise": "Brisk walking",
+      "imageUrl": "https://img.youtube.com/vi/wQrV75N2BrI/hqdefault.jpg",
+      "youtubeVideoId": "wQrV75N2BrI",
+      "videoUrl": "https://www.youtube.com/watch?v=wQrV75N2BrI",
+      "validationResult": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  ]
+}

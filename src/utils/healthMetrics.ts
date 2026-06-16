@@ -1,6 +1,8 @@
 import type { FitnessGoal, UserProfile } from '../context/UserContext';
 import type { ActivityLevel, GeneratedDiet } from '../services/api';
+import { todayDietDayIndex } from './dateUtils';
 import { getDietDays, sumDayMacros } from './dietHelpers';
+import { getTodayConsumedMacros } from './mealTracking';
 
 const KCAL_PER_KG = 7700;
 
@@ -84,11 +86,8 @@ export function macroGoalsFromCalories(calorieTarget: number) {
   };
 }
 
-/** Monday = 0 … Sunday = 6 (matches WeekDayPicker). */
-export function todayDietDayIndex(date = new Date()) {
-  const dow = date.getDay();
-  return dow === 0 ? 6 : dow - 1;
-}
+/** Monday = 0 … Sunday = 6 (matches WeekDayPicker). @deprecated import from dateUtils */
+export { todayDietDayIndex } from './dateUtils';
 
 export function resolveHealthFromProfile(profile: UserProfile, planHealth?: {
   bmr?: number;
@@ -112,4 +111,10 @@ export function getTodayDietMacros(aiDiet: GeneratedDiet | null | undefined) {
   if (!days.length) return null;
   const day = days[todayDietDayIndex()] ?? days[0];
   return sumDayMacros(day);
+}
+
+/** Live consumed macros from meals marked "done eating" today */
+export function getTodayEatenMacros(aiDiet: GeneratedDiet | null | undefined) {
+  if (!aiDiet) return null;
+  return getTodayConsumedMacros(aiDiet);
 }

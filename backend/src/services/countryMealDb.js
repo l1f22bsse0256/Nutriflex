@@ -60,6 +60,7 @@ export function getCountryDishCatalog(countryCode, countryName) {
 const REGION_DISH_EXTRAS = {
   PK: ['Chicken Biryani', 'Butter Chicken', 'Daal', 'Chapati', 'Chicken Karahi', 'Chana Masala'],
   IN: ['Chicken Biryani', 'Butter Chicken', 'Palak Paneer', 'Dal Tadka', 'Roti', 'Tandoori Chicken'],
+  AF: ['Kabuli Pulao', 'Mantu', 'Ashak', 'Bolani', 'Qorma', 'Kebab Tikka'],
   BD: ['Biryani', 'Fish Curry', 'Lentil Dal', 'Rice'],
   US: ['Grilled Chicken', 'Caesar Salad', 'Oatmeal', 'Turkey Sandwich'],
   BE: ['Carbonnade Flamande', 'Moules Frites', 'Waterzooi', 'Belgian Waffles', 'Stoemp'],

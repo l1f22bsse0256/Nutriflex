@@ -1,8 +1,13 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { DietFoodItem } from '../services/api';
-import { hasVerifiedMealVideo, resolveMealImage } from '../utils/mealMediaHelpers';
-import { extractYouTubeId } from '../utils/youtube';
+import {
+  getMealYoutubeSearchUrl,
+  hasVerifiedMealVideo,
+  mealMediaLabel,
+  resolveMealImage,
+} from '../utils/mealMediaHelpers';
+import { openYoutubeUrl, resolveYouTubeVideoId } from '../utils/youtube';
 import { ExerciseYouTubePlayer } from './ExerciseYouTubePlayer';
 import { PremiumImage } from './premium/PremiumImage';
 import { RF, RS } from '../theme/responsive';
@@ -23,8 +28,13 @@ export function MealTutorialModal({ visible, item, onClose }: Props) {
 
   const name = resolveName(item);
   const poster = resolveMealImage(item);
-  const videoId = extractYouTubeId(item.youtubeUrl || item.recipeVideoUrl);
+  const youtubeId = resolveYouTubeVideoId(item.youtubeVideoId, item.youtubeUrl, item.recipeVideoUrl);
   const verified = hasVerifiedMealVideo(item);
+  const youtubeSearchUrl = getMealYoutubeSearchUrl(item);
+
+  const openYoutubeSearch = () => {
+    if (youtubeSearchUrl) void openYoutubeUrl(youtubeSearchUrl);
+  };
 
   return (
     <Modal visible={visible} animationType="slide" presentationStyle="pageSheet" onRequestClose={onClose}>
@@ -39,23 +49,36 @@ export function MealTutorialModal({ visible, item, onClose }: Props) {
         </View>
 
         <ScrollView contentContainerStyle={styles.body} showsVerticalScrollIndicator={false}>
-          <PremiumImage uri={poster} style={styles.poster} priority="high" />
-          {verified && videoId ? (
+          {poster ? (
+            <PremiumImage uri={poster} style={styles.poster} priority="high" fallbackUri={undefined} />
+          ) : (
+            <View style={[styles.poster, styles.posterPlaceholder]}>
+              <Ionicons name="restaurant-outline" size={40} color={theme.colors.textMuted} />
+              <Text style={styles.posterPlaceholderText}>Photo unavailable</Text>
+            </View>
+          )}
+          <Text style={styles.mediaLabel}>{mealMediaLabel(item)}</Text>
+          {verified && youtubeId ? (
             <>
               <View style={styles.badgeRow}>
-                <Ionicons name="checkmark-circle" size={16} color={theme.colors.primary} />
-                <Text style={styles.badgeText}>Original recipe video · plays inside NutriFlex</Text>
+                <Ionicons name="play-circle" size={16} color={theme.colors.primary} />
+                <Text style={styles.badgeText}>Cooking tutorial</Text>
               </View>
-              <ExerciseYouTubePlayer videoIds={[videoId]} title={name} />
+              <ExerciseYouTubePlayer videoIds={[youtubeId]} title={name} />
             </>
           ) : (
             <View style={styles.noVideo}>
-              <Ionicons name="information-circle-outline" size={28} color={theme.colors.textMuted} />
-              <Text style={styles.noVideoTitle}>No verified cooking video</Text>
+              <Ionicons name="logo-youtube" size={28} color="#c4302b" />
+              <Text style={styles.noVideoTitle}>Video unavailable</Text>
               <Text style={styles.noVideoSub}>
-                This dish uses a personalized photo and recipe steps. Regenerate your week to refresh media from
-                TheMealDB when available.
+                We could not load a cooking video for this dish. Try searching YouTube for a tutorial.
               </Text>
+              {youtubeSearchUrl ? (
+                <Pressable style={styles.searchBtn} onPress={openYoutubeSearch}>
+                  <Ionicons name="search" size={18} color="#fff" />
+                  <Text style={styles.searchBtnText}>Search recipe on YouTube</Text>
+                </Pressable>
+              ) : null}
             </View>
           )}
         </ScrollView>
@@ -81,6 +104,25 @@ const styles = StyleSheet.create({
     width: '100%',
     height: RS(200),
     borderRadius: theme.radius.xl,
+    marginBottom: theme.spacing.sm,
+  },
+  posterPlaceholder: {
+    backgroundColor: theme.colors.surface,
+    borderWidth: 1,
+    borderColor: theme.colors.borderLight,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: theme.spacing.sm,
+  },
+  posterPlaceholderText: {
+    fontSize: RF(12),
+    fontWeight: '600',
+    color: theme.colors.textMuted,
+  },
+  mediaLabel: {
+    fontSize: RF(12),
+    fontWeight: '700',
+    color: theme.colors.primary,
     marginBottom: theme.spacing.md,
   },
   badgeRow: {
@@ -106,4 +148,15 @@ const styles = StyleSheet.create({
     marginTop: RS(8),
     lineHeight: RF(20),
   },
+  searchBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: RS(8),
+    marginTop: RS(16),
+    backgroundColor: '#c4302b',
+    paddingHorizontal: RS(16),
+    paddingVertical: RS(12),
+    borderRadius: theme.radius.lg,
+  },
+  searchBtnText: { color: '#fff', fontWeight: '800', fontSize: RF(14) },
 });

@@ -1,26 +1,57 @@
 import { Platform } from 'react-native';
 import Constants from 'expo-constants';
 import { authHeaders, getToken, setToken } from './authStorage';
+import {
+  markBackendProbed,
+  setBackendOnline,
+  shouldProbeBackend,
+  warnBackendOnce,
+} from './backendConnectivity';
 
-/** LAN IP for Expo Go — auto-detected from Metro; override in .env as EXPO_PUBLIC_DEV_HOST */
-function getDevHost(): string {
-  if (Platform.OS === 'web') return 'localhost';
-  const override = process.env.EXPO_PUBLIC_DEV_HOST?.trim();
-  if (override) return override;
-  const fromExpo =
-    Constants.expoGoConfig?.debuggerHost ??
-    Constants.expoConfig?.hostUri?.split(':')[0] ??
-    (Constants as { manifest?: { debuggerHost?: string } }).manifest?.debuggerHost?.split(':')[0];
-  if (fromExpo) return String(fromExpo).split(':')[0];
-  return '192.168.100.39';
-}
 const DEFAULT_PORT = 3001;
 const PORT_CANDIDATES = [3001, 3002, 3003];
 const FETCH_TIMEOUT_MS = 12000;
-const PORT_PROBE_MS = 800;
+const PORT_PROBE_MS = 2500;
 
 let resolvedBase: string | null = null;
 let resolvePromise: Promise<string> | null = null;
+
+function normalizeHost(raw?: string | null): string | null {
+  if (!raw) return null;
+  const host = String(raw).split(':')[0].trim();
+  return host || null;
+}
+
+/** Ordered host candidates: Metro LAN IP, env override, emulator bridge, localhost fallbacks. */
+function collectHostCandidates(): string[] {
+  const seen = new Set<string>();
+  const add = (raw?: string | null) => {
+    const host = normalizeHost(raw);
+    if (host && !seen.has(host)) seen.add(host);
+  };
+
+  if (Platform.OS === 'web') {
+    add('localhost');
+    add('127.0.0.1');
+    return [...seen];
+  }
+
+  add(process.env.EXPO_PUBLIC_DEV_HOST?.trim());
+  add(Constants.expoGoConfig?.debuggerHost);
+  add(Constants.expoConfig?.hostUri?.split(':')[0]);
+  add((Constants as { manifest?: { debuggerHost?: string } }).manifest?.debuggerHost);
+
+  if (Platform.OS === 'android') add('10.0.2.2');
+  add('localhost');
+  add('127.0.0.1');
+
+  return [...seen];
+}
+
+function getDevHost(): string {
+  const hosts = collectHostCandidates();
+  return hosts[0] ?? 'localhost';
+}
 
 async function fetchWithTimeout(url: string, options: RequestInit = {}, ms = FETCH_TIMEOUT_MS) {
   const controller = new AbortController();
@@ -41,32 +72,57 @@ export const API_BASE = getApiBaseSync();
 
 export { getToken, setToken };
 
-/** Finds backend when it auto-switched port (3001 busy → 3002, etc.) */
-export async function resolveApiBase(): Promise<string> {
-  if (resolvedBase) return resolvedBase;
-  if (!resolvePromise) {
-    resolvePromise = (async () => {
-      for (const port of PORT_CANDIDATES) {
-        try {
-          const host = getDevHost();
-          const url = `http://${host}:${port}/api/health`;
-          const res = await fetchWithTimeout(url, { method: 'GET' }, PORT_PROBE_MS);
-          if (!res.ok) continue;
-          const data = (await res.json()) as { version?: string; api?: string };
-          if (data.version !== '2.0.0' && data.api !== 'full') continue;
-          resolvedBase = `http://${host}:${port}`;
-          if (port !== DEFAULT_PORT) {
-            console.warn(`[NutriFlex] Backend on port ${port} (auto-detected)`);
-          }
-          return resolvedBase;
-        } catch {
-          /* try next port */
+export { AI_DIET_SERVICE_UNAVAILABLE } from '../utils/dietAi';
+
+export function resetApiBase() {
+  resolvedBase = null;
+  resolvePromise = null;
+}
+
+async function probeBackendBase(force = false): Promise<string | null> {
+  if (!force && resolvedBase) return resolvedBase;
+  if (!force && !shouldProbeBackend() && resolvedBase) return resolvedBase;
+
+  markBackendProbed();
+  const hosts = collectHostCandidates();
+
+  for (const host of hosts) {
+    for (const port of PORT_CANDIDATES) {
+      try {
+        const url = `http://${host}:${port}/api/health`;
+        const res = await fetchWithTimeout(url, { method: 'GET' }, PORT_PROBE_MS);
+        if (!res.ok) continue;
+        const data = (await res.json()) as { version?: string; api?: string };
+        if (data.version !== '2.0.0' && data.api !== 'full') continue;
+        const base = `http://${host}:${port}`;
+        resolvedBase = base;
+        setBackendOnline(true);
+        if (port !== DEFAULT_PORT) {
+          console.info(`[NutriFlex] Backend on port ${port} (auto-detected)`);
         }
+        return base;
+      } catch {
+        /* try next host/port */
       }
-      resolvedBase = API_BASE;
-      return resolvedBase;
-    })();
+    }
   }
+
+  setBackendOnline(false);
+  return null;
+}
+
+/** Finds backend across LAN IP, localhost, and alternate ports (3001–3003). */
+export async function resolveApiBase(force = false): Promise<string> {
+  if (!force && resolvedBase) return resolvedBase;
+  if (!force && resolvePromise) return resolvePromise;
+
+  resolvePromise = (async () => {
+    const found = await probeBackendBase(force);
+    resolvePromise = null;
+    if (found) return found;
+    return getApiBaseSync();
+  })();
+
   return resolvePromise;
 }
 
@@ -167,8 +223,23 @@ export interface WorkoutExercise {
   wgerId?: number | null;
 }
 
+export interface WorkoutMlStructure {
+  workoutType: string;
+  intensity: string;
+  split: string;
+  daysPerWeek: string;
+  focus: string;
+  calorieBurnLevel: string;
+}
+
 export interface RecommendResponse {
   matchQuality: string;
+  ml?: {
+    model: string;
+    confidence: number;
+    structure: WorkoutMlStructure;
+    fieldConfidence?: Record<string, number>;
+  };
   profile: Record<string, unknown>;
   health: {
     bmr: number;
@@ -209,11 +280,12 @@ export interface AuthUser {
 export interface ProgressEntry {
   id: string;
   userId: string;
-  type?: 'weight' | 'workout';
-  weight: number;
+  type?: 'weight' | 'workout' | 'water';
+  weight: number | null;
   bodyFat: number | null;
   note: string;
   date: string;
+  glasses?: number | null;
   workoutTitle?: string | null;
   exercisesCompleted?: number | null;
   exercisesTotal?: number | null;
@@ -226,23 +298,29 @@ export interface ProgressSummary {
   latestWeight: number | null;
   changeKg: number;
   workoutsCompleted?: number;
+  workoutsThisWeek?: number;
+  waterToday?: number;
   entries: ProgressEntry[];
 }
 
 export interface DietFoodItem {
   food: string;
   name?: string;
+  itemId?: string;
   kcal: number;
   calories?: number;
   protein: number;
   carbs: number;
   fat: number;
   fats?: number;
+  done?: boolean;
+  eatenAt?: string;
   imageUrl?: string | null;
+  videoUrl?: string | null;
   youtubeUrl?: string | null;
   youtubeSearchUrl?: string | null;
   instructions?: string[];
-  source?: 'themealdb' | 'fallback' | string;
+  source?: 'themealdb' | 'ai-generated' | 'fallback' | string;
   enrichmentSource?: string;
   recipeSteps?: string[];
   recipeVideoUrl?: string | null;
@@ -251,11 +329,17 @@ export interface DietFoodItem {
   mealArea?: string | null;
   mealCategory?: string | null;
   matchedDish?: string | null;
-  matchType?: 'exact' | 'keyword' | null;
+  matchType?: 'exact' | 'alias' | 'country' | 'high_confidence' | 'keyword' | 'none' | null;
   countryCode?: string;
   countryName?: string;
   mediaMatched?: boolean;
+  mediaMissing?: boolean;
+  verified?: boolean;
+  verifiedDishId?: string | null;
+  canonicalName?: string | null;
+  youtubeVideoId?: string | null;
   imageFallback?: boolean;
+  enrichmentVersion?: number;
 }
 
 export interface DietMeal {
@@ -277,6 +361,8 @@ export interface GeneratedDiet {
   totalKcal: number;
   advice: string;
   source?: string;
+  goal?: string;
+  cached?: boolean;
 }
 
 export interface WorkoutDay {
@@ -308,35 +394,80 @@ export interface NotificationPrefs {
   eveningTime?: string;
 }
 
-async function apiFetch<T>(path: string, options: RequestInit = {}, timeoutMs = FETCH_TIMEOUT_MS): Promise<T> {
-  const base = await resolveApiBase();
-  let res: Response;
-  try {
-    res = await fetchWithTimeout(
-      `${base}${path}`,
-      {
-        ...options,
-        headers: { ...authHeaders(), ...(options.headers as Record<string, string>) },
-      },
-      timeoutMs,
-    );
-  } catch (e) {
-    const aborted = (e as Error)?.name === 'AbortError';
-    throw new Error(
-      aborted
-        ? `Request timed out. Is the backend running? cd backend && npm run restart`
-        : `Cannot reach NutriFlex server at ${base}. Start backend: cd backend && npm run restart`,
-    );
-  }
+async function apiFetchOnce<T>(
+  base: string,
+  path: string,
+  options: RequestInit,
+  timeoutMs: number,
+): Promise<T> {
+  const res = await fetchWithTimeout(
+    `${base}${path}`,
+    {
+      ...options,
+      headers: { ...authHeaders(), ...(options.headers as Record<string, string>) },
+    },
+    timeoutMs,
+  );
   if (!res.ok) {
-    const err = await res.json().catch(() => ({}));
-    throw new Error((err as { error?: string }).error || `API error ${res.status}`);
+    const errBody = (await res.json().catch(() => ({}))) as {
+      error?: string;
+      code?: string;
+      friendlyMessage?: string;
+      fixSuggestion?: string;
+      failedStage?: string;
+    };
+    const error = new Error(
+      errBody.friendlyMessage || errBody.error || `API error ${res.status}`,
+    ) as Error & {
+      code?: string;
+      friendlyMessage?: string;
+      fixSuggestion?: string;
+      failedStage?: string;
+      status?: number;
+    };
+    error.code = errBody.code || errBody.error;
+    error.friendlyMessage = errBody.friendlyMessage;
+    error.fixSuggestion = errBody.fixSuggestion;
+    error.failedStage = errBody.failedStage;
+    error.status = res.status;
+    throw error;
   }
+  setBackendOnline(true);
   return res.json() as Promise<T>;
 }
 
+async function apiFetch<T>(path: string, options: RequestInit = {}, timeoutMs = FETCH_TIMEOUT_MS): Promise<T> {
+  let base = await resolveApiBase();
+  try {
+    return await apiFetchOnce<T>(base, path, options, timeoutMs);
+  } catch (e) {
+    if (!isNetworkError(e)) throw e;
+
+    resetApiBase();
+    const retriedBase = await resolveApiBase(true);
+    if (retriedBase !== base) {
+      try {
+        return await apiFetchOnce<T>(retriedBase, path, options, timeoutMs);
+      } catch (retryErr) {
+        if (!isNetworkError(retryErr)) throw retryErr;
+        e = retryErr;
+        base = retriedBase;
+      }
+    }
+
+    setBackendOnline(false);
+    const aborted = (e as Error)?.name === 'AbortError';
+    const msg = aborted
+      ? 'Server not responding. Please try again in a moment.'
+      : `Unable to connect to NutriFlex. Check your internet connection.`;
+    warnBackendOnce(`[NutriFlex] ${msg}`);
+    const error = new Error(msg) as Error & { offline?: boolean };
+    error.offline = true;
+    throw error;
+  }
+}
+
 export async function fetchWorkoutRecommendation(body: RecommendRequest): Promise<RecommendResponse> {
-  const { enrichWorkoutPlan } = await import('./exerciseMedia');
   const plan = await apiFetch<RecommendResponse>(
     '/api/workout/recommend',
     {
@@ -345,7 +476,7 @@ export async function fetchWorkoutRecommendation(body: RecommendRequest): Promis
     },
     90000,
   );
-  return enrichWorkoutPlan(plan);
+  return plan;
 }
 
 export async function enrichWorkoutPlanApi(plan: RecommendResponse): Promise<RecommendResponse> {
@@ -427,34 +558,18 @@ export async function resendOtp(
   });
 }
 
-export async function registerAccount(name: string, email: string, password: string) {
-  const data = await apiFetch<{
-    token?: string;
-    user?: AuthUser;
-    message?: string;
-    error?: string;
-    success?: boolean;
-  }>('/api/auth/register', {
-    method: 'POST',
-    body: JSON.stringify({ name, email, password }),
-  });
-
-  if (data.error || data.success === false || !data.token || !data.user) {
-    throw new Error(data.error || 'Registration failed');
-  }
-
-  await setToken(data.token);
-  return { token: data.token, user: data.user, message: data.message };
-}
-
-/** @deprecated Register uses direct account creation — no OTP */
 export async function requestRegister(name: string, email: string, password: string) {
-  return registerAccount(name, email, password);
+  return sendOtp('signup', email, password, name);
 }
 
-/** @deprecated Register uses direct account creation — no OTP */
-export async function verifyRegister(_email: string, _code: string) {
-  throw new Error('Registration no longer requires a verification code');
+export async function verifyRegister(email: string, code: string) {
+  return verifyOtp('signup', email, code);
+}
+
+/** @deprecated Use requestRegister + verifyRegister (OTP flow) */
+export async function registerAccount(name: string, email: string, password: string) {
+  const challenge = await requestRegister(name, email, password);
+  return { requiresVerification: true, ...challenge };
 }
 
 export async function requestLogin(email: string, password: string) {
@@ -510,6 +625,32 @@ export async function changePassword(currentPassword: string, newPassword: strin
   });
 }
 
+export interface SubscriptionInfo {
+  active: boolean;
+  isPremium?: boolean;
+  plan: string;
+  status?: string;
+  planName?: string;
+  amount?: number;
+  currency?: string;
+  paymentProvider?: string | null;
+  transactionId?: string | null;
+  purchaseDate?: string | null;
+  expiresAt?: string | null;
+}
+
+export interface SubscriptionTransaction {
+  id: string;
+  plan: string;
+  status: string;
+  amount: number;
+  currency: string;
+  paymentProvider: string;
+  transactionId: string;
+  purchaseDate: string;
+  stripeSessionId?: string | null;
+}
+
 export async function getProfile() {
   return apiFetch<{
     id: string;
@@ -541,7 +682,41 @@ export async function updateProfile(body: {
   return apiFetch<{ name: string; email: string; profile: Record<string, unknown> | null; plan: RecommendResponse | null }>(
     '/api/user/profile',
     { method: 'PUT', body: JSON.stringify(body) },
+    60000,
   );
+}
+
+export interface DailyState {
+  date: string;
+  waterIntake: number;
+  mealDoneIds: string[];
+  profile: Record<string, unknown> | null;
+  plan: RecommendResponse | null;
+  aiDiet: GeneratedDiet | null;
+  aiDietMeta?: {
+    source?: string;
+    goal?: string;
+    calorieTarget?: number;
+    countryName?: string;
+    cacheKey?: string;
+  } | null;
+  dayIndex: number;
+}
+
+export async function getDailyState() {
+  return apiFetch<DailyState>('/api/user/daily-state');
+}
+
+export async function patchDailyState(body: {
+  waterIntake?: number;
+  mealDone?: { itemId: string; done: boolean };
+  plan?: RecommendResponse | null;
+  aiDiet?: GeneratedDiet | null;
+}) {
+  return apiFetch<DailyState>('/api/user/daily-state', {
+    method: 'PUT',
+    body: JSON.stringify(body),
+  });
 }
 
 export async function saveProgressEntry(weight: number, bodyFat?: number, note?: string) {
@@ -552,7 +727,7 @@ export async function saveProgressEntry(weight: number, bodyFat?: number, note?:
 }
 
 export async function saveWorkoutComplete(payload: {
-  weight: number;
+  weight?: number;
   workoutTitle: string;
   exercisesCompleted: number;
   exercisesTotal: number;
@@ -565,7 +740,7 @@ export async function saveWorkoutComplete(payload: {
     method: 'POST',
     body: JSON.stringify({
       type: 'workout',
-      weight: payload.weight,
+      ...(payload.weight != null ? { weight: payload.weight } : {}),
       note,
       workoutTitle: payload.workoutTitle,
       exercisesCompleted: payload.exercisesCompleted,
@@ -576,6 +751,13 @@ export async function saveWorkoutComplete(payload: {
   });
 }
 
+export async function saveWaterProgress(glasses: number) {
+  return apiFetch<{ entry: ProgressEntry }>('/api/progress/entry', {
+    method: 'POST',
+    body: JSON.stringify({ type: 'water', glasses }),
+  });
+}
+
 export async function getProgressSummary() {
   return apiFetch<ProgressSummary>('/api/progress/summary');
 }
@@ -583,25 +765,53 @@ export async function getProgressSummary() {
 export async function generateDiet(
   refresh = false,
   profile?: Record<string, unknown>,
+  workoutWeek?: unknown,
 ) {
-  return apiFetch<{
-    diet: GeneratedDiet;
-    source: string;
+  type DietGenerateRaw = {
+    diet?: GeneratedDiet;
+    dietPlan?: GeneratedDiet;
+    source?: string;
     cached?: boolean;
     calorieTarget?: number;
     goal?: string;
-  }>(
+    validation?: { productionReady?: boolean };
+  };
+
+  const raw = await apiFetch<DietGenerateRaw>(
     '/api/diet/generate',
     {
       method: 'POST',
-      body: JSON.stringify({ refresh, profile }),
+      body: JSON.stringify({ refresh, profile, workoutWeek }),
     },
-    90000,
+    180000,
   );
+
+  const diet = raw.diet ?? raw.dietPlan;
+  const source = raw.source ?? diet?.source ?? '';
+  const goal = raw.goal ?? diet?.goal;
+  const calorieTarget = raw.calorieTarget ?? diet?.totalKcal;
+
+  return {
+    ...raw,
+    diet,
+    dietPlan: diet,
+    source,
+    goal,
+    calorieTarget,
+    cached: raw.cached ?? Boolean(diet?.cached),
+  };
 }
 
 export async function sendChatMessage(message: string) {
-  return apiFetch<{ reply: string; source: string }>('/api/chat/message', {
+  return apiFetch<{
+    reply: string;
+    source: string;
+    premium?: boolean;
+    chatUsage?: { used: number; limit: number | null };
+    code?: string;
+    limit?: number;
+    used?: number;
+  }>('/api/chat/message', {
     method: 'POST',
     body: JSON.stringify({ message }),
   });
@@ -649,14 +859,58 @@ export async function getNotificationPushStatus() {
 }
 
 export async function getSubscriptionStatus() {
-  return apiFetch<{ subscription: { active: boolean; plan: string; planName?: string } }>(
-    '/api/subscription/status',
-  );
+  return apiFetch<{
+    subscription: SubscriptionInfo;
+    transactions: SubscriptionTransaction[];
+    chatUsage: { used: number; limit: number | null };
+    stripeConfigured?: boolean;
+  }>('/api/subscription/status');
 }
 
-export async function processPayment(planId: string, phone: string) {
-  return apiFetch<{ success: boolean; transactionId: string; message: string }>('/api/subscription/payment', {
+export async function getPremiumPlans() {
+  return apiFetch<{
+    plans: {
+      free: { id: string; name: string; price: number; currency: string; features: string[] };
+      premium: {
+        id: string;
+        name: string;
+        price: number;
+        currency: string;
+        interval: string;
+        days: number;
+        features: string[];
+      };
+    };
+    stripeConfigured: boolean;
+  }>('/api/subscription/plans');
+}
+
+export async function createStripeCheckout(options?: {
+  successUrl?: string;
+  cancelUrl?: string;
+}) {
+  return apiFetch<{ url: string; sessionId: string }>('/api/subscription/checkout', {
     method: 'POST',
-    body: JSON.stringify({ planId, phone, method: 'jazzcash' }),
+    body: JSON.stringify({
+      successUrl: options?.successUrl,
+      cancelUrl: options?.cancelUrl,
+    }),
   });
+}
+
+export async function confirmStripeCheckout(sessionId: string) {
+  return apiFetch<{
+    success: boolean;
+    message: string;
+    subscription: SubscriptionInfo;
+    transaction?: SubscriptionTransaction;
+  }>('/api/subscription/confirm', {
+    method: 'POST',
+    body: JSON.stringify({ sessionId }),
+  });
+}
+
+/** @deprecated Use createStripeCheckout + confirmStripeCheckout */
+export async function processPayment(_planId: string, _phone: string) {
+  throw new Error('Use Stripe checkout via createStripeCheckout()');
 }

@@ -32,6 +32,17 @@ export async function setToken(value: string | null): Promise<void> {
   }
 }
 
+/** Clear auth token + last email from memory and AsyncStorage. */
+export async function clearAuthStorage(): Promise<void> {
+  token = null;
+  loaded = false;
+  try {
+    await AsyncStorage.multiRemove([TOKEN_KEY, LAST_EMAIL_KEY]);
+  } catch {
+    /* storage unavailable */
+  }
+}
+
 export function authHeaders(): Record<string, string> {
   const t = getToken();
   const headers: Record<string, string> = { 'Content-Type': 'application/json' };

@@ -1,3 +1,5 @@
+import { lookupYouTubeId } from './exerciseYouTubeLookup';
+
 const GENERIC_IMAGE_MARKERS = [
   'photo-1534438327276',
   'photo-1476480862124',
@@ -11,29 +13,9 @@ const GENERIC_IMAGE_MARKERS = [
   'photo-1498837167922',
 ];
 
-function normalizeKey(name: string) {
-  return name.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
-}
-
-function hashSeed(str: string) {
-  let h = 2166136261;
-  for (let i = 0; i < str.length; i++) {
-    h ^= str.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return (h >>> 0).toString(36);
-}
-
-/** Unique per-exercise fallback image (picsum seed) — not a shared global placeholder. */
-export function exerciseSpecificFallbackImage(name: string): string {
-  const key = normalizeKey(name) || 'exercise';
-  const seed = `nutriflex-${key.replace(/\s+/g, '-')}-${hashSeed(key)}`;
-  return `https://picsum.photos/seed/${encodeURIComponent(seed)}/600/400`;
-}
-
 export function isGenericExerciseImage(url?: string | null): boolean {
   if (!url) return true;
-  if (url.includes('picsum.photos/seed/nutriflex-')) return false;
+  if (url.includes('picsum.photos/seed/nutriflex-')) return true;
   return GENERIC_IMAGE_MARKERS.some((marker) => url.includes(marker));
 }
 
@@ -42,15 +24,27 @@ export function youtubeThumbnailUrl(videoId?: string | null): string | null {
   return `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
 }
 
+/** Deterministic poster from exercise name — mirrors backend fallback. */
+export function exerciseSpecificFallbackImage(name: string): string {
+  const yt = lookupYouTubeId(name);
+  const thumb = youtubeThumbnailUrl(yt);
+  if (thumb) return thumb;
+  return 'https://img.youtube.com/vi/njeZ29umqVE/hqdefault.jpg';
+}
+
+/**
+ * Prefer backend-enriched URLs; only re-derive when missing or generic.
+ * Never override a valid exercise.imageUrl with a shared YouTube poster.
+ */
 export function resolveExerciseImage(
   exerciseName: string,
   imageUrl?: string | null,
   thumbnailUrl?: string | null,
   youtubeVideoId?: string | null,
 ): string {
-  const ytThumb = youtubeThumbnailUrl(youtubeVideoId);
-  if (ytThumb) return ytThumb;
   if (imageUrl && !isGenericExerciseImage(imageUrl)) return imageUrl;
   if (thumbnailUrl && !isGenericExerciseImage(thumbnailUrl)) return thumbnailUrl;
+  const ytThumb = youtubeThumbnailUrl(youtubeVideoId);
+  if (ytThumb) return ytThumb;
   return exerciseSpecificFallbackImage(exerciseName);
 }

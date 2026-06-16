@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-06-15T00:18:05.089Z",
+  "stage": "after_unique_assignment",
+  "totalDishes": 235,
+  "uniqueImageUrls": 235,
+  "uniqueYoutubeIds": 235,
+  "duplicateImageGroupCount": 0,
+  "duplicateYoutubeGroupCount": 0,
+  "dishesWithDuplicateImage": 0,
+  "dishesWithDuplicateYoutube": 0,
+  "duplicateImageGroups": [],
+  "duplicateYoutubeGroups": [],
+  "recommendations": [],
+  "strictUniquenessPass": true
+}

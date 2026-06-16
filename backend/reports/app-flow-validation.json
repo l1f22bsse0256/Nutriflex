@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-06-14T22:43:11.095Z",
+  "steps": [
+    {
+      "step": "backend_health",
+      "ok": true
+    },
+    {
+      "step": "signup_otp",
+      "ok": true
+    },
+    {
+      "step": "verify_signup",
+      "ok": true
+    },
+    {
+      "step": "workout_generation",
+      "ok": true
+    },
+    {
+      "step": "diet_generation",
+      "ok": true
+    },
+    {
+      "step": "profile_and_plan_persistence",
+      "ok": true
+    },
+    {
+      "step": "reload_saved_plans",
+      "ok": true
+    },
+    {
+      "step": "media_persistence_stable",
+      "ok": true
+    }
+  ],
+  "ok": true
+}

@@ -1,4 +1,4 @@
-import dotenv from 'dotenv';
+import { validateEnv } from './config/envValidation.js';
 import express from 'express';
 import cors from 'cors';
 import healthRoutes from './routes/health.js';
@@ -8,23 +8,40 @@ import authV1Routes from './routes/authV1.js';
 import userRoutes from './routes/user.js';
 import progressRoutes from './routes/progress.js';
 import dietRoutes from './routes/diet.js';
+import planRoutes from './routes/plan.js';
 import chatRoutes from './routes/chat.js';
 import notificationRoutes from './routes/notifications.js';
 import subscriptionRoutes from './routes/subscription.js';
 import { loadDataset } from './services/datasetLoader.js';
+import { initMlWorker, isWorkoutModelAvailable } from './services/mlWorker.js';
 import { openaiConfigured, aiDietConfigured, getDietProviderLabel } from './services/openaiService.js';
 import { isFcmConfigured } from './services/cloudPush.js';
 import { startPushScheduler } from './services/pushScheduler.js';
 import { connectMongo, isMongoConfigured, isMongoConnected } from './services/mongo.js';
 import { isEmailConfigured } from './services/emailService.js';
+import { handleStripeWebhook } from './services/stripeService.js';
 
-dotenv.config();
+validateEnv();
 
 const app = express();
 const DEFAULT_PORT = Number(process.env.PORT) || 3001;
 
 app.use(cors({ origin: true }));
-app.use(express.json());
+
+app.post('/api/subscription/webhook', express.raw({ type: 'application/json' }), async (req, res) => {
+  try {
+    const signature = req.headers['stripe-signature'];
+    if (!signature) return res.status(400).send('Missing stripe-signature');
+    const eventType = await handleStripeWebhook(req.body, signature);
+    res.json({ received: true, type: eventType });
+  } catch (e) {
+    console.error('Stripe webhook error:', e.message);
+    res.status(400).send(`Webhook Error: ${e.message}`);
+  }
+});
+
+app.use(express.json({ limit: '15mb' }));
+app.use(express.urlencoded({ extended: true, limit: '15mb' }));
 
 app.get('/', (_req, res) => {
   res.json({
@@ -33,15 +50,16 @@ app.get('/', (_req, res) => {
     endpoints: {
       auth:
         'POST /api/v1/auth/send-otp | verify-otp | resend-otp | forgot-password | reset-password (legacy: /api/auth/*)',
-      user: 'GET|PUT /api/user/profile',
+      user: 'GET|PUT /api/user/profile | GET|PUT /api/user/daily-state',
       health: 'POST /api/health/calculate',
       workout: 'POST /api/workout/recommend',
       progress: 'GET /api/progress/history | summary, POST /api/progress/entry',
       diet: 'POST /api/diet/generate',
+      plan: 'POST /api/plan/assemble',
       chat: 'POST /api/chat/message',
       notifications:
         'GET|PUT /api/notifications/prefs | POST register-token | test-push | GET status',
-      subscription: 'GET /api/subscription/plans | status, POST /api/subscription/payment',
+      subscription: 'GET /api/subscription/plans | status | features, POST /checkout | /confirm | Stripe webhook',
     },
   });
 });
@@ -57,7 +75,7 @@ app.get('/api/health', (_req, res) =>
     emailDelivery: isEmailConfigured(),
     dataStore: isMongoConnected() ? 'mongodb' : 'unavailable',
     collections: isMongoConnected()
-      ? ['users', 'progress', 'chats', 'notifications', 'push_tokens', 'subscriptions', 'verification_codes']
+      ? ['users', 'progress', 'chats', 'notifications', 'push_tokens', 'subscriptions', 'subscription_transactions', 'verification_codes', 'chat_daily_usage']
       : [],
   }),
 );
@@ -69,9 +87,17 @@ app.use('/api/health', healthRoutes);
 app.use('/api/workout', workoutRoutes);
 app.use('/api/progress', progressRoutes);
 app.use('/api/diet', dietRoutes);
+app.use('/api/plan', planRoutes);
 app.use('/api/chat', chatRoutes);
 app.use('/api/notifications', notificationRoutes);
 app.use('/api/subscription', subscriptionRoutes);
+
+app.use((err, _req, res, next) => {
+  if (err?.type === 'entity.too.large') {
+    return res.status(413).json({ error: 'Request payload too large. Try again or contact support.' });
+  }
+  next(err);
+});
 
 const dietProvider = getDietProviderLabel();
 console.log(`Diet AI provider: ${dietProvider} (AI_DIET_PROVIDER=${process.env.AI_DIET_PROVIDER || 'auto'})`);
@@ -89,7 +115,7 @@ if (openaiConfigured() && dietProvider === 'groq') {
   console.log('OpenAI key present but skipped for diet (using Groq). Chat may still use OpenAI unless quota fails.');
 }
 if (!aiDietConfigured()) {
-  console.warn('Only dataset fallback available for diet');
+  console.warn('AI diet unavailable — set GROQ_API_KEY or OPENAI_API_KEY in backend/.env');
 }
 
 if (isFcmConfigured()) {
@@ -144,6 +170,18 @@ function startServer(port) {
   } else {
     console.warn('MONGODB_URI missing — auth will return 503 until configured');
   }
+
+  if (isWorkoutModelAvailable()) {
+    try {
+      await initMlWorker();
+    } catch (e) {
+      console.error('Fatal: ML inference worker failed to start:', e.message);
+      process.exit(1);
+    }
+  } else {
+    console.warn('Workout ML model missing — POST /api/workout/recommend will fail until: cd backend && npm run train-ml');
+  }
+
   const mail = isEmailConfigured();
   const fromEmail = process.env.NUTRIFLEX_FROM_EMAIL?.trim() || 'onboarding@resend.dev';
   if (mail) {

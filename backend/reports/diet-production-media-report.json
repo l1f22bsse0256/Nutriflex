@@ -1,0 +1,582 @@
+{
+  "generatedAt": "2026-06-15T01:40:34.797Z",
+  "productionReady": true,
+  "pipeline": [
+    "backend: constrainDietToVerifiedLibrary → enrichDietPlan (verified-library only v12)",
+    "api: POST /api/diet/generate → full diet JSON",
+    "storage: users.aiDiet + diets collection (unchanged blob)",
+    "frontend: UserContext.aiDiet → diet-plan.tsx → MealDishCard / RecipeModal",
+    "ui render: simulateFrontendMealRender() mirrors mealMediaHelpers.ts v12"
+  ],
+  "pass": true,
+  "totalMeals": 588,
+  "mealsWithCorrectImage": 588,
+  "mealsWithCorrectVideo": 588,
+  "mealsWithExactMediaMatch": 588,
+  "duplicateMediaCount": 0,
+  "missingMediaCount": 0,
+  "scenarios": [
+    {
+      "countryCode": "PK",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "PK",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "PK",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "IN",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "IN",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "IN",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "US",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "US",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "US",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "GB",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "GB",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "GB",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "CA",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "CA",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "CA",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "AU",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "AU",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "AU",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "BE",
+      "budget": "low",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "BE",
+      "budget": "medium",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    },
+    {
+      "countryCode": "BE",
+      "budget": "high",
+      "pass": true,
+      "totalMeals": 28,
+      "mealsWithCorrectImage": 28,
+      "mealsWithCorrectVideo": 28,
+      "mealsWithExactMediaMatch": 28,
+      "duplicateMediaCount": 0,
+      "missingMediaCount": 0,
+      "failedMealCount": 0,
+      "uiPlaceholderCount": 0,
+      "uiSearchFallbackCount": 0
+    }
+  ],
+  "uiSamples": [
+    {
+      "food": "Vegetable upma",
+      "ui": {
+        "displayName": "Vegetable upma",
+        "canonicalName": "Vegetable upma",
+        "imageUri": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+        "youtubeVideoId": "ZT9LSsNXXe0",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZT9LSsNXXe0",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Prep fresh ingredients for Vegetable upma.",
+          "Cook on medium heat until fully heated through.",
+          "Serve warm as your PK breakfast."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Daal chawal",
+      "ui": {
+        "displayName": "Daal chawal",
+        "canonicalName": "Daal chawal",
+        "imageUri": "https://img.youtube.com/vi/ca51e7nMI2g/hqdefault.jpg",
+        "youtubeVideoId": "ca51e7nMI2g",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ca51e7nMI2g",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Gather ingredients for Daal chawal.",
+          "Cook with moderate oil and controlled portions.",
+          "Plate according to your NutriFlex calorie target."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Chana masala with roti",
+      "ui": {
+        "displayName": "Chana masala with roti",
+        "canonicalName": "Chana masala with roti",
+        "imageUri": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+        "youtubeVideoId": "YEGuTbpJckM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YEGuTbpJckM",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Prep fresh ingredients for Chana masala with roti.",
+          "Cook on medium heat until fully heated through.",
+          "Serve warm as your PK breakfast."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Roasted chana",
+      "ui": {
+        "displayName": "Roasted chana",
+        "canonicalName": "Roasted chana",
+        "imageUri": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
+        "youtubeVideoId": "q5f6Z6i1hQ8",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q5f6Z6i1hQ8",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Gather ingredients for Roasted chana.",
+          "Cook with moderate oil and controlled portions.",
+          "Plate according to your NutriFlex calorie target."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Vegetable upma",
+      "ui": {
+        "displayName": "Vegetable upma",
+        "canonicalName": "Vegetable upma",
+        "imageUri": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+        "youtubeVideoId": "ZT9LSsNXXe0",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZT9LSsNXXe0",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Prep fresh ingredients for Vegetable upma.",
+          "Cook on medium heat until fully heated through.",
+          "Serve warm as your PK breakfast."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Daal chawal",
+      "ui": {
+        "displayName": "Daal chawal",
+        "canonicalName": "Daal chawal",
+        "imageUri": "https://img.youtube.com/vi/ca51e7nMI2g/hqdefault.jpg",
+        "youtubeVideoId": "ca51e7nMI2g",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ca51e7nMI2g",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Gather ingredients for Daal chawal.",
+          "Cook with moderate oil and controlled portions.",
+          "Plate according to your NutriFlex calorie target."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Chana masala with roti",
+      "ui": {
+        "displayName": "Chana masala with roti",
+        "canonicalName": "Chana masala with roti",
+        "imageUri": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+        "youtubeVideoId": "YEGuTbpJckM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YEGuTbpJckM",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Prep fresh ingredients for Chana masala with roti.",
+          "Cook on medium heat until fully heated through.",
+          "Serve warm as your PK breakfast."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Roasted chana",
+      "ui": {
+        "displayName": "Roasted chana",
+        "canonicalName": "Roasted chana",
+        "imageUri": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
+        "youtubeVideoId": "q5f6Z6i1hQ8",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q5f6Z6i1hQ8",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Gather ingredients for Roasted chana.",
+          "Cook with moderate oil and controlled portions.",
+          "Plate according to your NutriFlex calorie target."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Vegetable upma",
+      "ui": {
+        "displayName": "Vegetable upma",
+        "canonicalName": "Vegetable upma",
+        "imageUri": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+        "youtubeVideoId": "ZT9LSsNXXe0",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZT9LSsNXXe0",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Prep fresh ingredients for Vegetable upma.",
+          "Cook on medium heat until fully heated through.",
+          "Serve warm as your PK breakfast."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Daal chawal",
+      "ui": {
+        "displayName": "Daal chawal",
+        "canonicalName": "Daal chawal",
+        "imageUri": "https://img.youtube.com/vi/ca51e7nMI2g/hqdefault.jpg",
+        "youtubeVideoId": "ca51e7nMI2g",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ca51e7nMI2g",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Gather ingredients for Daal chawal.",
+          "Cook with moderate oil and controlled portions.",
+          "Plate according to your NutriFlex calorie target."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Chana masala with roti",
+      "ui": {
+        "displayName": "Chana masala with roti",
+        "canonicalName": "Chana masala with roti",
+        "imageUri": "https://img.youtube.com/vi/YEGuTbpJckM/hqdefault.jpg",
+        "youtubeVideoId": "YEGuTbpJckM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YEGuTbpJckM",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Prep fresh ingredients for Chana masala with roti.",
+          "Cook on medium heat until fully heated through.",
+          "Serve warm as your PK breakfast."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    },
+    {
+      "food": "Roasted chana",
+      "ui": {
+        "displayName": "Roasted chana",
+        "canonicalName": "Roasted chana",
+        "imageUri": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
+        "youtubeVideoId": "q5f6Z6i1hQ8",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q5f6Z6i1hQ8",
+        "hasVerifiedVideo": true,
+        "instructions": [
+          "Gather ingredients for Roasted chana.",
+          "Cook with moderate oil and controlled portions.",
+          "Plate according to your NutriFlex calorie target."
+        ],
+        "mediaMissing": false,
+        "isVerifiedLibrary": true,
+        "showsPlaceholder": false,
+        "showsVideoButton": true,
+        "showsSearchFallback": false
+      },
+      "pass": true
+    }
+  ],
+  "duplicateMediaDetails": [],
+  "failedMeals": []
+}

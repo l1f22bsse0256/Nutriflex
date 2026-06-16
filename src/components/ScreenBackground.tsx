@@ -1,6 +1,7 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { StyleSheet, View, ViewStyle } from 'react-native';
-import { Edge, SafeAreaView } from 'react-native-safe-area-context';
+import { Edge } from 'react-native-safe-area-context';
+import { SafeAreaShell } from './SafeAreaShell';
 import { RS, RV } from '../theme/responsive';
 import { theme } from '../theme';
 
@@ -30,9 +31,9 @@ export function ScreenBackground({
       />
       <View style={styles.blobTop} />
       <View style={styles.blobBottom} />
-      <SafeAreaView style={styles.safe} edges={edges}>
+      <SafeAreaShell style={styles.safe} edges={edges}>
         {children}
-      </SafeAreaView>
+      </SafeAreaShell>
     </View>
   );
 }

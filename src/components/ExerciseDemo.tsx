@@ -36,6 +36,7 @@ export function ExerciseDemo({
   exerciseName,
   imageUrl,
   thumbnailUrl,
+  videoUrl,
   youtubeUrl,
   youtubeVideoId,
   instructions = [],
@@ -44,12 +45,12 @@ export function ExerciseDemo({
   showHeroImage = true,
 }: Props) {
   const youtubeId = useMemo(
-    () => resolveExerciseYouTubeId(exerciseName, youtubeUrl, youtubeVideoId),
-    [exerciseName, youtubeUrl, youtubeVideoId],
+    () => resolveExerciseYouTubeId(exerciseName, youtubeUrl ?? videoUrl, youtubeVideoId),
+    [exerciseName, youtubeUrl, videoUrl, youtubeVideoId],
   );
   const youtubeIds = useMemo(
-    () => resolveExerciseYouTubeIds(exerciseName, youtubeUrl, youtubeVideoId),
-    [exerciseName, youtubeUrl, youtubeVideoId],
+    () => resolveExerciseYouTubeIds(exerciseName, youtubeUrl, youtubeVideoId, videoUrl),
+    [exerciseName, youtubeUrl, youtubeVideoId, videoUrl],
   );
   const guide = useMemo(() => getExerciseGuide(exerciseName), [exerciseName]);
   const bundledFallback = guide.videoSource ?? fallbackVideo;
@@ -82,7 +83,7 @@ export function ExerciseDemo({
           <PremiumImage uri={poseImage} style={styles.poster} priority="high" />
           <View style={styles.posterBadge}>
             <Ionicons name="body-outline" size={14} color="#fff" />
-            <Text style={styles.posterBadgeText}>Demo preview</Text>
+            <Text style={styles.posterBadgeText}>Preview</Text>
           </View>
         </View>
       ) : null}
@@ -91,7 +92,7 @@ export function ExerciseDemo({
         <View style={styles.videoBlock}>
           <View style={styles.videoLabelRow}>
             <Ionicons name="videocam" size={18} color={theme.colors.primary} />
-            <Text style={styles.videoLabel}>Exercise demonstration video</Text>
+            <Text style={styles.videoLabel}>Exercise video</Text>
           </View>
           {mode === 'youtube' && youtubeIds.length ? (
             <ExerciseYouTubePlayer

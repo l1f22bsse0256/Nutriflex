@@ -45,6 +45,7 @@
     ],
     "extra": {
       "router": {},
+      "notificationsNote": "Remote push requires a development build (npx expo run:android). Local reminders work in Expo Go with limits.",
       "eas": {
         "projectId": "10659d63-d25c-4e83-82e1-012fc38ea97b"
       }

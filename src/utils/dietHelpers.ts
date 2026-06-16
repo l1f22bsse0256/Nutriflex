@@ -1,6 +1,6 @@
 import type { DietDay, DietFoodItem, DietMeal, GeneratedDiet } from '../services/api';
-import { foodishImageUrl } from './mealImages';
-import { toYouTubeEmbedUrl } from './youtube';
+import { MEAL_ENRICHMENT_VERSION } from './mealMediaHelpers';
+import { buildYouTubeSearchUrl, toYouTubeEmbedUrl } from './youtube';
 
 const WEEK = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
@@ -36,7 +36,11 @@ function normalizeFoodItem(raw: Record<string, unknown>): DietFoodItem | null {
     (raw.youtubeUrl as string | null | undefined) ??
     (raw.recipeVideoUrl as string | null | undefined) ??
     null;
-  const youtubeSearchUrl = (raw.youtubeSearchUrl as string | null | undefined) ?? null;
+  const youtubeSearchUrl =
+    (raw.youtubeSearchUrl as string | null | undefined) ??
+    buildYouTubeSearchUrl(
+      `${food} recipe${raw.countryName ? ` ${String(raw.countryName)}` : ''}`,
+    );
 
   let instructions = Array.isArray(raw.instructions)
     ? (raw.instructions as string[]).filter(Boolean)
@@ -44,7 +48,7 @@ function normalizeFoodItem(raw: Record<string, unknown>): DietFoodItem | null {
       ? (raw.recipeSteps as string[]).filter(Boolean)
       : [];
 
-  if (!instructions.length) {
+  if (!instructions.length && !raw.verifiedDishId) {
     instructions = inferRecipeSteps(food, (raw.countryName as string) || 'local');
   }
 
@@ -53,12 +57,12 @@ function normalizeFoodItem(raw: Record<string, unknown>): DietFoodItem | null {
     (raw.image as string | null | undefined) ||
     null;
 
-  if (!imageUrl && source === 'fallback') {
-    imageUrl = foodishImageUrl(food);
-  }
-
+  const youtubeVideoId = (raw.youtubeVideoId as string) || null;
   const recipeEmbedUrl =
-    (raw.recipeEmbedUrl as string) || toYouTubeEmbedUrl(youtubeUrl) || null;
+    (raw.recipeEmbedUrl as string) ||
+    toYouTubeEmbedUrl(youtubeUrl) ||
+    toYouTubeEmbedUrl(youtubeVideoId) ||
+    null;
 
   return {
     food,
@@ -86,7 +90,16 @@ function normalizeFoodItem(raw: Record<string, unknown>): DietFoodItem | null {
     countryCode: (raw.countryCode as string) || undefined,
     countryName: (raw.countryName as string) || undefined,
     mediaMatched: Boolean(raw.mediaMatched),
+    mediaMissing: Boolean(raw.mediaMissing),
+    verified: raw.verified !== false && !raw.mediaMissing,
+    verifiedDishId: (raw.verifiedDishId as string) || null,
+    canonicalName: (raw.canonicalName as string) || null,
+    youtubeVideoId,
     imageFallback: Boolean(raw.imageFallback),
+    enrichmentVersion: Number(raw.enrichmentVersion ?? 0) || undefined,
+    itemId: (raw.itemId as string) || undefined,
+    done: Boolean(raw.done),
+    eatenAt: (raw.eatenAt as string) || undefined,
   };
 }
 
@@ -144,4 +157,107 @@ export function sumDayMacros(day: DietDay) {
   return { protein, carbs, fat, kcal };
 }
 
+/** Scale one day's meals so item kcal sum equals target (dynamic per user metrics). */
+export function scaleDietDayToTarget(day: DietDay, targetKcal: number): DietDay {
+  const current = sumDayMacros(day).kcal;
+  if (!current || !targetKcal || Math.abs(current - targetKcal) < 5) {
+    return { ...day, totalKcal: targetKcal || current };
+  }
+  const ratio = targetKcal / current;
+  const meals = day.meals.map((meal) => ({
+    ...meal,
+    items: meal.items.map((item) => ({
+      ...item,
+      kcal: Math.max(1, Math.round(item.kcal * ratio)),
+      calories: Math.max(1, Math.round((item.calories ?? item.kcal) * ratio)),
+      protein: Math.max(1, Math.round(item.protein * ratio)),
+      carbs: Math.max(1, Math.round(item.carbs * ratio)),
+      fat: Math.max(1, Math.round(item.fat * ratio)),
+      fats: Math.max(1, Math.round((item.fats ?? item.fat) * ratio)),
+    })),
+  }));
+  return { ...day, meals, totalKcal: targetKcal };
+}
+
+/** Scale every day in a plan to the user's calorie target. */
+export function scaleDietToCalorieTarget(diet: GeneratedDiet, targetKcal: number): GeneratedDiet {
+  if (!targetKcal || !diet) return diet;
+  if (diet.days?.length) {
+    return {
+      ...diet,
+      days: diet.days.map((day) => scaleDietDayToTarget(day, targetKcal)),
+      totalKcal: targetKcal,
+    };
+  }
+  if (diet.meals?.length) {
+    const pseudoDay: DietDay = {
+      day: 1,
+      dayName: 'Monday',
+      meals: diet.meals,
+      totalKcal: diet.totalKcal,
+    };
+    const scaled = scaleDietDayToTarget(pseudoDay, targetKcal);
+    return { ...diet, meals: scaled.meals, totalKcal: targetKcal };
+  }
+  return diet;
+}
+
 export { WEEK };
+
+const VALID_MEAL_MATCH_TYPES = new Set(['exact', 'alias', 'country', 'high_confidence', 'none']);
+const INVALID_MEAL_MATCH_TYPES = new Set(['fuzzy', 'category', 'guaranteed', 'catalog', 'catalog-slot', 'keyword']);
+
+function isAcceptableMealMatchType(matchType?: string | null): boolean {
+  if (!matchType || matchType === 'none') return true;
+  if (INVALID_MEAL_MATCH_TYPES.has(matchType)) return false;
+  return VALID_MEAL_MATCH_TYPES.has(matchType);
+}
+
+/** True when every meal item has post-AI enrichment (safe to render). */
+export function isDietFullyEnriched(diet: GeneratedDiet | null | undefined): boolean {
+  return !dietMediaNeedsRefresh(diet);
+}
+
+/** Minimum bar after generate — has days, images, and a watch/search URL per item. */
+export function isDietRenderable(diet: GeneratedDiet | null | undefined): boolean {
+  const normalized = normalizeGeneratedDiet(diet);
+  if (!normalized?.days?.length) return false;
+  for (const day of normalized.days) {
+    for (const meal of day.meals || []) {
+      for (const item of meal.items || []) {
+        if (item.mediaMissing) {
+          if (!item.youtubeSearchUrl && !item.recipeWatchUrl) return false;
+          continue;
+        }
+        if (!item.imageUrl) return false;
+        if (!item.youtubeSearchUrl && !item.recipeWatchUrl && !item.youtubeUrl) return false;
+      }
+    }
+  }
+  return true;
+}
+
+/** Client-side stale-media check — mirrors backend dietNeedsEnrichment triggers */
+export function dietMediaNeedsRefresh(diet: GeneratedDiet | null | undefined): boolean {
+  const normalized = normalizeGeneratedDiet(diet);
+  if (!normalized?.days?.length) return Boolean(diet && !normalized?.days?.length);
+  for (const day of normalized.days) {
+    for (const meal of day.meals || []) {
+      for (const item of meal.items || []) {
+        if ((item.enrichmentVersion ?? 0) < MEAL_ENRICHMENT_VERSION) return true;
+        if (item.mediaMissing) {
+          if (!item.youtubeSearchUrl && !item.recipeWatchUrl) return true;
+          continue;
+        }
+        if (!item.imageUrl) return true;
+        if (!item.youtubeSearchUrl && !item.recipeWatchUrl) return true;
+        if (item.source === 'themealdb' && !item.mediaMatched) return true;
+        if (item.source === 'fallback') return true;
+        if (String(item.imageUrl).includes('picsum.photos')) return true;
+        if (item.mediaMatched && !isAcceptableMealMatchType(item.matchType)) return true;
+        if (String(item.matchType) === 'catalog-slot') return true;
+      }
+    }
+  }
+  return false;
+}

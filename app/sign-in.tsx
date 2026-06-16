@@ -11,6 +11,7 @@ import {
 import type { AuthUser } from '../src/services/api';
 import { getLastSignInEmail, setLastSignInEmail } from '../src/services/authStorage';
 import { useUser } from '../src/context/UserContext';
+import { usePremium } from '../src/context/PremiumContext';
 import { ScreenBackground } from '../src/components/ScreenBackground';
 import { ScreenScroll } from '../src/components/ScreenScroll';
 import { GradientButton } from '../src/components/GradientButton';
@@ -24,12 +25,14 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
 
 export default function SignInScreen() {
   const router = useRouter();
-  const { updateProfile, setPlan } = useUser();
+  const { updateProfile, setPlan, syncFromBackend } = useUser();
+  const { refreshPremium } = usePremium();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [code, setCode] = useState('');
   const [step, setStep] = useState<'credentials' | 'verify'>('credentials');
   const [statusMsg, setStatusMsg] = useState('');
+  const [devCode, setDevCode] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [serverStatus, setServerStatus] = useState<{
     ok: boolean;
@@ -45,7 +48,7 @@ export default function SignInScreen() {
   }, []);
 
   const finishAuth = useCallback(
-    (user: AuthUser) => {
+    async (user: AuthUser) => {
       updateProfile({ name: user.name, email: user.email });
       if (user.profile && typeof user.profile === 'object') {
         const p = user.profile as Record<string, string>;
@@ -62,14 +65,18 @@ export default function SignInScreen() {
           activityLevel: (p.activityLevel as never) || 'moderate',
           bmi: Number(p.bmi) || 0,
           bmiLevel: String(p.bmiLevel ?? 'Normal'),
+          countryCode: String(p.countryCode ?? 'PK'),
+          countryName: String(p.countryName ?? 'Pakistan'),
         });
       }
       if (user.plan) setPlan(user.plan);
+      await syncFromBackend();
+      void refreshPremium();
       const p = user.profile as Record<string, unknown> | null | undefined;
       const profileComplete = Boolean(p?.height && p?.weight && user.plan);
       router.push(profileComplete ? '/(tabs)' : '/input-metrics');
     },
-    [router, setPlan, updateProfile],
+    [router, setPlan, updateProfile, syncFromBackend, refreshPremium],
   );
 
   const sendCode = async () => {
@@ -87,6 +94,7 @@ export default function SignInScreen() {
       await setLastSignInEmail(email.trim());
       setStep('verify');
       setStatusMsg(res.message);
+      setDevCode(res.devCode ?? null);
     } catch (e) {
       const err = e as Error;
       if (isNetworkError(e)) {
@@ -104,6 +112,7 @@ export default function SignInScreen() {
     try {
       const res = await resendOtp('login', email.trim(), password);
       setStatusMsg(res.message);
+      setDevCode(res.devCode ?? null);
       Alert.alert('Code resent', res.message);
     } catch (e) {
       Alert.alert('Resend failed', (e as Error).message);
@@ -121,7 +130,7 @@ export default function SignInScreen() {
     try {
       const { user } = await verifyLogin(email.trim(), code.trim());
       await setLastSignInEmail(user.email);
-      finishAuth(user);
+      await finishAuth(user);
     } catch (e) {
       Alert.alert('Verification failed', (e as Error).message);
     } finally {
@@ -139,16 +148,9 @@ export default function SignInScreen() {
         {serverStatus?.ok === false ? (
           <View style={styles.serverBanner}>
             <Text style={styles.serverBannerText}>
-              Backend offline — run: cd backend → npm run restart
+              Unable to connect right now. Check your internet and try again.
             </Text>
           </View>
-        ) : null}
-        {serverStatus?.ok ? (
-          <Text style={styles.serverOk}>
-            Server connected
-            {serverStatus.mongo ? ' · MongoDB live' : ' · MongoDB not connected'}
-            {serverStatus.gmailSmtp ? ' · NutriFlex emails on' : ' · add RESEND_API_KEY'}
-          </Text>
         ) : null}
 
         <PremiumCard style={styles.form} variant="elevated">
@@ -185,6 +187,13 @@ export default function SignInScreen() {
           ) : (
             <>
               <Text style={styles.verifyHint}>{statusMsg}</Text>
+              {devCode ? (
+                <View style={styles.devCodeBox}>
+                  <Text style={styles.devCodeLabel}>Verification code</Text>
+                  <Text style={styles.devCodeValue}>{devCode}</Text>
+                  <Text style={styles.devCodeNote}>Could not send email — use the code above to continue.</Text>
+                </View>
+              ) : null}
               <InputField
                 icon="key-outline"
                 placeholder="6-digit NutriFlex code"
@@ -230,6 +239,22 @@ const styles = StyleSheet.create({
   forgot: { alignSelf: 'flex-end', marginBottom: theme.spacing.lg, marginTop: -theme.spacing.xs },
   forgotText: { color: theme.colors.secondary, fontWeight: '600', fontSize: RF(14) },
   verifyHint: { fontSize: RF(13), color: theme.colors.primary, marginBottom: theme.spacing.md, lineHeight: RF(20) },
+  devCodeBox: {
+    backgroundColor: theme.colors.successSoft,
+    borderRadius: theme.radius.md,
+    padding: theme.spacing.md,
+    marginBottom: theme.spacing.md,
+    alignItems: 'center',
+  },
+  devCodeLabel: { fontSize: RF(12), color: theme.colors.textSecondary, fontWeight: '600' },
+  devCodeValue: {
+    fontSize: RF(32),
+    fontWeight: '800',
+    letterSpacing: 6,
+    color: theme.colors.secondary,
+    marginVertical: 8,
+  },
+  devCodeNote: { fontSize: RF(12), color: theme.colors.textMuted, textAlign: 'center', lineHeight: RF(18) },
   resend: { marginTop: theme.spacing.md, alignSelf: 'center', paddingVertical: theme.spacing.sm },
   resendText: { color: theme.colors.secondary, fontWeight: '700', fontSize: RF(14) },
   backStep: { marginTop: theme.spacing.sm, alignSelf: 'center' },

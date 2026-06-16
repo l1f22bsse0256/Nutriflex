@@ -8,6 +8,7 @@ import {
   getToken,
 } from '../src/services/api';
 import { profileToDietPayload, dietCacheKeyFromProfile } from '../src/services/dietMetrics';
+import { AI_DIET_UNAVAILABLE_MESSAGE, isAiDietUnavailableError, isAiGeneratedDietSource } from '../src/utils/dietAi';
 import { ScreenBackground } from '../src/components/ScreenBackground';
 import { ScreenScroll } from '../src/components/ScreenScroll';
 import { GradientButton } from '../src/components/GradientButton';
@@ -56,7 +57,7 @@ export default function EditProfileScreen() {
       <ScreenScroll withTabBar contentStyle={{ paddingTop: theme.spacing.lg }}>
         <AppHeader title="Edit profile" showBack backFallbackHref="/(tabs)/profile" />
         <PremiumCard variant="elevated">
-          <SectionHeader icon="globe-outline" title="Country" subtitle="Updates AI meal cuisine" color={theme.colors.accent} />
+          <SectionHeader icon="globe-outline" title="Country" subtitle="Updates your meal cuisine" color={theme.colors.accent} />
           <CountryPicker value={countryCode} onChange={(c) => setCountryCode(c.code)} />
         </PremiumCard>
         <PremiumCard variant="elevated">
@@ -71,7 +72,7 @@ export default function EditProfileScreen() {
           ))}
         </PremiumCard>
         <PremiumCard variant="elevated" style={styles.goalCard}>
-          <Text style={styles.label}>GOAL (updates AI diet & calories)</Text>
+          <Text style={styles.label}>Goal</Text>
           <View style={styles.segment}>
             {goals.map((g) => (
               <Pressable key={g.key} style={[styles.seg, goal === g.key && styles.segOn]} onPress={() => setGoal(g.key)}>
@@ -115,8 +116,11 @@ export default function EditProfileScreen() {
                 targetWeight: parseFloat(profile.targetWeight) || parseFloat(weight),
               });
               setPlan(rec);
-              const dietRes = await generateDiet(true, profileToDietPayload(nextProfile));
-              setAiDiet(dietRes.diet, {
+              const dietRes = await generateDiet(false, profileToDietPayload(nextProfile));
+              if (!isAiGeneratedDietSource(dietRes.source)) {
+                throw new Error(AI_DIET_UNAVAILABLE_MESSAGE);
+              }
+              await setAiDiet(dietRes.diet, {
                 source: dietRes.source,
                 goal: dietRes.goal || goal,
                 calorieTarget: dietRes.calorieTarget ?? rec.health.calorieTarget,
@@ -130,10 +134,14 @@ export default function EditProfileScreen() {
                   plan: rec,
                 });
               }
-              Alert.alert('Saved', 'Profile and AI Food diary meals updated for your new goal.');
+              Alert.alert('Saved', 'Profile and food diary updated for your new goal.');
               router.back();
             } catch (e) {
-              Alert.alert('Save failed', (e as Error).message);
+              if (isAiDietUnavailableError(e)) {
+                Alert.alert('Diet unavailable', AI_DIET_UNAVAILABLE_MESSAGE);
+              } else {
+                Alert.alert('Save failed', (e as Error).message);
+              }
             } finally {
               setSaving(false);
             }

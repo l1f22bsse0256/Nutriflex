@@ -2,15 +2,21 @@ import 'react-native-gesture-handler';
 import 'react-native-reanimated';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { InteractionManager } from 'react-native';
+import { InteractionManager, LogBox } from 'react-native';
 import { useEffect } from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { OfflineBanner } from '../src/components/OfflineBanner';
 import { SessionBootstrap } from '../src/components/SessionBootstrap';
+import { PremiumProvider } from '../src/context/PremiumContext';
 import { UserProvider } from '../src/context/UserContext';
 import { prefetchPremiumImages } from '../src/utils/prefetchImages';
 
 export default function RootLayout() {
   useEffect(() => {
+    LogBox.ignoreLogs([
+      'SafeAreaView has been deprecated',
+      'expo-notifications: Android Push notifications',
+    ]);
     const task = InteractionManager.runAfterInteractions(() => {
       prefetchPremiumImages();
     });
@@ -19,8 +25,10 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <UserProvider>
+        <PremiumProvider>
         <SessionBootstrap>
           <StatusBar style="dark" />
+          <OfflineBanner />
           <Stack
             screenOptions={{
               headerShown: false,
@@ -47,9 +55,11 @@ export default function RootLayout() {
           <Stack.Screen name="privacy" />
           <Stack.Screen name="change-password" />
           <Stack.Screen name="subscription" />
+          <Stack.Screen name="premium-features" />
           <Stack.Screen name="payment" />
         </Stack>
         </SessionBootstrap>
+        </PremiumProvider>
       </UserProvider>
     </SafeAreaProvider>
   );

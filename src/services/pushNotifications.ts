@@ -1,7 +1,11 @@
 import Constants from 'expo-constants';
 import { Platform } from 'react-native';
-import * as Notifications from 'expo-notifications';
 import { registerPushToken } from './api';
+import {
+  EXPO_GO_NOTIFICATIONS_NOTE,
+  logExpoGoNotificationNoteOnce,
+  remotePushSupported,
+} from './notificationsCompat';
 import { requestNotificationPermission } from './notificationScheduler';
 
 export type PushRegistration = {
@@ -9,12 +13,19 @@ export type PushRegistration = {
   provider: 'fcm' | 'expo' | null;
 };
 
-/** Register device for cloud push (native FCM or Expo push token). */
+/** Register device for cloud push (native FCM or Expo push token). Skipped in Expo Go. */
 export async function registerCloudPushToken(): Promise<PushRegistration> {
   if (Platform.OS === 'web') return { token: null, provider: null };
 
+  if (!remotePushSupported()) {
+    logExpoGoNotificationNoteOnce();
+    return { token: null, provider: null };
+  }
+
   const granted = await requestNotificationPermission();
   if (!granted) return { token: null, provider: null };
+
+  const Notifications = await import('expo-notifications');
 
   try {
     const device = await Notifications.getDevicePushTokenAsync();
@@ -27,7 +38,7 @@ export async function registerCloudPushToken(): Promise<PushRegistration> {
       return { token: String(device.data), provider: 'fcm' };
     }
   } catch {
-    /* Expo Go — use Expo push token */
+    /* fall through to Expo push token */
   }
 
   const projectId =
@@ -40,11 +51,18 @@ export async function registerCloudPushToken(): Promise<PushRegistration> {
     return { token: null, provider: null };
   }
 
-  const expo = await Notifications.getExpoPushTokenAsync({ projectId });
-  await registerPushToken({
-    token: expo.data,
-    platform: Platform.OS,
-    provider: 'expo',
-  });
-  return { token: expo.data, provider: 'expo' };
+  try {
+    const expo = await Notifications.getExpoPushTokenAsync({ projectId });
+    await registerPushToken({
+      token: expo.data,
+      platform: Platform.OS,
+      provider: 'expo',
+    });
+    return { token: expo.data, provider: 'expo' };
+  } catch (err) {
+    console.warn('[NutriFlex] Cloud push registration failed:', (err as Error).message);
+    return { token: null, provider: null };
+  }
 }
+
+export { EXPO_GO_NOTIFICATIONS_NOTE };

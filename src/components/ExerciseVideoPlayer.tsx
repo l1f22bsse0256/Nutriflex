@@ -72,7 +72,7 @@ function BundledVideoPlayer({
     return (
       <View style={styles.fallback}>
         <Ionicons name="fitness" size={48} color={theme.colors.primary} />
-        <Text style={styles.fallbackTitle}>Could not play demo</Text>
+        <Text style={styles.fallbackTitle}>Could not play video</Text>
         <Text style={styles.fallbackSub}>Tap retry — video is bundled in the app</Text>
         <Pressable
           style={styles.retryBtn}
@@ -102,7 +102,7 @@ function BundledVideoPlayer({
       {buffering ? (
         <View style={styles.buffer}>
           <ActivityIndicator size="large" color="#fff" />
-          <Text style={styles.bufferText}>Loading demo…</Text>
+          <Text style={styles.bufferText}>Loading video…</Text>
         </View>
       ) : null}
     </>
@@ -116,7 +116,7 @@ export function ExerciseVideoPlayer({ videoSource, title, onPlaybackError }: Pro
     <View style={styles.wrap}>
       <View style={styles.labelRow}>
         <Ionicons name="videocam" size={18} color={theme.colors.primary} />
-        <Text style={styles.label}>In-app demonstration · {title}</Text>
+        <Text style={styles.label}>Exercise video · {title}</Text>
       </View>
 
       <View style={styles.playerBox}>
@@ -130,7 +130,7 @@ export function ExerciseVideoPlayer({ videoSource, title, onPlaybackError }: Pro
 
       <View style={styles.hintRow}>
         <Ionicons name="phone-portrait-outline" size={14} color={theme.colors.textMuted} />
-        <Text style={styles.hint}>Bundled demo — plays inside NutriFlex (no internet needed)</Text>
+        <Text style={styles.hint}>Offline video guide — no internet needed</Text>
       </View>
     </View>
   );

@@ -22,7 +22,7 @@ export default function WorkoutInstructionScreen() {
   const router = useRouter();
   const goBack = useAppBack('/workout-plan');
   const params = useLocalSearchParams<{ session?: string; start?: string; day?: string }>();
-  const { plan, profile, setExerciseDone, setPlan } = useUser();
+  const { plan, profile, setExerciseDone, setPlan, onWorkoutComplete } = useUser();
   const dayIndex = parseInt(params.day || String(plan?.workout.dayIndex ?? 0), 10);
   const exercises = plan?.workout.exercises ?? [];
   const total = exercises.length;
@@ -82,9 +82,9 @@ export default function WorkoutInstructionScreen() {
       finalPlan = { ...finalPlan, workoutWeek: { ...plan.workoutWeek, days } };
     }
     setPlan(finalPlan);
+    onWorkoutComplete();
     const durationMin = Math.max(1, Math.round(seconds / 60));
     const payload = {
-      weight: parseFloat(profile.weight) || 70,
       workoutTitle: plan.workout.title,
       exercisesCompleted: total,
       exercisesTotal: total,
@@ -99,7 +99,7 @@ export default function WorkoutInstructionScreen() {
       } else {
         await appendLocalWorkoutLog({
           type: 'workout',
-          weight: payload.weight,
+          weight: parseFloat(profile.weight) || null,
           bodyFat: null,
           note: `Completed ${plan.workout.title}`,
           date: new Date().toISOString(),
@@ -116,7 +116,7 @@ export default function WorkoutInstructionScreen() {
     } finally {
       setSaving(false);
     }
-  }, [plan, profile.weight, seconds, total, exercises, setPlan, dayIndex]);
+  }, [plan, seconds, total, exercises, setPlan, dayIndex, onWorkoutComplete, profile.weight]);
 
   const markDoneAndNext = () => {
     if (!ex) return;

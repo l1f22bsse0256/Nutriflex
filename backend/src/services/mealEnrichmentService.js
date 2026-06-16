@@ -3,10 +3,33 @@ import {
   getMealDbAreasForCountry,
   resolveCountryName,
 } from './countryMealDb.js';
+import { resolveMealMedia } from '../data/mealMediaResolver.js';
+import {
+  lookupMealMediaRow,
+  mealYoutubePoster,
+  pickAltMealYoutube,
+} from '../data/mealMediaMaps.js';
+import { findVerifiedDishByName, lookupVerifiedDishMedia, findClosestVerifiedDish } from '../data/verifiedDishLibrary.js';
+import { constrainDietToVerifiedLibrary } from './verifiedDishService.js';
 
 const MEAL_DB = 'https://www.themealdb.com/api/json/v1/1';
 const lookupCache = new Map();
 const searchCache = new Map();
+
+/** Bump when enrichment rules change — triggers re-enrich of cached diets */
+export const ENRICHMENT_VERSION = 12;
+
+/** Pairs of dish families that must never cross-match */
+const ANCHOR_CONFLICTS = [
+  ['biryani', 'tandoori'],
+  ['biryani', 'pho'],
+  ['chana', 'fish'],
+  ['nihari', 'pho'],
+  ['daal', 'fish'],
+  ['paratha', 'omelette'],
+  ['karahi', 'pho'],
+  ['masala', 'fish'],
+];
 
 const FOODISH_TAGS = [
   'biryani', 'burger', 'pizza', 'pasta', 'rice', 'chicken', 'fish', 'samosa', 'dosa', 'egg', 'dessert',
@@ -14,10 +37,38 @@ const FOODISH_TAGS = [
 
 const STOP_WORDS = new Set([
   'with', 'and', 'the', 'for', 'style', 'light', 'small', 'moderate', 'grilled', 'steamed', 'baked',
+  'friendly', 'portion', 'diabetes', 'fresh', 'steamed', 'mixed', 'bowl', 'plate', 'serving',
 ]);
 
-/** HTTPS food photo when TheMealDB has no verified match */
-export function foodishImageUrl(food) {
+/** TheMealDB search hints when exact dish names (e.g. Pakistani) are not in the API */
+const DISH_HINT_QUERIES = [
+  { re: /biryani|pulao|pilau/i, queries: ['Lamb Biryani', 'biryani'] },
+  { re: /karahi|handi|qorma|korma|nihari|salna|salan/i, queries: ['Chicken Handi', 'Chicken'] },
+  { re: /tikka|tandoori|kebab|seekh|korma/i, queries: ['Tandoori chicken', 'Chicken'] },
+  { re: /butter chicken|murgh/i, queries: ['Chicken Handi', 'Tandoori chicken', 'Chicken'] },
+  { re: /daal|dal|lentil|chana|masala|sabzi|curry/i, queries: ['Curry', 'Masala'] },
+  { re: /fish|mach|fried fish/i, queries: ['fish', 'Fish'] },
+  { re: /beef|keema|lamb|mutton|nihari|seekh/i, queries: ['Lamb', 'Lamb Biryani'] },
+  { re: /chicken/i, queries: ['Chicken Handi', 'Tandoori chicken', 'Chicken'] },
+  { re: /rice|chawal/i, queries: ['Rice', 'biryani'] },
+  { re: /egg|omelette|anda|paratha|puri|roti|naan|chapati/i, queries: ['Egg', 'Bread'] },
+  { re: /yogurt|lassi|raita|dahi|kheer|halwa|jalebi|kulfi/i, queries: ['Dessert', 'Milk'] },
+];
+
+/** Unique neutral placeholder — no unrelated stock food photos */
+export function dishSpecificFallbackImage(name) {
+  const key = normalizeName(name).replace(/\s+/g, '-').slice(0, 80) || 'dish';
+  let h = 2166136261;
+  for (let i = 0; i < key.length; i++) {
+    h ^= key.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  const seed = `nutriflex-meal-${key}-${(h >>> 0).toString(36)}`;
+  return `https://picsum.photos/seed/${encodeURIComponent(seed)}/600/400`;
+}
+
+/** Legacy tag-based photo — kept for exports; prefer dishSpecificFallbackImage */
+export function foodishImageUrl(food, countryCode = '') {
   const n = String(food || '').toLowerCase();
   let tag = 'rice';
   for (const t of FOODISH_TAGS) {
@@ -26,9 +77,23 @@ export function foodishImageUrl(food) {
       break;
     }
   }
+  const seed = `${countryCode}:${n}`;
   let hash = 0;
-  for (let i = 0; i < n.length; i++) hash = (hash + n.charCodeAt(i)) % 9;
+  for (let i = 0; i < seed.length; i++) hash = (hash + seed.charCodeAt(i)) % 9;
   return `https://foodish-api.com/images/${tag}/${tag}${hash + 1}.jpg`;
+}
+
+function simpleHash(value) {
+  let h = 0;
+  const s = String(value || '');
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h.toString(36);
+}
+
+export function buildMealItemId({ countryCode, day, mealName, slotIndex, food }) {
+  const cc = (countryCode || 'XX').toUpperCase();
+  const meal = String(mealName || 'meal').toLowerCase().replace(/\s+/g, '-').slice(0, 12);
+  return `${cc}-d${day}-${meal}-s${slotIndex}-${simpleHash(food)}`;
 }
 
 function normalizeName(value) {
@@ -48,6 +113,21 @@ function tokenSet(s) {
   );
 }
 
+const CUISINE_KEYWORDS = [
+  'biryani', 'karahi', 'tikka', 'tandoori', 'masala', 'curry', 'daal', 'dal', 'keema', 'nihari',
+  'korma', 'pulao', 'fish', 'chicken', 'lamb', 'beef', 'rice', 'naan', 'roti', 'paratha',
+];
+
+function cuisineKeywordBonus(query, mealName) {
+  const q = normalizeName(query);
+  const m = normalizeName(mealName);
+  let bonus = 0;
+  for (const kw of CUISINE_KEYWORDS) {
+    if (q.includes(kw) && m.includes(kw)) bonus += 12;
+  }
+  return bonus;
+}
+
 function overlapScore(a, b) {
   const ta = tokenSet(a);
   const tb = tokenSet(b);
@@ -57,6 +137,34 @@ function overlapScore(a, b) {
   return hit / Math.max(ta.size, tb.size);
 }
 
+function getDishAnchors(name) {
+  const n = normalizeName(name);
+  const anchors = new Set();
+  if (/biryani|pulao|pilau/.test(n)) anchors.add('biryani');
+  if (/tandoori/.test(n)) anchors.add('tandoori');
+  if (/karahi|handi/.test(n)) anchors.add('karahi');
+  if (/nihari/.test(n)) anchors.add('nihari');
+  if (/\bpho\b/.test(n)) anchors.add('pho');
+  if (/chana|chickpea/.test(n)) anchors.add('chana');
+  if (/fish|mach|salmon|cod|trout|prawn|shrimp/.test(n)) anchors.add('fish');
+  if (/daal|dal|lentil/.test(n)) anchors.add('daal');
+  if (/paratha|roti|naan|chapati/.test(n)) anchors.add('bread');
+  if (/omelette|omelet/.test(n)) anchors.add('omelette');
+  if (/masala/.test(n)) anchors.add('masala');
+  return [...anchors];
+}
+
+function anchorsConflict(query, candidate) {
+  const q = getDishAnchors(query);
+  const c = getDishAnchors(candidate);
+  if (!q.length || !c.length) return false;
+  if (q.some((a) => c.includes(a))) return false;
+  for (const [a, b] of ANCHOR_CONFLICTS) {
+    if ((q.includes(a) && c.includes(b)) || (q.includes(b) && c.includes(a))) return true;
+  }
+  return q.length > 0 && c.length > 0;
+}
+
 function cleanMealName(name) {
   return String(name || '')
     .replace(/\([^)]*\)/g, '')
@@ -64,10 +172,20 @@ function cleanMealName(name) {
     .trim();
 }
 
+function getHintQueries(mealName) {
+  const queries = new Set();
+  for (const { re, queries: qs } of DISH_HINT_QUERIES) {
+    if (re.test(mealName)) {
+      for (const q of qs) queries.add(q);
+    }
+  }
+  return [...queries];
+}
+
 function extractKeywordQueries(name) {
   const clean = cleanMealName(name);
   const words = clean.split(/\s+/).filter((w) => w.length > 2 && !STOP_WORDS.has(w.toLowerCase()));
-  const queries = new Set([clean]);
+  const queries = new Set([clean, ...getHintQueries(clean)]);
   if (words.length >= 2) queries.add(words.slice(0, 2).join(' '));
   if (words.length >= 3) queries.add(words.slice(0, 3).join(' '));
   for (const w of words.slice(0, 4)) queries.add(w);
@@ -223,6 +341,8 @@ export function findBestMatch(query, meals, preferredAreas = []) {
   for (const m of meals) {
     if (!m?.idMeal) continue;
     let score = overlapScore(query, m.strMeal) * 100;
+    score += cuisineKeywordBonus(query, m.strMeal);
+    if (candidateContainedInQuery(query, m.strMeal)) score += 35;
     if (preferredAreas.includes(m.strArea)) score += 25;
     if (m.strMealThumb) score += 10;
     if (m.strYoutube) score += 5;
@@ -232,19 +352,48 @@ export function findBestMatch(query, meals, preferredAreas = []) {
     }
   }
 
-  if (best && bestScore >= 35) {
+  if (best && (bestScore >= 65 || candidateContainedInQuery(query, best.strMeal))) {
     return { meal: best, matchType: 'keyword', score: bestScore };
   }
   return null;
 }
 
-/** Only use TheMealDB media when the match is trustworthy for this country. */
-function isTrustedMealMatch(match, preferredAreas = []) {
+function candidateContainedInQuery(query, candidate) {
+  const qTokens = tokenSet(query);
+  const cTokens = [...tokenSet(candidate)];
+  if (!cTokens.length) return false;
+  return cTokens.every((t) => qTokens.has(t));
+}
+
+/** Only use TheMealDB media for exact or high-confidence, non-conflicting matches. */
+function isTrustedMealMatch(match, query, preferredAreas = []) {
   if (!match?.meal) return false;
+  const candidate = match.meal.strMeal || '';
+  if (anchorsConflict(query, candidate)) return false;
+
   if (match.matchType === 'exact') return true;
+
+  if (candidateContainedInQuery(query, candidate)) {
+    match.matchType = 'high_confidence';
+    return true;
+  }
+
+  const overlap = overlapScore(query, candidate);
   const area = match.meal.strArea;
-  if (match.score >= 75 && preferredAreas.includes(area)) return true;
-  if (match.score >= 90) return true;
+  const inPreferredArea = preferredAreas.includes(area);
+
+  if (overlap >= 0.72 && match.score >= 80) {
+    match.matchType = 'high_confidence';
+    return true;
+  }
+  if (inPreferredArea && overlap >= 0.58 && match.score >= 75) {
+    match.matchType = 'high_confidence';
+    return true;
+  }
+  if (overlap >= 0.65 && match.score >= 78 && inPreferredArea) {
+    match.matchType = 'high_confidence';
+    return true;
+  }
   return false;
 }
 
@@ -260,19 +409,23 @@ async function resolveMealMatch(rawName, ctx) {
   if (match?.matchType === 'exact') {
     return { ...match, lastSearchResult, mealName };
   }
+  if (match && isTrustedMealMatch(match, mealName, areas)) {
+    return { ...match, lastSearchResult, mealName };
+  }
 
-  if (!match) {
-    let bestKeywordMatch = null;
-    for (const kw of extractKeywordQueries(mealName)) {
-      const results = await searchMeal(kw);
-      if (results.length) lastSearchResult = `keyword:${kw}:${results.length}`;
-      const hit = findBestMatch(mealName, results, areas);
-      if (hit && (!bestKeywordMatch || hit.score > bestKeywordMatch.score)) {
+  let bestKeywordMatch = null;
+  for (const kw of extractKeywordQueries(mealName)) {
+    if (kw.split(/\s+/).length === 1 && kw.length < 5) continue;
+    const results = await searchMeal(kw);
+    if (results.length) lastSearchResult = `keyword:${kw}:${results.length}`;
+    const hit = findBestMatch(mealName, results, areas);
+    if (hit && isTrustedMealMatch(hit, mealName, areas)) {
+      if (!bestKeywordMatch || hit.score > bestKeywordMatch.score) {
         bestKeywordMatch = hit;
       }
     }
-    if (bestKeywordMatch) match = bestKeywordMatch;
   }
+  if (bestKeywordMatch) match = bestKeywordMatch;
 
   return { ...(match || { meal: null, matchType: null, score: 0 }), lastSearchResult, mealName };
 }
@@ -295,21 +448,63 @@ function buildEnrichedItem(item, fullMeal, meta) {
           ? dbInstructions
           : inferRecipeSteps(mealName, meta.countryName);
 
-  const dbYoutube = verifiedYoutubeUrl(fullMeal?.strYoutube);
-  const youtubeUrl = meta.useTheMealDbMedia ? dbYoutube : null;
-  const youtubeSearchUrlValue = youtubeUrl
-    ? null
-    : meta.youtubeSearchUrl || youtubeSearchUrl(mealName, meta.countryName);
+  const resolvedMedia = meta.resolvedMedia ?? resolveMealMedia(mealName, meta.countryCode);
+  const searchUrl = meta.youtubeSearchUrl || youtubeSearchUrl(mealName, meta.countryName);
 
-  const imageUrl = meta.useTheMealDbMedia && fullMeal?.strMealThumb
-    ? fullMeal.strMealThumb
-    : foodishImageUrl(mealName);
-  const source = meta.useTheMealDbMedia && fullMeal?.strMealThumb ? 'themealdb' : 'fallback';
+  if (resolvedMedia?.mediaMissing || meta.mediaMissing) {
+    return {
+      ...item,
+      itemId: meta.itemId || item.itemId,
+      food: displayName,
+      name: displayName,
+      kcal: Number(item.kcal ?? item.calories ?? 0),
+      calories: Number(item.kcal ?? item.calories ?? 0),
+      protein: Number(item.protein ?? 0),
+      carbs: Number(item.carbs ?? 0),
+      fat: Number(item.fat ?? item.fats ?? 0),
+      fats: Number(item.fat ?? item.fats ?? 0),
+      imageUrl: null,
+      videoUrl: null,
+      youtubeUrl: null,
+      youtubeSearchUrl: searchUrl,
+      instructions,
+      recipeSteps: instructions,
+      recipeVideoUrl: null,
+      recipeWatchUrl: searchUrl,
+      recipeEmbedUrl: null,
+      mealCategory: null,
+      mealArea: null,
+      matchedDish: null,
+      matchType: 'none',
+      source: 'unverified',
+      enrichmentSource: 'unverified',
+      enrichmentVersion: ENRICHMENT_VERSION,
+      mediaMissing: true,
+      mediaMatched: false,
+      verified: false,
+      imageFallback: false,
+      countryCode: meta.countryCode,
+      countryName: meta.countryName,
+      done: Boolean(item.done),
+      eatenAt: item.eatenAt || null,
+    };
+  }
+
+  const dbYoutube = meta.useTheMealDbMedia ? verifiedYoutubeUrl(fullMeal?.strYoutube) : null;
+  const youtubeUrl = dbYoutube || resolvedMedia?.youtubeUrl || null;
+  const imageUrl =
+    (meta.useTheMealDbMedia && fullMeal?.strMealThumb) || resolvedMedia?.imageUrl || null;
+  const source =
+    meta.useTheMealDbMedia && fullMeal?.strMealThumb ? 'themealdb' : resolvedMedia?.source || 'meal-map';
 
   const enriched = {
     ...item,
-    food: displayName,
-    name: displayName,
+    itemId: meta.itemId || item.itemId,
+    food: meta.canonicalName || displayName,
+    name: meta.canonicalName || displayName,
+    canonicalName: meta.canonicalName || displayName,
+    verifiedDishId: meta.verifiedDishId || item.verifiedDishId || null,
+    youtubeVideoId: meta.youtubeVideoId || resolvedMedia?.youtubeId || null,
     kcal: Number(item.kcal ?? item.calories ?? 0),
     calories: Number(item.kcal ?? item.calories ?? 0),
     protein: Number(item.protein ?? 0),
@@ -317,23 +512,29 @@ function buildEnrichedItem(item, fullMeal, meta) {
     fat: Number(item.fat ?? item.fats ?? 0),
     fats: Number(item.fat ?? item.fats ?? 0),
     imageUrl,
+    videoUrl: youtubeUrl,
     youtubeUrl,
-    youtubeSearchUrl: youtubeSearchUrlValue,
+    youtubeSearchUrl: searchUrl,
     instructions,
     recipeSteps: instructions,
     recipeVideoUrl: youtubeUrl,
-    recipeWatchUrl: youtubeUrl || youtubeSearchUrlValue,
+    recipeWatchUrl: youtubeUrl || searchUrl,
     recipeEmbedUrl: youtubeEmbedFromWatch(youtubeUrl),
-    mealCategory: fullMeal?.strCategory || null,
-    mealArea: fullMeal?.strArea || null,
-    matchedDish: fullMeal?.strMeal || meta.looseMatchedDish || null,
-    matchType: meta.matchType || null,
-    source,
-    enrichmentSource: source,
-    imageFallback: source === 'fallback',
-    mediaMatched: source === 'themealdb',
+    mealCategory: null,
+    mealArea: meta.countryName || null,
+    matchedDish: meta.canonicalName || resolvedMedia?.label || displayName,
+    matchType: meta.matchType || resolvedMedia?.matchType || 'exact',
+    source: resolvedMedia?.source || 'verified-library',
+    enrichmentSource: resolvedMedia?.source || 'verified-library',
+    enrichmentVersion: ENRICHMENT_VERSION,
+    mediaMissing: false,
+    mediaMatched: true,
+    verified: true,
+    imageFallback: false,
     countryCode: meta.countryCode,
     countryName: meta.countryName,
+    done: Boolean(item.done),
+    eatenAt: item.eatenAt || null,
   };
 
   logEnrichment({
@@ -343,46 +544,68 @@ function buildEnrichedItem(item, fullMeal, meta) {
     imageUrl: enriched.imageUrl,
     youtubeUrl: enriched.youtubeUrl,
     source: enriched.source,
-    matchType: meta.matchType,
+    matchType: enriched.matchType,
   });
 
   return enriched;
 }
 
-/** Enrich a single diet item via TheMealDB → Foodish fallback */
+/** Enrich a single diet item — verified library only (production). */
 export async function enrichMeal(item, ctx = {}) {
   const countryCode = ctx.countryCode || 'PK';
   const countryName = resolveCountryName(countryCode, ctx.countryName);
-  const alignedName = ctx.skipNameAlign
-    ? item.food
-    : alignFoodToCountry(item.food, countryCode, countryName, ctx.slotIndex ?? 0);
-  const preferredAreas = getMealDbAreasForCountry(countryCode, countryName);
-  const resolved = await resolveMealMatch(alignedName, { countryCode, countryName });
-  const trusted = isTrustedMealMatch(resolved, preferredAreas);
+  const budget = ctx.dietBudget || 'medium';
+  const alignedName = String(item.food || item.name || '').trim();
+  const itemId =
+    item.itemId ||
+    buildMealItemId({
+      countryCode,
+      day: ctx.dayNumber ?? 1,
+      mealName: ctx.mealName ?? 'meal',
+      slotIndex: ctx.slotIndex ?? 0,
+      food: alignedName,
+    });
 
-  if (trusted && resolved.meal?.idMeal) {
-    const full = await lookupMeal(resolved.meal.idMeal);
-    if (full?.strMealThumb) {
-      return buildEnrichedItem(item, full, {
-        mealName: alignedName,
-        matchType: resolved.matchType,
-        score: resolved.score,
-        useTheMealDbMedia: true,
-        lastSearchResult: resolved.lastSearchResult,
-        countryCode,
-        countryName,
-      });
-    }
+  let libraryDish = findVerifiedDishByName(alignedName, countryCode, budget);
+
+  if (!libraryDish) {
+    libraryDish = findClosestVerifiedDish(alignedName, {
+      countryCode,
+      budget,
+      mealType: ctx.mealName,
+    });
   }
 
-  // Fallback — unique Foodish photo per dish; no mismatched YouTube from loose matches
+  const libraryMedia = libraryDish ? lookupVerifiedDishMedia(libraryDish, ctx.usedMediaKeys) : null;
+  if (libraryMedia && libraryDish) {
+    const steps = libraryDish.instructions?.length ? libraryDish.instructions : inferRecipeSteps(libraryDish.canonicalName, countryName);
+    return buildEnrichedItem(
+      item,
+      null,
+      {
+        mealName: libraryDish.canonicalName,
+        canonicalName: libraryDish.canonicalName,
+        verifiedDishId: libraryDish.id,
+        youtubeVideoId: libraryMedia.youtubeId,
+        matchType: 'exact',
+        resolvedMedia: libraryMedia,
+        instructions: steps,
+        useTheMealDbMedia: false,
+        lastSearchResult: 'verified-library',
+        countryCode,
+        countryName,
+        itemId,
+      },
+    );
+  }
+
   return buildEnrichedItem(item, null, {
     mealName: alignedName,
-    matchType: null,
-    useTheMealDbMedia: false,
-    lastSearchResult: resolved.lastSearchResult,
+    mediaMissing: true,
+    lastSearchResult: 'no-verified-library-match',
     countryCode,
     countryName,
+    itemId,
   });
 }
 
@@ -425,50 +648,159 @@ export function alignDietToCountry(diet, profile) {
   return { ...diet, countryCode, countryName };
 }
 
+function dishNameCandidates(name) {
+  const n = cleanMealName(name);
+  const out = [n];
+  const stripped = n.replace(/\s+with\s+.+$/i, '').trim();
+  if (stripped && stripped !== n) out.push(stripped);
+  const base = n.replace(/\s+(and|&)\s+.+$/i, '').trim();
+  if (base && base !== n && !out.includes(base)) out.push(base);
+  return out;
+}
+
+function lookupMealMediaFromName(foodName) {
+  return resolveMealMedia(foodName);
+}
+
+/** Strict static-map fallback only — never rotate unrelated catalog slots. */
+function resolveThemedCatalogMedia(foodName) {
+  const direct = lookupMealMediaFromName(foodName);
+  if (direct) return direct;
+
+  for (const hint of DISH_HINT_QUERIES) {
+    if (!hint.re.test(foodName)) continue;
+    for (const q of hint.queries) {
+      const hit = lookupMealMediaFromName(q);
+      if (!hit) continue;
+      if (candidateContainedInQuery(foodName, hit.label)) return hit;
+      if (overlapScore(foodName, hit.label) >= 0.45) return hit;
+    }
+  }
+  return null;
+}
+
+function scaleDayMeals(day, targetKcal) {
+  let current = 0;
+  for (const meal of day.meals || []) {
+    for (const item of meal.items || []) current += item.kcal || 0;
+  }
+  if (!current || !targetKcal || Math.abs(current - targetKcal) < 5) {
+    return { ...day, totalKcal: targetKcal || current };
+  }
+  const ratio = targetKcal / current;
+  const meals = (day.meals || []).map((meal) => ({
+    ...meal,
+    items: (meal.items || []).map((item) => ({
+      ...item,
+      kcal: Math.max(1, Math.round((item.kcal || 0) * ratio)),
+      calories: Math.max(1, Math.round((item.calories ?? item.kcal ?? 0) * ratio)),
+      protein: Math.max(1, Math.round((item.protein || 0) * ratio)),
+      carbs: Math.max(1, Math.round((item.carbs || 0) * ratio)),
+      fat: Math.max(1, Math.round((item.fat || item.fats || 0) * ratio)),
+      fats: Math.max(1, Math.round((item.fats ?? item.fat ?? 0) * ratio)),
+    })),
+  }));
+  return { ...day, meals, totalKcal: targetKcal };
+}
+
+function ensureUniqueMealMedia(item, _slotKey, usedImages, usedYoutube) {
+  if (item.mediaMissing) return item;
+
+  if (item.imageUrl) usedImages.add(item.imageUrl);
+  if (item.youtubeUrl) {
+    const id = item.youtubeUrl.match(/(?:v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/)?.[1];
+    if (id) usedYoutube.add(id);
+  }
+
+  return item;
+}
 /** Enrich every breakfast/lunch/dinner/snack across all 7 days before returning */
 export async function enrichDietPlan(diet, profile) {
+  const constrained = constrainDietToVerifiedLibrary(diet, profile);
   const ctx = {
-    countryCode: profile?.countryCode || diet.countryCode || 'PK',
-    countryName: profile?.countryName || diet.countryName || 'Pakistan',
-    skipNameAlign: diet.source === 'country-fallback' || diet.source === 'goal-personalized',
+    countryCode: profile?.countryCode || constrained.countryCode || 'PK',
+    countryName: profile?.countryName || constrained.countryName || 'Pakistan',
+    dietBudget: profile?.dietBudget || 'medium',
+    verifiedLibraryConstrained: true,
+    skipNameAlign: true,
   };
 
+  const usedImages = new Set();
+  const usedYoutube = new Set();
+  const usedMediaKeys = new Set();
   let slot = 0;
-  const enrichItems = async (items) => {
+  const targetKcal = profile?.calorieTarget || 2200;
+
+  const enrichItems = async (items, dayNumber, mealsMeta) => {
     const out = [];
-    for (const item of items) {
-      out.push(await enrichMeal(item, { ...ctx, slotIndex: slot++ }));
+    for (let i = 0; i < items.length; i++) {
+      const item = items[i];
+      const mealName = mealsMeta?.name || 'meal';
+      const slotKey = `d${dayNumber}-${mealName}-${slot}`;
+      let enriched = await enrichMeal(item, {
+        ...ctx,
+        usedMediaKeys,
+        slotIndex: slot++,
+        dayNumber,
+        mealName,
+      });
+      enriched = ensureUniqueMealMedia(enriched, slotKey, usedImages, usedYoutube);
+      if (enriched.imageUrl && enriched.youtubeVideoId) {
+        usedMediaKeys.add(`${enriched.imageUrl}|${enriched.youtubeVideoId}`);
+      }
+      if (!enriched.youtubeSearchUrl) {
+        enriched.youtubeSearchUrl = youtubeSearchUrl(enriched.food || enriched.name, ctx.countryName);
+      }
+      if (!enriched.videoUrl) {
+        enriched.videoUrl = enriched.youtubeUrl || enriched.recipeVideoUrl || enriched.youtubeSearchUrl;
+      }
+      out.push(enriched);
     }
     return out;
   };
 
-  if (diet?.days?.length) {
+  if (constrained?.days?.length) {
     const days = [];
-    for (const day of diet.days) {
+    for (const day of constrained.days) {
       const meals = [];
       for (const meal of day.meals || []) {
-        const items = await enrichItems(meal.items || []);
+        const items = await enrichItems(meal.items || [], day.day ?? days.length + 1, meal);
         meals.push({ ...meal, items });
       }
-      days.push({ ...day, meals });
+      days.push(scaleDayMeals({ ...day, meals }, targetKcal));
     }
-    const enriched = { ...diet, days, countryCode: ctx.countryCode, countryName: ctx.countryName };
+    const enriched = {
+      ...constrained,
+      days,
+      countryCode: ctx.countryCode,
+      countryName: ctx.countryName,
+      totalKcal: targetKcal,
+      verifiedLibraryConstrained: true,
+    };
     console.log(
-      `[meal-enrichment] plan complete days=${days.length} items=${days.reduce((n, d) => n + d.meals.reduce((m, meal) => m + meal.items.length, 0), 0)}`,
+      `[meal-enrichment] plan complete days=${days.length} items=${days.reduce((n, d) => n + d.meals.reduce((m, meal) => m + meal.items.length, 0), 0)} targetKcal=${targetKcal}`,
     );
     return enriched;
   }
 
-  if (diet?.meals?.length) {
+  if (constrained?.meals?.length) {
     const meals = [];
-    for (const meal of diet.meals) {
-      const items = await enrichItems(meal.items || []);
+    for (const meal of constrained.meals) {
+      const items = await enrichItems(meal.items || [], 1, meal);
       meals.push({ ...meal, items });
     }
-    return { ...diet, meals, countryCode: ctx.countryCode, countryName: ctx.countryName };
+    const scaled = scaleDayMeals({ day: 1, dayName: 'Monday', meals }, targetKcal);
+    return {
+      ...constrained,
+      meals: scaled.meals,
+      countryCode: ctx.countryCode,
+      countryName: ctx.countryName,
+      totalKcal: targetKcal,
+      verifiedLibraryConstrained: true,
+    };
   }
 
-  return diet;
+  return constrained;
 }
 
 export function flattenDietMeals(diet) {
@@ -487,6 +819,9 @@ export function flattenDietMeals(diet) {
           fats: item.fats ?? item.fat,
           imageUrl: item.imageUrl ?? null,
           youtubeUrl: item.youtubeUrl ?? null,
+          youtubeVideoId: item.youtubeVideoId ?? null,
+          verifiedDishId: item.verifiedDishId ?? null,
+          canonicalName: item.canonicalName ?? null,
           instructions: item.instructions ?? item.recipeSteps ?? [],
           source: item.source ?? item.enrichmentSource ?? 'unknown',
           matchedDish: item.matchedDish ?? null,
@@ -499,17 +834,35 @@ export function flattenDietMeals(diet) {
   return rows;
 }
 
+const VALID_MEAL_MATCH_TYPES = new Set(['exact', 'alias', 'country', 'high_confidence', 'none']);
+const INVALID_MEAL_MATCH_TYPES = new Set(['fuzzy', 'category', 'guaranteed', 'catalog', 'catalog-slot', 'keyword']);
+
+function isAcceptableMealMatchType(matchType) {
+  if (!matchType || matchType === 'none') return true;
+  if (INVALID_MEAL_MATCH_TYPES.has(matchType)) return false;
+  return VALID_MEAL_MATCH_TYPES.has(matchType);
+}
+
 export function dietNeedsEnrichment(diet) {
   if (!diet?.days?.length) return true;
   for (const day of diet.days) {
     for (const meal of day.meals || []) {
       for (const item of meal.items || []) {
+        if ((item.enrichmentVersion ?? 0) < ENRICHMENT_VERSION) return true;
+        if (item.mediaMissing) {
+          if (!item.youtubeSearchUrl && !item.recipeWatchUrl) return true;
+          continue;
+        }
         if (!item?.imageUrl) return true;
         if (!item?.source && !item?.enrichmentSource) return true;
-        if (item.source === 'fallback' && item.youtubeUrl) return true;
+        if (!item.youtubeSearchUrl && !item.recipeWatchUrl) return true;
+        if (item.source === 'themealdb' && !item.mediaMatched) return true;
+        if (String(item.imageUrl).includes('picsum.photos')) return true;
+        if (item.mediaMatched && !isAcceptableMealMatchType(item.matchType)) return true;
+        if (item.matchType === 'catalog-slot') return true;
+        if (item.source === 'fallback') return true;
         const steps = item.recipeSteps?.length || item.instructions?.length;
         if (!steps) return true;
-        if (!item.youtubeUrl && !item.youtubeSearchUrl && !item.recipeWatchUrl) return true;
       }
     }
   }

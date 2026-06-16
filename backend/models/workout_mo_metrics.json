@@ -1,0 +1,42 @@
+{
+  "model": "MultiOutputClassifier(RandomForestClassifier)",
+  "exact_match_all_fields": 0.998629,
+  "avg_accuracy": 0.999772,
+  "avg_f1_score": 0.999772,
+  "field_metrics": {
+    "workoutType": {
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "intensity": {
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "split": {
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "daysPerWeek": {
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "focus": {
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "calorieBurnLevel": {
+      "accuracy": 0.998629,
+      "f1": 0.998629
+    }
+  },
+  "train_rows": 11671,
+  "test_rows": 2918,
+  "target_fields": [
+    "workoutType",
+    "intensity",
+    "split",
+    "daysPerWeek",
+    "focus",
+    "calorieBurnLevel"
+  ]
+}
